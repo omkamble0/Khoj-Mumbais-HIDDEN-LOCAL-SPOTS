@@ -1,0 +1,97 @@
+{
+  "id": "hub-inorbit-mall-malad",
+  "slug": "inorbit-mall-malad-youth-hub",
+  "name": "Inorbit Mall",
+  "short_name": "Inorbit Malad",
+  "category": "fast_food_chains",
+  "subcategory": "Spacious Link Road Food Court & Arcade Hub",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Malad West / Link Road",
+  "latitude": 19.1731,
+  "longitude": 72.8352,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Direct Link Road access; literally a 1-minute walk right below the Lower Malad Metro Station concourse.",
+  "hiddenness_score": 0.42,
+  "vibe_score": 0.93,
+  "safety_score": 0.96,
+  "accessibility_score": 0.94,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon 12:00 PM – 4:00 PM for spacious study booths",
+  "description": "One of Mumbai's original modern malls with airy corridors, quiet food court zones ideal for college study groups, and high-velocity Timezone arcade. Literally a 1-minute walk directly below Lower Malad Metro Station (Line 2A).",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda",
+    "plug-points",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "starbucks",
+      "name": "Starbucks Coffee",
+      "floor": "Ground Floor",
+      "timing": "8:00 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 35,
+  "more_outlets_text": "+ 29 more food court outlets on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Inorbit+Mall+Malad",
+  "entertainment": [
+    "Timezone Arcade & Bowling",
+    "INOX Cinema"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "free_wifi": true,
+    "clean_washrooms": true,
+    "metro_connected": true,
+    "parking": true
+  },
+  "osm_verified": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "hub-cine-wonder-mall-thane",
+  "slug": "cine-wonder-mall-thane-kapurbawdi",
+  "name": "Cine Wonder Mall (Kapurbawdi, Thane)",
+  "short_name": "Cine Wonder Mall",
+  "category": "fast_food_chains",
+  "subcategory": "Kapurbawdi Entertainment Mall & Food Court",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Thane",
+  "neighborhood": "Thane West / Kapurbawdi",
+  "latitude": 19.2185,
+  "longitude": 72.9845,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Busy junction near Majiwada bridge.",
+  "hiddenness_score": 0.35,
+  "vibe_score": 0.85,
+  "safety_score": 0.95,
+  "accessibility_score": 0.96,
+  "crowd_level": 3,
+  "best_time_to_visit": "Movie times 4:00 PM – 9:00 PM",
+  "description": "Kapurbawdi junction favorite for movie-goers and local college students, featuring CinemaStar and quick fast food counters.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "dominos",
+    "thane",
+    "kapurbawdi",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Floor",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 1",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

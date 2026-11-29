@@ -1,0 +1,61 @@
+{
+  "id": "hub-dattani-square-mall-vasai",
+  "slug": "dattani-square-mall-vasai",
+  "name": "Dattani Square Mall (Vasai West)",
+  "short_name": "Dattani Square Vasai",
+  "category": "fast_food_chains",
+  "subcategory": "Vasai-Virar Regional Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Vasai-Virar",
+  "neighborhood": "Vasai West / Babhola",
+  "latitude": 19.3785,
+  "longitude": 72.8242,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Main Babhola Naka highway link with active security checks.",
+  "hiddenness_score": 0.25,
+  "vibe_score": 0.88,
+  "safety_score": 0.95,
+  "accessibility_score": 0.95,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon & Evening 3:00 PM – 8:00 PM",
+  "description": "The premier shopping and movie hub for the Vasai-Virar municipal region. Houses Carnival Cinemas, retail stores, and popular fast food chains.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "dominos",
+    "subway",
+    "vasai",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 10:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 10:30 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

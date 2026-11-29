@@ -1,0 +1,75 @@
+{
+  "id": "hub-xperia-mall-palava-dombivli",
+  "slug": "xperia-mall-palava-dombivli",
+  "name": "Xperia Mall (Palava City, Dombivli)",
+  "short_name": "Xperia Mall Palava",
+  "category": "fast_food_chains",
+  "subcategory": "Kalyan-Shilphata Smart City Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Dombivli",
+  "neighborhood": "Dombivli East / Palava",
+  "latitude": 19.1825,
+  "longitude": 73.1115,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Gated smart city complex with full pedestrian infrastructure and high security.",
+  "hiddenness_score": 0.25,
+  "vibe_score": 0.92,
+  "safety_score": 0.98,
+  "accessibility_score": 0.93,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon & Evening 3:00 PM – 8:30 PM",
+  "description": "Ultra-modern regional mega mall in Palava City along Kalyan-Shilphata road. Features PVR screens, Timezone gaming center, outdoor amphitheater, and a high-energy food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "dominos",
+    "subway",
+    "palava",
+    "dombivli",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

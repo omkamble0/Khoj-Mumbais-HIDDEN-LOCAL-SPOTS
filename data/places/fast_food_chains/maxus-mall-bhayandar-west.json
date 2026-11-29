@@ -1,0 +1,68 @@
+{
+  "id": "hub-maxus-mall-bhayandar",
+  "slug": "maxus-mall-bhayandar-west",
+  "name": "Maxus Mall (Bhayandar West)",
+  "short_name": "Maxus Mall Bhayandar",
+  "category": "fast_food_chains",
+  "subcategory": "Mira-Bhayandar Flagship Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mira-Bhayandar",
+  "neighborhood": "Bhayandar West / 150 Feet Road",
+  "latitude": 19.3012,
+  "longitude": 72.8445,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Main 150-feet arterial road with dedicated parking and security guards.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.88,
+  "safety_score": 0.95,
+  "accessibility_score": 0.96,
+  "crowd_level": 4,
+  "best_time_to_visit": "Evening 4:00 PM – 9:00 PM",
+  "description": "The landmark entertainment center of the Mira-Bhayandar twin township. Houses Maxus Cinemas, department stores, children's play zones, and busy fast food outlets.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "dominos",
+    "subway",
+    "bhayandar",
+    "mira-road",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

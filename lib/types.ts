@@ -13,7 +13,9 @@ export type PlaceCategory =
   | 'culture'
   | 'spiritual'
   | 'bazaars'
-  | 'bars';
+  | 'bars'
+  | 'fast_food_chains'
+  | 'local_fast_food';
 
 export type SpotTier = 'all' | 'hidden_gem' | 'underrated' | 'iconic';
 export type BudgetTier = 'all' | 'free' | 'pocket_friendly' | 'moderate' | 'splurge';

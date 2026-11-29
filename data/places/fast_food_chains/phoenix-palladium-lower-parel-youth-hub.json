@@ -1,0 +1,103 @@
+{
+  "id": "hub-phoenix-palladium-lower-parel",
+  "slug": "phoenix-palladium-lower-parel-youth-hub",
+  "name": "Phoenix Palladium & High Street Phoenix",
+  "short_name": "Phoenix Palladium",
+  "category": "fast_food_chains",
+  "subcategory": "South-Central Mega Mall & Courtyard",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹350 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Lower Parel / Senapati Bapat Marg",
+  "latitude": 18.9954,
+  "longitude": 72.8242,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Heavy security, clean washrooms, expansive courtyard seating.",
+  "hiddenness_score": 0.35,
+  "vibe_score": 0.96,
+  "safety_score": 0.98,
+  "accessibility_score": 0.95,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 1:30 PM – 5:30 PM (Courtyard chill, AC bunking)",
+  "description": "Mumbai's flagship retail and youth hub on historic mill lands. Houses multi-tier food courts, lush courtyard cafes, high-speed Wi-Fi, and all top fast food brands.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda",
+    "plug-points",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Courtyard",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "taco_bell",
+      "name": "Taco Bell",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "starbucks",
+      "name": "Starbucks Reserve",
+      "floor": "Ground Floor Courtyard",
+      "timing": "8:00 AM – 12:00 AM"
+    }
+  ],
+  "total_outlets_count": 52,
+  "more_outlets_text": "+ 45 more dining options on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Phoenix+Palladium+Lower+Parel",
+  "entertainment": [
+    "PVR INOX Palladium",
+    "Timezone Arcade",
+    "Hamleys"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "free_wifi": true,
+    "clean_washrooms": true,
+    "metro_connected": true,
+    "parking": true
+  }
+}

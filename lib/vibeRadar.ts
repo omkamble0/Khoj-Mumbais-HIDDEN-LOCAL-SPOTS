@@ -27,11 +27,11 @@ export const VIBE_WINDOWS: VibeTimeWindow[] = [
   {
     id: 'afternoon',
     label: 'Afternoon Retreat',
-    tagline: 'Cool AC cafes, quiet libraries, & indie art galleries',
+    tagline: 'Cool AC cafes, fast food hubs, quiet libraries, & indie art galleries',
     icon: '☀️',
     startHour: 11.5,
     endHour: 16.5,
-    recommendedCategories: ['cafes', 'books', 'culture', 'bazaars'],
+    recommendedCategories: ['cafes', 'fast_food_chains', 'books', 'culture', 'bazaars'],
     accentColor: '#f59e0b', // Amber
   },
   {
@@ -41,27 +41,27 @@ export const VIBE_WINDOWS: VibeTimeWindow[] = [
     icon: '🌇',
     startHour: 16.5,
     endHour: 19,
-    recommendedCategories: ['viewpoints', 'waterfront', 'forts', 'cafes'],
+    recommendedCategories: ['viewpoints', 'waterfront', 'forts', 'local_fast_food', 'cafes'],
     accentColor: '#ff3e18', // Vermilion
   },
   {
     id: 'evening',
     label: 'Evening Buzz',
-    tagline: 'Permit room addas, crispy chakna, & bustling night walks',
+    tagline: 'Permit room addas, street food, & bustling night walks',
     icon: '🍻',
     startHour: 19,
     endHour: 22.5,
-    recommendedCategories: ['bars', 'bazaars', 'walks', 'cafes'],
+    recommendedCategories: ['bars', 'local_fast_food', 'fast_food_chains', 'bazaars', 'walks', 'cafes'],
     accentColor: '#8b5cf6', // Violet
   },
   {
     id: 'night',
     label: 'Midnight Haven',
-    tagline: 'Late-night chill, rock karaoke, & breezy 24/7 seafronts',
+    tagline: 'Late-night chill, 24/7 drive-thrus, & breezy seafronts',
     icon: '🌙',
     startHour: 22.5,
     endHour: 5,
-    recommendedCategories: ['bars', 'waterfront'],
+    recommendedCategories: ['bars', 'fast_food_chains', 'local_fast_food', 'waterfront'],
     accentColor: '#06b6d4', // Cyan
   },
 ];

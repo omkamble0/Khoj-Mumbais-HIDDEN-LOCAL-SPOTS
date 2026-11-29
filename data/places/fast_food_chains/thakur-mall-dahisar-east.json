@@ -1,0 +1,61 @@
+{
+  "id": "hub-thakur-mall-dahisar",
+  "slug": "thakur-mall-dahisar-east",
+  "name": "Thakur Mall (Dahisar East / WEH)",
+  "short_name": "Thakur Mall",
+  "category": "fast_food_chains",
+  "subcategory": "Northern Gateway Highway Mall & Food Court",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Dahisar East / Western Express Highway",
+  "latitude": 19.2552,
+  "longitude": 72.8645,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Well-guarded shopping complex near Dahisar check-naka.",
+  "hiddenness_score": 0.32,
+  "vibe_score": 0.86,
+  "safety_score": 0.95,
+  "accessibility_score": 0.95,
+  "crowd_level": 3,
+  "best_time_to_visit": "Evening 4:30 PM – 9:00 PM",
+  "description": "Mumbai's northernmost highway mall near the Dahisar check post. Popular with Dahisar and Mira Road residents for INOX movies, bowling, and quick fast-food bites.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "burger-king",
+    "dahisar",
+    "weh",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

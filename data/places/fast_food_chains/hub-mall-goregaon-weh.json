@@ -1,0 +1,68 @@
+{
+  "id": "hub-hub-mall-goregaon",
+  "slug": "hub-mall-goregaon-weh",
+  "name": "The Hub Mall (Goregaon East)",
+  "short_name": "The Hub Mall",
+  "category": "fast_food_chains",
+  "subcategory": "Western Express Highway Mall & Food Court",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Goregaon East / Western Express Highway",
+  "latitude": 19.1558,
+  "longitude": 72.8552,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Direct highway ramp access with security checks at all gates.",
+  "hiddenness_score": 0.3,
+  "vibe_score": 0.87,
+  "safety_score": 0.96,
+  "accessibility_score": 0.97,
+  "crowd_level": 3,
+  "best_time_to_visit": "Evening 5:00 PM – 10:00 PM",
+  "description": "Landmark highway mall along the Western Express Highway in Goregaon East. Famous for its Movie Time multiplex, gaming zone, and busy fast food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "burger-king",
+    "subway",
+    "goregaon",
+    "weh",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 1",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

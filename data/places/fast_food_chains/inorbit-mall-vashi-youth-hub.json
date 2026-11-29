@@ -1,0 +1,88 @@
+{
+  "id": "hub-inorbit-mall-vashi",
+  "slug": "inorbit-mall-vashi-youth-hub",
+  "name": "Inorbit Mall (Vashi)",
+  "short_name": "Inorbit Vashi",
+  "category": "fast_food_chains",
+  "subcategory": "Navi Mumbai Station-Facing Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Vashi / Sector 30A",
+  "latitude": 19.065435,
+  "longitude": 73.001248,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Right opposite Vashi railway station, very safe.",
+  "hiddenness_score": 0.42,
+  "vibe_score": 0.93,
+  "safety_score": 0.96,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 12:30 PM – 4:30 PM",
+  "description": "Navi Mumbai's classic college hangout right across from Vashi railway station. Features a bustling 2nd-floor food court and steady student crowd.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 32,
+  "more_outlets_text": "+ 27 more food stalls on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Inorbit+Mall+Vashi",
+  "entertainment": [
+    "INOX Cinema",
+    "Timezone"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "clean_washrooms": true,
+    "parking": true
+  },
+  "osm_verified": true,
+  "osm_name": "Inorbit Mall, Vashi-Sanpada Link Road, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400705, India"
+}

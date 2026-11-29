@@ -158,6 +158,8 @@ interface StationCategoryItem {
 const STATION_CATEGORY_CONFIG: StationCategoryItem[] = [
   { id: 'bars', label: 'Bars & Taverns', icon: '🍸', badgeBg: 'bg-[#9B1B30]/10 text-[#9B1B30] border-[#9B1B30]/30', badgeActiveBg: 'bg-[#9B1B30] text-[#F4B41A] border-[#141518]' },
   { id: 'cafes', label: 'Cafés & Chai', icon: '☕', badgeBg: 'bg-[#C85A17]/10 text-[#C85A17] border-[#C85A17]/30', badgeActiveBg: 'bg-[#C85A17] text-white border-[#141518]' },
+  { id: 'fast_food_chains', label: 'Chains & Hubs', icon: '🍔', badgeBg: 'bg-[#D32F2F]/10 text-[#D32F2F] border-[#D32F2F]/30', badgeActiveBg: 'bg-[#D32F2F] text-white border-[#141518]' },
+  { id: 'local_fast_food', label: 'Local Street Food', icon: '🥪', badgeBg: 'bg-[#E65100]/10 text-[#E65100] border-[#E65100]/30', badgeActiveBg: 'bg-[#E65100] text-white border-[#141518]' },
   { id: 'nature_trails', label: 'Nature Trails', icon: '🌱', badgeBg: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30', badgeActiveBg: 'bg-[#1B5E20] text-white border-[#141518]' },
   { id: 'gardens', label: 'Gardens & Parks', icon: '🌿', badgeBg: 'bg-[#2E7D32]/10 text-[#2E7D32] border-[#2E7D32]/30', badgeActiveBg: 'bg-[#2E7D32] text-white border-[#141518]' },
   { id: 'waterfront', label: 'Waterfront & Beaches', icon: '🌊', badgeBg: 'bg-[#008080]/10 text-[#008080] border-[#008080]/30', badgeActiveBg: 'bg-[#008080] text-white border-[#141518]' },
@@ -173,7 +175,7 @@ const STATION_CATEGORY_CONFIG: StationCategoryItem[] = [
 ];
 
 interface DesiCardTheme {
-  type: 'bars' | 'cafes' | 'gardens' | 'nature_trails' | 'treks' | 'waterfront' | 'viewpoints' | 'heritage' | 'forts' | 'walks' | 'spiritual' | 'culture' | 'books' | 'bazaars';
+  type: 'bars' | 'cafes' | 'fast_food_chains' | 'local_fast_food' | 'gardens' | 'nature_trails' | 'treks' | 'waterfront' | 'viewpoints' | 'heritage' | 'forts' | 'walks' | 'spiritual' | 'culture' | 'books' | 'bazaars';
   posterBg: string;
   accentColor: string;
   stampIcon: string;
@@ -203,8 +205,38 @@ function getDesiCardTheme(place: Place): DesiCardTheme {
     };
   }
 
-  // 2. Food & Nightlife: Cafés, Irani Chai & Bakeries (#C85A17 Cutting Chai Orange & #FDF5E6 Cream)
-  if (cat === 'cafes' || nameLower.includes('chai') || nameLower.includes('irani') || nameLower.includes('sandwich') || nameLower.includes('bakery') || nameLower.includes('coffee')) {
+  // 2a. Fast Food Chains & Mall Hubs (#D32F2F Bold Red & #FFF8E1 Golden Mustard)
+  if (cat === 'fast_food_chains' || place.hub_type || (place.outlets && place.outlets.length > 0)) {
+    return {
+      type: 'fast_food_chains',
+      posterBg: 'bg-[#D32F2F]',
+      accentColor: '#FFF8E1',
+      stampIcon: '🍔',
+      tagLabel: 'FAST FOOD & CHAINS',
+      headerText: 'MADE IN MUMBAI',
+      personaQuote: 'A PERSON ON A SPRINT FOR MCD, KFC, BURGERS & LATE-NIGHT DRIVE-THRU',
+      marathiTitle: 'झटपट बर्गर • मॉल फूड कोर्ट',
+      subBadgeText: 'BURGER • FRIES • DRIVE-THRU',
+    };
+  }
+
+  // 2b. Local Bambaiyya Fast Food & Street Addas (#E65100 Zesty Amber & #FFF3E0 Chutney Cream)
+  if (cat === 'local_fast_food' || nameLower.includes('vada pav') || nameLower.includes('frankie') || nameLower.includes('pav bhaji') || nameLower.includes('misal')) {
+    return {
+      type: 'local_fast_food',
+      posterBg: 'bg-[#E65100]',
+      accentColor: '#FFF3E0',
+      stampIcon: '🥪',
+      tagLabel: 'ASLI KHAU GALLI',
+      headerText: 'MADE IN MUMBAI',
+      personaQuote: 'A PERSON WHO CRAVES HOT VADA PAV, BUTTER PAV BHAJI & CRISP FRANKIES',
+      marathiTitle: 'अस्सल वडापाव • खाऊ गल्ली',
+      subBadgeText: 'HOT VADA PAV • BUTTER PAV BHAJI',
+    };
+  }
+
+  // 2c. Food & Nightlife: Cafés, Irani Chai & Bakeries (#C85A17 Cutting Chai Orange & #FDF5E6 Cream)
+  if (cat === 'cafes' || nameLower.includes('chai') || nameLower.includes('irani') || nameLower.includes('bakery') || nameLower.includes('coffee')) {
     return {
       type: 'cafes',
       posterBg: 'bg-[#C85A17]',

@@ -1,0 +1,53 @@
+{
+  "id": "hub-dreams-mall-bhandup",
+  "slug": "dreams-mall-bhandup-west",
+  "name": "Dreams Mall & Carnival Cinema",
+  "short_name": "Dreams Mall Bhandup",
+  "category": "fast_food_chains",
+  "subcategory": "Bhandup Railway Station Entertainment Mall",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Bhandup West / LBS Marg",
+  "latitude": 19.1512,
+  "longitude": 72.9365,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "2 minutes walk from Bhandup railway station.",
+  "hiddenness_score": 0.32,
+  "vibe_score": 0.85,
+  "safety_score": 0.95,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Evening 4:30 PM – 8:30 PM",
+  "description": "High-density retail complex next to Bhandup station, packed with college students from Ramanand Arya D.A.V. College and commuters.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "subway",
+    "bhandup",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Floor",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground Floor",
+      "timing": "10:00 AM – 10:30 PM"
+    }
+  ]
+}

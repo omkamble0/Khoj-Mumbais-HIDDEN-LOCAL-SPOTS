@@ -1,0 +1,80 @@
+{
+  "id": "hub-infiniti-mall-andheri",
+  "slug": "infiniti-mall-andheri-youth-hub",
+  "name": "Infiniti Mall (Andheri West)",
+  "short_name": "Infiniti Andheri",
+  "category": "fast_food_chains",
+  "subcategory": "Oshiwara College Bunk & Fast Food Hub",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Andheri West / Oshiwara Link Road",
+  "latitude": 19.1415,
+  "longitude": 72.8315,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Well-patrolled, near DN Nagar Metro and Lokhandwala.",
+  "hiddenness_score": 0.4,
+  "vibe_score": 0.94,
+  "safety_score": 0.96,
+  "accessibility_score": 0.95,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 1:00 PM – 5:00 PM",
+  "description": "Original Oshiwara youth hotspot near Mithibai and Bhavan's colleges. Compact, vibrant food court with all top burger and fast-food chains.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 28,
+  "more_outlets_text": "+ 24 more food counters on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Infiniti+Mall+Andheri+West",
+  "entertainment": [
+    "PVR Cinema"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "clean_washrooms": true,
+    "parking": true
+  },
+  "osm_verified": true
+}

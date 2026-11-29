@@ -1,0 +1,98 @@
+{
+  "id": "hub-infiniti-mall-malad",
+  "slug": "infiniti-mall-malad-youth-hub",
+  "name": "Infiniti Mall",
+  "short_name": "Infiniti Malad",
+  "category": "fast_food_chains",
+  "subcategory": "Suburban Youth Adda & Mega Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Malad West / Link Road",
+  "latitude": 19.1848,
+  "longitude": 72.8342,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Well-lit suburban landmark on Link Road, 2 min walk from Malad West Metro Station.",
+  "hiddenness_score": 0.4,
+  "vibe_score": 0.94,
+  "safety_score": 0.96,
+  "accessibility_score": 0.93,
+  "crowd_level": 4,
+  "best_time_to_visit": "Weekday afternoons for spacious seating & student combos",
+  "description": "The quintessential Western Suburbs youth hangout on Link Road. Features an expansive 3rd-floor food court with all top burger and fast-food chains, just 2 mins from Malad West Metro Station.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda",
+    "plug-points",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "taco_bell",
+      "name": "Taco Bell",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 42,
+  "more_outlets_text": "+ 36 more food stalls on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Infiniti+Mall+Malad",
+  "entertainment": [
+    "Bounce Inc Trampoline",
+    "PVR INOX 4DX",
+    "Fun City Arcade"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "free_wifi": true,
+    "clean_washrooms": true,
+    "metro_connected": true,
+    "parking": true
+  },
+  "osm_verified": true
+}

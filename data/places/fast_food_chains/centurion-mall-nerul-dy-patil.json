@@ -1,0 +1,68 @@
+{
+  "id": "hub-centurion-mall-nerul",
+  "slug": "centurion-mall-nerul-dy-patil",
+  "name": "Centurion Mall (Nerul / DY Patil Hub)",
+  "short_name": "Centurion Mall Nerul",
+  "category": "fast_food_chains",
+  "subcategory": "College District Entertainment & Food Mall",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Navi Mumbai",
+  "neighborhood": "Nerul East / Sector 19A",
+  "latitude": 19.0345,
+  "longitude": 73.0212,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Opposite Nerul railway station and DY Patil Stadium.",
+  "hiddenness_score": 0.2,
+  "vibe_score": 0.89,
+  "safety_score": 0.96,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 1:00 PM – 6:30 PM",
+  "description": "Navi Mumbai's premier student hub right outside Nerul railway station. Buzzing with medical, dental, and engineering students from DY Patil University.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "nerul",
+    "dy-patil",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 1 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 1 Food Court",
+      "timing": "10:00 AM – 10:30 PM"
+    }
+  ]
+}

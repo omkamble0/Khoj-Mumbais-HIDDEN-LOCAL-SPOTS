@@ -1,0 +1,54 @@
+{
+  "id": "hub-sarvoday-mall-kalyan",
+  "slug": "sarvoday-mall-kalyan-west",
+  "name": "Sarvoday Mall (Kalyan West)",
+  "short_name": "Sarvoday Mall Kalyan",
+  "category": "fast_food_chains",
+  "subcategory": "Kalyan Town Center Shopping & Food Arcade",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Kalyan",
+  "neighborhood": "Kalyan West / Station Road",
+  "latitude": 19.2458,
+  "longitude": 73.1285,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Main Station Road shopping corridor.",
+  "hiddenness_score": 0.28,
+  "vibe_score": 0.86,
+  "safety_score": 0.95,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon & Evening 3:00 PM – 8:30 PM",
+  "description": "Popular shopping arcade in the heart of Kalyan West near the railway station. Features departmental retail, electronics, and fast-food counters.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "dominos",
+    "kalyan",
+    "kalyan-west",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Floor",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 1",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

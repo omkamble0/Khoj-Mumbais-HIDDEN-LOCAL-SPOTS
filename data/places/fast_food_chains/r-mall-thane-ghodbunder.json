@@ -1,0 +1,61 @@
+{
+  "id": "hub-r-mall-thane-ghodbunder",
+  "slug": "r-mall-thane-ghodbunder",
+  "name": "R-Mall (Thane West / Ghodbunder Road)",
+  "short_name": "R-Mall Thane",
+  "category": "fast_food_chains",
+  "subcategory": "Ghodbunder Road Shopping Mall & Food Court",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Thane",
+  "neighborhood": "Thane West / Manpada",
+  "latitude": 19.2315,
+  "longitude": 72.9752,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Prominent Ghodbunder Road junction with ample parking.",
+  "hiddenness_score": 0.28,
+  "vibe_score": 0.87,
+  "safety_score": 0.96,
+  "accessibility_score": 0.95,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon 2:30 PM – 7:00 PM",
+  "description": "Key shopping and entertainment mall on Ghodbunder Road. Features INOX multiplex, family entertainment center, and a bustling multi-brand food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "subway",
+    "thane",
+    "ghodbunder",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

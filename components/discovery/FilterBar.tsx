@@ -26,6 +26,8 @@ import {
   Sparkles,
   ShoppingBag,
   Wine,
+  UtensilsCrossed,
+  Flame,
   Coins,
   SlidersHorizontal,
   ChevronLeft,
@@ -86,12 +88,32 @@ const CATEGORIES: CategoryConfig[] = [
   {
     id: 'cafes',
     label: 'Cafés & Chai',
-    marathi: 'इराणी कॅफे • कटिंग चहा',
+    marathi: 'इराणी कॅफे • कॉफी',
     icon: <Coffee className="w-3.5 h-3.5" />,
     primary: '#C85A17',
     secondary: '#FDF5E6',
     border: '#C85A17',
-    vibe: 'Cutting Chai Orange & Cream: Bun maska & Irani nostalgia',
+    vibe: 'Cutting Chai & Roasteries: Bun maska, artisanal brews & Irani nostalgia',
+  },
+  {
+    id: 'fast_food_chains',
+    label: 'Fast Food Chains',
+    marathi: 'फास्ट फूड चेन्स • ड्राइव्ह-थ्रू',
+    icon: <UtensilsCrossed className="w-3.5 h-3.5" />,
+    primary: '#D32F2F',
+    secondary: '#FFF8E1',
+    border: '#D32F2F',
+    vibe: 'Bold Red & Golden Mustard: McD, KFC, Burger King, Domino\'s & Drive-Thrus',
+  },
+  {
+    id: 'local_fast_food',
+    label: 'Local Street Food',
+    marathi: 'स्थानिक खाऊगल्ली • वडापाव',
+    icon: <Flame className="w-3.5 h-3.5" />,
+    primary: '#E65100',
+    secondary: '#FFF3E0',
+    border: '#E65100',
+    vibe: 'Zesty Amber & Chutney Red: Vada Pav, Pav Bhaji, Sandwiches & Frankies',
   },
   {
     id: 'forts',
@@ -1197,7 +1219,7 @@ export default function FilterBar({
               {activeTab === 'category' && (
                 <div className="space-y-2 animate-in fade-in duration-100">
                   <div className="flex items-center justify-between text-[11px] font-mono font-bold text-sumi">
-                    <span>CURATED SANCTUARY THEMES (14 CATEGORIES)</span>
+                    <span>CURATED SANCTUARY THEMES (16 CATEGORIES)</span>
                     <span className="text-[10px] text-slate-500 font-normal">
                       {filters.category === 'all'
                         ? 'Showing all categories'

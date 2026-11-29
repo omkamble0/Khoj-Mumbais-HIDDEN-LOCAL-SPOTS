@@ -1,0 +1,104 @@
+{
+  "id": "hub-phoenix-marketcity-kurla",
+  "slug": "phoenix-marketcity-kurla-youth-hub",
+  "name": "Phoenix Marketcity",
+  "short_name": "Marketcity Kurla",
+  "category": "fast_food_chains",
+  "subcategory": "Mumbai's Largest Mega Mall & Youth Hub",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Kurla West / LBS Marg",
+  "latitude": 19.0864,
+  "longitude": 72.8887,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Well-patrolled indoor complex. Metro connected via Saki Naka.",
+  "hiddenness_score": 0.3,
+  "vibe_score": 0.95,
+  "safety_score": 0.97,
+  "accessibility_score": 0.94,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 1:00 PM – 5:00 PM for food court student deals",
+  "description": "Mumbai's biggest retail playground with 60+ dining brands, massive Dublin Square atrium, continuous heavy AC, and prime central suburb youth crowds.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda",
+    "plug-points",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Ground Floor Atrium",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "taco_bell",
+      "name": "Taco Bell",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "starbucks",
+      "name": "Starbucks Coffee",
+      "floor": "Ground Floor Dublin Square",
+      "timing": "9:00 AM – 12:00 AM"
+    }
+  ],
+  "total_outlets_count": 64,
+  "more_outlets_text": "+ 57 more food court counters on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Phoenix+Marketcity+Kurla",
+  "entertainment": [
+    "Timezone Arcade & Bowling",
+    "PVR INOX IMAX",
+    "Happy Planet"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "free_wifi": true,
+    "clean_washrooms": true,
+    "metro_connected": true,
+    "parking": true
+  },
+  "osm_verified": true
+}
