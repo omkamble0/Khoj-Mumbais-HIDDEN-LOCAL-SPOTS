@@ -1,0 +1,90 @@
+{
+  "id": "hub-viviana-mall-thane",
+  "slug": "viviana-mall-thane-youth-hub",
+  "name": "Viviana Mall",
+  "short_name": "Viviana Thane",
+  "category": "cafes",
+  "subcategory": "Thane's Premier Youth Mega Hub & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Thane West / EEH Service Road",
+  "latitude": 19.2088,
+  "longitude": 72.9719,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Safe, vibrant, 24/7 security on Eastern Express Highway.",
+  "hiddenness_score": 0.35,
+  "vibe_score": 0.95,
+  "safety_score": 0.97,
+  "accessibility_score": 0.92,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 1:00 PM – 5:30 PM",
+  "description": "Massive 1-million sq ft destination mall on Eastern Express Highway. Thane's undisputed college and youth adda with a sprawling 3rd-floor food court and multiple entertainment zones.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda",
+    "plug-points",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 56,
+  "more_outlets_text": "+ 51 more food court options on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Viviana+Mall+Thane",
+  "entertainment": [
+    "Cinepolis Megaplex",
+    "Fun City",
+    "Smaaash"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "free_wifi": true,
+    "clean_washrooms": true,
+    "parking": true
+  }
+}

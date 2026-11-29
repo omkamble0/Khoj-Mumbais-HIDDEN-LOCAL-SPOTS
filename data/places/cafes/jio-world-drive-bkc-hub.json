@@ -1,0 +1,68 @@
+{
+  "id": "hub-jio-world-drive-bkc",
+  "slug": "jio-world-drive-bkc-hub",
+  "name": "Jio World Drive (BKC)",
+  "short_name": "Jio World Drive",
+  "category": "cafes",
+  "subcategory": "BKC Open-Air Lifestyle Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹150–₹500 combos & cafes / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Bandra East / BKC",
+  "latitude": 19.0648,
+  "longitude": 72.8682,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Premier commercial district security, pedestrian boardwalk, and open pet-friendly courtyards.",
+  "hiddenness_score": 0.25,
+  "vibe_score": 0.97,
+  "safety_score": 0.99,
+  "accessibility_score": 0.96,
+  "crowd_level": 3,
+  "best_time_to_visit": "Late afternoon 4:00 PM – 9:00 PM (Breezy open plaza)",
+  "description": "Mumbai's premier contemporary open-air lifestyle mall in the Bandra Kurla Complex. Houses outdoor dining pavilions, rooftop drive-in cinema, and flagship fast food outlets.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "subway",
+    "bkc",
+    "open-air",
+    "ac-haven",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Courtyard",
+      "timing": "10:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 1 Concourse",
+      "timing": "10:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "starbucks",
+      "name": "Starbucks Reserve",
+      "floor": "Ground Piazza",
+      "timing": "8:00 AM – 12:00 AM"
+    }
+  ]
+}

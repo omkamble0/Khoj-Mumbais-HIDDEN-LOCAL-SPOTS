@@ -1,0 +1,61 @@
+{
+  "id": "hub-neptune-magnet-mall-bhandup",
+  "slug": "neptune-magnet-mall-bhandup",
+  "name": "Neptune Magnet Mall (Bhandup West)",
+  "short_name": "Neptune Mall",
+  "category": "cafes",
+  "subcategory": "Central Suburbs Sprawling Mega Mall",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Bhandup West / LBS Marg",
+  "latitude": 19.1585,
+  "longitude": 72.9422,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Main LBS Marg commercial stretch near Bhandup station.",
+  "hiddenness_score": 0.3,
+  "vibe_score": 0.86,
+  "safety_score": 0.95,
+  "accessibility_score": 0.96,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon 2:00 PM – 7:00 PM",
+  "description": "Expansive Eastern Suburbs mall on LBS Marg featuring Carnival Cinemas, large retail anchor stores, and a family fast food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "dominos",
+    "bhandup",
+    "lbs-marg",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 10:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 10:30 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

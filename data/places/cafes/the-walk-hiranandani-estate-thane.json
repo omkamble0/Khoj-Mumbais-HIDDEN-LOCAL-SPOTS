@@ -1,0 +1,75 @@
+{
+  "id": "hub-the-walk-hiranandani-thane",
+  "slug": "the-walk-hiranandani-estate-thane",
+  "name": "The Walk (Hiranandani Estate, Thane)",
+  "short_name": "The Walk Thane",
+  "category": "cafes",
+  "subcategory": "European Open-Air High Street & Food Promenade",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹120–₹350 combos / Free entry",
+  "price_level": 1,
+  "city": "Thane",
+  "neighborhood": "Thane West / Hiranandani Estate",
+  "latitude": 19.2525,
+  "longitude": 72.9782,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Pedestrian-only neo-classical cobblestone boulevard with 24x7 estate security.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.95,
+  "safety_score": 0.99,
+  "accessibility_score": 0.94,
+  "crowd_level": 3,
+  "best_time_to_visit": "Evening 5:30 PM – 10:00 PM (Breezy boulevard stroll)",
+  "description": "Thane's most picturesque open-air high street shopping promenade. Features cobblestone walkways, water fountains, and outdoor patios for all major fast-food brands.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "thane",
+    "open-air",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Boulevard",
+      "timing": "10:00 AM – 12:00 AM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Ground Boulevard",
+      "timing": "10:30 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Ground Boulevard",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground Boulevard",
+      "timing": "10:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Ground Boulevard",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ export type PlaceCategory =
   | 'all'
   | 'walks'
   | 'treks'
+  | 'nature_trails'
   | 'gardens'
   | 'cafes'
   | 'forts'

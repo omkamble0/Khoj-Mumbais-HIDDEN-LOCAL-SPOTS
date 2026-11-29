@@ -1,0 +1,54 @@
+{
+  "id": "hub-glomax-mall-kharghar",
+  "slug": "glomax-mall-kharghar",
+  "name": "Glomax Mall (Kharghar / Sector 19)",
+  "short_name": "Glomax Mall",
+  "category": "cafes",
+  "subcategory": "Kharghar Central Park Youth Mall",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Navi Mumbai",
+  "neighborhood": "Kharghar / Sector 19",
+  "latitude": 19.0482,
+  "longitude": 73.0695,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Close to Central Park and ISKCON Kharghar with quiet surroundings.",
+  "hiddenness_score": 0.35,
+  "vibe_score": 0.86,
+  "safety_score": 0.97,
+  "accessibility_score": 0.94,
+  "crowd_level": 2,
+  "best_time_to_visit": "Evening 4:00 PM – 8:00 PM",
+  "description": "Quiet modern shopping center in Kharghar near Central Park. Features Cinepolis screens and casual fast-food dining for local students.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "dominos",
+    "kharghar",
+    "navi-mumbai",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 10:30 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 1 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

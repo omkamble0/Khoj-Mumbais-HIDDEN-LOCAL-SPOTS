@@ -1,0 +1,68 @@
+{
+  "id": "hub-belapur-cbd-food-plaza",
+  "slug": "belapur-cbd-sector-11-food-plaza",
+  "name": "Belapur CBD Food Arcade (Sector 11)",
+  "short_name": "Belapur CBD Food Hub",
+  "category": "cafes",
+  "subcategory": "Navi Mumbai Financial Hub Food Court",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Navi Mumbai",
+  "neighborhood": "CBD Belapur / Sector 11",
+  "latitude": 19.0182,
+  "longitude": 73.0415,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Central government & banking corporate park with active surveillance.",
+  "hiddenness_score": 0.25,
+  "vibe_score": 0.88,
+  "safety_score": 0.97,
+  "accessibility_score": 0.97,
+  "crowd_level": 3,
+  "best_time_to_visit": "Lunch 12:30 PM – 3:00 PM & Evening",
+  "description": "Central dining and fast-food hub in Navi Mumbai's administrative and banking headquarters in Belapur. Serves RBI, NMMC, and shipping professionals.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "subway",
+    "dominos",
+    "belapur",
+    "cbd",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Floor Plaza",
+      "timing": "9:00 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Ground Floor Plaza",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground Floor Plaza",
+      "timing": "9:30 AM – 10:30 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Ground Floor Plaza",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "hub-sobo-central-tardeo",
+  "slug": "sobo-central-tardeo",
+  "name": "Sobo Central (Tardeo)",
+  "short_name": "Sobo Central",
+  "category": "cafes",
+  "subcategory": "Heritage South Mumbai Retail & Food Hub",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Tardeo / Haji Ali",
+  "latitude": 18.975839,
+  "longitude": 72.812094,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Main road frontage near Haji Ali dargah circle.",
+  "hiddenness_score": 0.35,
+  "vibe_score": 0.85,
+  "safety_score": 0.96,
+  "accessibility_score": 0.95,
+  "crowd_level": 3,
+  "best_time_to_visit": "Evening 4:00 PM – 8:00 PM",
+  "description": "One of Mumbai's historic first shopping centers located at Tardeo circle. Popular retail hub with budget fast-food options and clothing stores.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "subway",
+    "tardeo",
+    "haji-ali",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Floor",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 1",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ],
+  "osm_verified": true,
+  "osm_name": "Brand Factory, SoBo Central, Pandit Madan Mohan Malviya Marg, Haji Ali, Tulsi Wadi, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400034, India"
+}

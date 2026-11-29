@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-matunga-flower-spice-market",
+  "slug": "matunga-flower-spice-lanes",
+  "name": "Matunga Heritage Spice & Flower Lane",
+  "short_name": "Matunga Spice Lane",
+  "category": "bazaars",
+  "subcategory": "Fragrant Filter Coffee & Jasmine Arcade",
+  "spot_tier": "underrated",
+  "city": "Mumbai",
+  "neighborhood": "Matunga Central",
+  "latitude": 19.0278,
+  "longitude": 72.8562,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Safe, bustling traditional family neighborhood.",
+  "hiddenness_score": 0.61,
+  "vibe_score": 0.95,
+  "safety_score": 0.98,
+  "accessibility_score": 0.96,
+  "crowd_level": 2,
+  "best_time_to_visit": "Early morning (7:30 AM - 9:30 AM) when fresh filter coffee beans are ground",
+  "description": "A sensory walking arcade alive with the scent of fresh Mogra jasmine garlands, freshly roasted Chicory-infused coffee beans, banana chips, and vintage South Indian dispensaries.",
+  "vibe_tags": [
+    "jasmine-market",
+    "matunga",
+    "fresh-filter-coffee",
+    "sensory-bazaar"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "Free entry / Budget shopping",
+  "price_level": 1
+}

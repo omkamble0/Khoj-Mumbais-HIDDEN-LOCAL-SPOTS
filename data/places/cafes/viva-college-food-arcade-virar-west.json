@@ -1,0 +1,61 @@
+{
+  "id": "hub-viva-college-food-arcade-virar",
+  "slug": "viva-college-food-arcade-virar-west",
+  "name": "Viva College Food Arcade (Virar West)",
+  "short_name": "Viva Food Arcade Virar",
+  "category": "cafes",
+  "subcategory": "Northern MMR College District Fast-Food Hub",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Vasai-Virar",
+  "neighborhood": "Virar West / Bolinj",
+  "latitude": 19.4625,
+  "longitude": 72.8082,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Vibrant collegiate street with active campus security patrols.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.89,
+  "safety_score": 0.95,
+  "accessibility_score": 0.95,
+  "crowd_level": 4,
+  "best_time_to_visit": "Daytime 11:00 AM – 5:30 PM (Vibrant campus buzz)",
+  "description": "The collegiate heartbeat of Virar West around Viva College. Packed with branded fast-food chain outlets, tea tapris, roll joints, and students.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "dominos",
+    "virar",
+    "viva-college",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Arcade",
+      "timing": "10:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Ground Arcade",
+      "timing": "10:30 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Ground Arcade",
+      "timing": "11:00 AM – 11:00 PM"
+    }
+  ]
+}

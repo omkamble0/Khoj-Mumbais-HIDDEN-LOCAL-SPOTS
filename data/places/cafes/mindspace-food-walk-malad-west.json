@@ -1,0 +1,75 @@
+{
+  "id": "hub-mindspace-food-walk-malad",
+  "slug": "mindspace-food-walk-malad-west",
+  "name": "Mindspace Boulevard & Food Walk",
+  "short_name": "Mindspace Malad",
+  "category": "cafes",
+  "subcategory": "IT Corridor Open Plaza & Food Hub",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹350 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Malad West / Mindspace",
+  "latitude": 19.1782,
+  "longitude": 72.8345,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "24x7 tech park security with wide pedestrian landscaped walks.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.92,
+  "safety_score": 0.98,
+  "accessibility_score": 0.96,
+  "crowd_level": 4,
+  "best_time_to_visit": "Lunch 12:30 PM – 2:30 PM & Night 8:00 PM – 1:00 AM",
+  "description": "Vibrant corporate boulevard in Malad West opposite Inorbit Mall. Features a sprawling collection of fast-food drive-thrus, outdoor cafe terraces, and late-night food trucks.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "malad",
+    "mindspace",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Promenade",
+      "timing": "8:00 AM – 2:00 AM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Ground Promenade",
+      "timing": "10:00 AM – 1:00 AM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Ground Promenade",
+      "timing": "11:00 AM – 1:00 AM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground Promenade",
+      "timing": "9:00 AM – 12:00 AM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Ground Promenade",
+      "timing": "11:00 AM – 1:00 AM"
+    }
+  ]
+}

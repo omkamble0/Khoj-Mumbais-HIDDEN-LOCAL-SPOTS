@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-walkeshwar-kashi-math",
+  "slug": "walkeshwar-kashi-math-alley",
+  "name": "Walkeshwar Kashi Math",
+  "short_name": "Kashi Math",
+  "category": "spiritual",
+  "subcategory": "Ancient Goud Saraswat Brahmin Monastic Sanctuary",
+  "spot_tier": "hidden_gem",
+  "city": "Mumbai",
+  "neighborhood": "Walkeshwar, Malabar Hill",
+  "latitude": 18.9442,
+  "longitude": 72.7932,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Historic monastic property near Banganga. Modest attire requested.",
+  "hiddenness_score": 0.94,
+  "vibe_score": 0.97,
+  "safety_score": 0.98,
+  "accessibility_score": 0.89,
+  "crowd_level": 1,
+  "best_time_to_visit": "Late morning (10:00 AM - 12:00 PM) amidst ancient stone peace",
+  "description": "Perched above Banganga Tank, this 400-year-old math features weathered wooden verandas, sacred tulsi courtyards, samadhi shrines of saintly masters, and profound meditative silence.",
+  "vibe_tags": [
+    "monastic-quiet",
+    "banganga-enclave",
+    "stone-samadhi",
+    "walkeshwar"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "free",
+  "approx_cost": "Free",
+  "price_level": 0
+}

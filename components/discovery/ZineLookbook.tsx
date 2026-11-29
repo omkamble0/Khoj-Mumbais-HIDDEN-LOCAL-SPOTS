@@ -18,6 +18,7 @@ type CardViewSize = 'small' | 'medium';
 const CATEGORY_STYLES: Record<string, { bg: string; text: string; border: string }> = {
   bars: { bg: '#9B1B30', text: '#F4B41A', border: '#141518' },
   cafes: { bg: '#C85A17', text: '#FDF5E6', border: '#141518' },
+  nature_trails: { bg: '#1B5E20', text: '#E8F5E9', border: '#141518' },
   gardens: { bg: '#2E7D32', text: '#FFF9C4', border: '#141518' },
   treks: { bg: '#556B2F', text: '#FDF5E6', border: '#141518' },
   waterfront: { bg: '#008080', text: '#F08080', border: '#141518' },

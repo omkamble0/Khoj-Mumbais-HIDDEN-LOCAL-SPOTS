@@ -1,0 +1,74 @@
+{
+  "id": "hub-crystal-plaza-kharghar-20",
+  "slug": "crystal-plaza-kharghar-sector-20",
+  "name": "Crystal Plaza Food Court (Kharghar / Sector 20)",
+  "short_name": "Crystal Plaza Kharghar",
+  "category": "cafes",
+  "subcategory": "Kharghar High-Street Culinary Arcade",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Navi Mumbai",
+  "neighborhood": "Kharghar / Sector 20",
+  "latitude": 19.0412,
+  "longitude": 73.0725,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Well-lit high-street market boulevard near Hiranandani Kharghar.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.9,
+  "safety_score": 0.97,
+  "accessibility_score": 0.95,
+  "crowd_level": 4,
+  "best_time_to_visit": "Evening 6:00 PM – 11:00 PM (Lively suburban adda)",
+  "description": "The epicenter of Kharghar's evening youth life. Houses all top fast food chains side-by-side along with tea tapris, dessert parlors, and open seating.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "kharghar",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground High Street",
+      "timing": "10:00 AM – 12:30 AM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Ground High Street",
+      "timing": "10:30 AM – 11:30 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Ground High Street",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground High Street",
+      "timing": "10:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Ground High Street",
+      "timing": "11:00 AM – 11:30 PM"
+    }
+  ]
+}

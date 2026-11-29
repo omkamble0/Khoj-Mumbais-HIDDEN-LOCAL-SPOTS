@@ -1,0 +1,68 @@
+{
+  "id": "hub-little-world-mall-kharghar",
+  "slug": "little-world-mall-kharghar",
+  "name": "Little World Mall (Kharghar)",
+  "short_name": "Little World Mall",
+  "category": "cafes",
+  "subcategory": "Navi Mumbai Highway Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Navi Mumbai",
+  "neighborhood": "Kharghar / Sector 2",
+  "latitude": 19.0345,
+  "longitude": 73.0642,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Facing Sion-Panvel Highway right by Kharghar railway station.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.88,
+  "safety_score": 0.96,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 2:00 PM – 7:30 PM",
+  "description": "Kharghar's premier retail and youth entertainment hub right across from the railway station. Features Carnival Cinemas, game zones, and a complete fast-food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "subway",
+    "burger-king",
+    "kharghar",
+    "navi-mumbai",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 2 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 2 Food Court",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

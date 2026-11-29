@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-gaimukh-creek-boardwalk",
+  "slug": "gaimukh-creek-mangrove-boardwalk",
+  "name": "Gaimukh Mangrove Boardwalk",
+  "short_name": "Gaimukh Boardwalk",
+  "category": "nature_trails",
+  "subcategory": "Creek Estuary Wooden Nature Pathway",
+  "spot_tier": "hidden_gem",
+  "city": "Thane",
+  "neighborhood": "Ghodbunder Road, Thane",
+  "latitude": 19.2965,
+  "longitude": 72.9325,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Raised wooden boardwalk over creek mudflats with safety railings.",
+  "hiddenness_score": 0.89,
+  "vibe_score": 0.94,
+  "safety_score": 0.97,
+  "accessibility_score": 0.89,
+  "crowd_level": 1,
+  "best_time_to_visit": "Early sunrise (6:30 AM - 8:30 AM) to observe mudskippers and herons",
+  "description": "A recently constructed wooden boardwalk weaving through the dense mangrove estuary of Vasai Creek, offering serene waterside benches and views of distant green hills.",
+  "vibe_tags": [
+    "wooden-boardwalk",
+    "thane-creek",
+    "birdwatching",
+    "estuary-peace"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1511497584788-87676104235f?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "free",
+  "approx_cost": "Free Trail",
+  "price_level": 0
+}

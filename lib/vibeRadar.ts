@@ -21,7 +21,7 @@ export const VIBE_WINDOWS: VibeTimeWindow[] = [
     icon: '🌅',
     startHour: 5,
     endHour: 11.5,
-    recommendedCategories: ['walks', 'gardens', 'waterfront', 'heritage', 'spiritual'],
+    recommendedCategories: ['walks', 'nature_trails', 'gardens', 'waterfront', 'heritage', 'spiritual'],
     accentColor: '#10b981', // Emerald
   },
   {

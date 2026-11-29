@@ -1,0 +1,67 @@
+{
+  "id": "hub-raghuleela-mega-mall-kandivali",
+  "slug": "raghuleela-mega-mall-kandivali",
+  "name": "Raghuleela Mega Mall (Kandivali West)",
+  "short_name": "Raghuleela Kandivali",
+  "category": "cafes",
+  "subcategory": "Kandivali Suburban Mega Mall & Food Court",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Kandivali West / Poisar",
+  "latitude": 19.2078,
+  "longitude": 72.8365,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Adjacent to Kandivali railway station with heavy pedestrian footfall.",
+  "hiddenness_score": 0.22,
+  "vibe_score": 0.88,
+  "safety_score": 0.95,
+  "accessibility_score": 0.98,
+  "crowd_level": 4,
+  "best_time_to_visit": "Afternoon 3:00 PM – 7:30 PM",
+  "description": "Massive four-storey commercial and retail powerhouse next to Kandivali railway station. Features a grand atrium, INOX cinema, sprawling gaming zone, and complete food court.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "kfc",
+    "dominos",
+    "subway",
+    "kandivali",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "dominos",
+      "name": "Domino's Pizza",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 10:30 PM"
+    }
+  ]
+}

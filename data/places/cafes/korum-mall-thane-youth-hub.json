@@ -1,0 +1,80 @@
+{
+  "id": "hub-korum-mall-thane",
+  "slug": "korum-mall-thane-youth-hub",
+  "name": "Korum Mall",
+  "short_name": "Korum Thane",
+  "category": "cafes",
+  "subcategory": "Central Thane Food Court & College Adda",
+  "spot_tier": "underrated",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹250 combos / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Thane West / Cadbury Junction",
+  "latitude": 19.1994,
+  "longitude": 72.9648,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Right off Cadbury Junction, easy auto access.",
+  "hiddenness_score": 0.48,
+  "vibe_score": 0.91,
+  "safety_score": 0.95,
+  "accessibility_score": 0.94,
+  "crowd_level": 3,
+  "best_time_to_visit": "Afternoon 12:30 PM – 4:30 PM",
+  "description": "Thane's pioneer shopping hub at Cadbury Junction. Popular for its comfortable 3rd-floor food court and relaxed afternoon AC study spots.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "burger-king",
+    "kfc",
+    "subway",
+    "dominos",
+    "ac-haven",
+    "youth-adda"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "kfc",
+      "name": "KFC",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "burger_king",
+      "name": "Burger King",
+      "floor": "Level 3 Food Court",
+      "timing": "11:00 AM – 11:00 PM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Level 3 Food Court",
+      "timing": "10:30 AM – 11:00 PM"
+    }
+  ],
+  "total_outlets_count": 30,
+  "more_outlets_text": "+ 26 more food court outlets on Google Maps",
+  "more_outlets_url": "https://www.google.com/maps/search/food+restaurants+in+Korum+Mall+Thane",
+  "entertainment": [
+    "INOX Cinema",
+    "Timezone"
+  ],
+  "amenities": {
+    "heavy_ac": true,
+    "plug_points": true,
+    "clean_washrooms": true,
+    "parking": true
+  }
+}

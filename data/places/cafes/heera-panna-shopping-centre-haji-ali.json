@@ -1,0 +1,55 @@
+{
+  "id": "hub-heera-panna-haji-ali",
+  "slug": "heera-panna-shopping-centre-haji-ali",
+  "name": "Heera Panna Arcade (Haji Ali)",
+  "short_name": "Heera Panna Haji Ali",
+  "category": "cafes",
+  "subcategory": "Iconic South Mumbai Gadget & Fast-Food Arcade",
+  "spot_tier": "iconic",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹99–₹299 combos & shakes / Free entry",
+  "price_level": 1,
+  "city": "Mumbai",
+  "neighborhood": "Haji Ali / Mahalaxmi",
+  "latitude": 18.9782,
+  "longitude": 72.8125,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Adjacent to Haji Ali Juice Centre with heavy pedestrian activity and private arcade security.",
+  "hiddenness_score": 0.28,
+  "vibe_score": 0.91,
+  "safety_score": 0.97,
+  "accessibility_score": 0.96,
+  "crowd_level": 4,
+  "best_time_to_visit": "Late afternoon & evening 4:00 PM – 9:30 PM",
+  "description": "Mumbai's legendary retail and electronics arcade opposite Haji Ali. World-famous for late-night youth burger stops, fruit juices, and cutting-edge gadget shopping.",
+  "vibe_tags": [
+    "malls",
+    "fast-food",
+    "mcd",
+    "mcdonalds",
+    "subway",
+    "haji-ali",
+    "mahalaxmi",
+    "south-mumbai",
+    "food-court"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
+  "source": "curated_youth_hubs",
+  "hub_type": "mall",
+  "verification_status": "verified",
+  "outlets": [
+    {
+      "brand": "mcdonalds",
+      "name": "McDonald's",
+      "floor": "Ground Entrance",
+      "timing": "10:00 AM – 1:00 AM"
+    },
+    {
+      "brand": "subway",
+      "name": "Subway",
+      "floor": "Ground Floor",
+      "timing": "10:30 AM – 11:30 PM"
+    }
+  ]
+}

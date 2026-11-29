@@ -5,11 +5,11 @@ import { Place, PlaceCategory } from './types';
 // Statically bundled fallback for zero-failure reliability in serverless/webpack
 import fallbackPlaces from '../data/places_mumbai.json';
 
-const MUMBAI_DIR = path.join(process.cwd(), 'data', 'places_mumbai');
+const PLACES_DIR = path.join(process.cwd(), 'data', 'places');
 const SINGLE_FILE = path.join(process.cwd(), 'data', 'places_mumbai.json');
 
 /**
- * Loads all places across modular category files in data/places_mumbai/*.json
+ * Loads all places across modular category files in data/places/<category>/*.json
  * With multi-layer fallback to single JSON and statically bundled JSON.
  */
 export function getAllPlaces(): Place[] {
@@ -23,24 +23,30 @@ export function getAllPlaces(): Place[] {
       }
     }
 
-    // 2. Fallback to modular directory
-    if (fs.existsSync(MUMBAI_DIR)) {
-      const files = fs.readdirSync(MUMBAI_DIR).filter((f) => f.endsWith('.json'));
-      if (files.length > 0) {
-        let allPlaces: Place[] = [];
-        for (const file of files) {
-          const filePath = path.join(MUMBAI_DIR, file);
-          const content = fs.readFileSync(filePath, 'utf-8');
-          try {
-            const parsed: Place[] = JSON.parse(content);
-            allPlaces = allPlaces.concat(parsed);
-          } catch (err) {
-            console.error(`Error parsing ${file}:`, err);
+    // 2. Fallback to modular category directories
+    if (fs.existsSync(PLACES_DIR)) {
+      const categories = fs.readdirSync(PLACES_DIR);
+      let allPlaces: Place[] = [];
+      for (const cat of categories) {
+        const catPath = path.join(PLACES_DIR, cat);
+        if (fs.statSync(catPath).isDirectory()) {
+          const files = fs.readdirSync(catPath).filter((f) => f.endsWith('.json'));
+          for (const file of files) {
+            const filePath = path.join(catPath, file);
+            try {
+              const content = fs.readFileSync(filePath, 'utf-8');
+              const parsed: Place = JSON.parse(content);
+              if (parsed && parsed.id) {
+                allPlaces.push(parsed);
+              }
+            } catch (err) {
+              console.error(`Error parsing ${filePath}:`, err);
+            }
           }
         }
-        if (allPlaces.length > 0) {
-          return allPlaces;
-        }
+      }
+      if (allPlaces.length > 0) {
+        return allPlaces;
       }
     }
   } catch (error) {

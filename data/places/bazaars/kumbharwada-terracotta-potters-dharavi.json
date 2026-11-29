@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-kumbharwada-potters-colony",
+  "slug": "kumbharwada-terracotta-potters-dharavi",
+  "name": "Kumbharwada Artisan Colony",
+  "short_name": "Kumbharwada",
+  "category": "bazaars",
+  "subcategory": "100-Year-Old Terracotta Artisan Quarter",
+  "spot_tier": "hidden_gem",
+  "city": "Mumbai",
+  "neighborhood": "Dharavi / Sion",
+  "latitude": 19.0412,
+  "longitude": 72.8548,
+  "access_type": "public",
+  "safety_level": "high",
+  "safety_notes": "Active artisan potter settlement. Be respectful of working kilns and pottery wheels.",
+  "hiddenness_score": 0.9,
+  "vibe_score": 0.94,
+  "safety_score": 0.96,
+  "accessibility_score": 0.91,
+  "crowd_level": 2,
+  "best_time_to_visit": "Late morning (10:30 AM - 1:00 PM) to see raw clay drying on rooftops",
+  "description": "A 100-year-old terracotta settlement founded by Saurashtra potters, where narrow alleyways are stacked high with handcrafted earthen urns, diyas, and traditional spinning wheels.",
+  "vibe_tags": [
+    "terracotta-kilns",
+    "pottery-quarter",
+    "living-heritage",
+    "earthen-pots"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "Free entry / Budget shopping",
+  "price_level": 1
+}

@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-tungareshwar-stream-trail",
+  "slug": "tungareshwar-wildlife-sanctuary-trail",
+  "name": "Tungareshwar Stream Trail",
+  "short_name": "Tungareshwar Trail",
+  "category": "nature_trails",
+  "subcategory": "Mountain Jungle Valley & Cascading Streams",
+  "spot_tier": "hidden_gem",
+  "city": "Mumbai Region",
+  "neighborhood": "Vasai East",
+  "latitude": 19.4285,
+  "longitude": 72.9562,
+  "access_type": "public",
+  "safety_level": "medium",
+  "safety_notes": "Wilderness sanctuary. Carry drinking water and trekking shoes; avoid solitary night treks.",
+  "hiddenness_score": 0.89,
+  "vibe_score": 0.96,
+  "safety_score": 0.92,
+  "accessibility_score": 0.79,
+  "crowd_level": 1,
+  "best_time_to_visit": "Post-monsoon (September - November) when mountain streams run crystal clear",
+  "description": "A protected mountain wilderness plateau at 2,000 feet, featuring dense teak forests, hornbills, leopard corridors, cascading crystal streams, and deep Sahyadri silence.",
+  "vibe_tags": [
+    "jungle-trek",
+    "mountain-stream",
+    "vasai-wilds",
+    "sahyadri-canopy"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "free",
+  "approx_cost": "Free Trail",
+  "price_level": 0
+}

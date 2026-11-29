@@ -158,8 +158,9 @@ interface StationCategoryItem {
 const STATION_CATEGORY_CONFIG: StationCategoryItem[] = [
   { id: 'bars', label: 'Bars & Taverns', icon: '🍸', badgeBg: 'bg-[#9B1B30]/10 text-[#9B1B30] border-[#9B1B30]/30', badgeActiveBg: 'bg-[#9B1B30] text-[#F4B41A] border-[#141518]' },
   { id: 'cafes', label: 'Cafés & Chai', icon: '☕', badgeBg: 'bg-[#C85A17]/10 text-[#C85A17] border-[#C85A17]/30', badgeActiveBg: 'bg-[#C85A17] text-white border-[#141518]' },
-  { id: 'waterfront', label: 'Waterfront & Beaches', icon: '🌊', badgeBg: 'bg-[#008080]/10 text-[#008080] border-[#008080]/30', badgeActiveBg: 'bg-[#008080] text-white border-[#141518]' },
+  { id: 'nature_trails', label: 'Nature Trails', icon: '🌱', badgeBg: 'bg-[#1B5E20]/10 text-[#1B5E20] border-[#1B5E20]/30', badgeActiveBg: 'bg-[#1B5E20] text-white border-[#141518]' },
   { id: 'gardens', label: 'Gardens & Parks', icon: '🌿', badgeBg: 'bg-[#2E7D32]/10 text-[#2E7D32] border-[#2E7D32]/30', badgeActiveBg: 'bg-[#2E7D32] text-white border-[#141518]' },
+  { id: 'waterfront', label: 'Waterfront & Beaches', icon: '🌊', badgeBg: 'bg-[#008080]/10 text-[#008080] border-[#008080]/30', badgeActiveBg: 'bg-[#008080] text-white border-[#141518]' },
   { id: 'viewpoints', label: 'Cliffs & Views', icon: '🌅', badgeBg: 'bg-[#A11950]/10 text-[#A11950] border-[#A11950]/30', badgeActiveBg: 'bg-[#A11950] text-[#DAA520] border-[#141518]' },
   { id: 'heritage', label: 'Colonial Heritage', icon: '🏛️', badgeBg: 'bg-[#283593]/10 text-[#283593] border-[#283593]/30', badgeActiveBg: 'bg-[#283593] text-white border-[#141518]' },
   { id: 'walks', label: 'Village Walks', icon: '🚶', badgeBg: 'bg-[#CD5C5C]/10 text-[#CD5C5C] border-[#CD5C5C]/30', badgeActiveBg: 'bg-[#CD5C5C] text-white border-[#141518]' },
@@ -172,7 +173,7 @@ const STATION_CATEGORY_CONFIG: StationCategoryItem[] = [
 ];
 
 interface DesiCardTheme {
-  type: 'bars' | 'cafes' | 'gardens' | 'treks' | 'waterfront' | 'viewpoints' | 'heritage' | 'forts' | 'walks' | 'spiritual' | 'culture' | 'books' | 'bazaars';
+  type: 'bars' | 'cafes' | 'gardens' | 'nature_trails' | 'treks' | 'waterfront' | 'viewpoints' | 'heritage' | 'forts' | 'walks' | 'spiritual' | 'culture' | 'books' | 'bazaars';
   posterBg: string;
   accentColor: string;
   stampIcon: string;
@@ -217,7 +218,22 @@ function getDesiCardTheme(place: Place): DesiCardTheme {
     };
   }
 
-  // 3. Nature & Outdoors: Gardens & Botanical Parks (#2E7D32 Betel Leaf Green & #FFF9C4 Pale Lemon)
+  // 3a. Nature & Outdoors: Nature Trails & Mangrove Boardwalks (#1B5E20 Forest Pine & #E8F5E9 Mint)
+  if (cat === 'nature_trails' || nameLower.includes('nature trail') || nameLower.includes('boardwalk') || nameLower.includes('mangrove') || nameLower.includes('butterfly')) {
+    return {
+      type: 'nature_trails',
+      posterBg: 'bg-[#1B5E20]',
+      accentColor: '#E8F5E9',
+      stampIcon: '🌱',
+      tagLabel: 'WILD NATURE TRAIL',
+      headerText: 'MADE IN MUMBAI',
+      personaQuote: 'A PERSON WHO WALKS DEEP INTO MANGROVES & FOREST TRAILS',
+      marathiTitle: 'निसर्ग वाटा • हिरवा कोपरा',
+      subBadgeText: 'MANGROVE FORESTS • WILD TRAILS',
+    };
+  }
+
+  // 3b. Nature & Outdoors: Gardens & Botanical Parks (#2E7D32 Betel Leaf Green & #FFF9C4 Pale Lemon)
   if (cat === 'gardens' || nameLower.includes('garden') || nameLower.includes('park') || nameLower.includes('glade') || nameLower.includes('botanical')) {
     return {
       type: 'gardens',

@@ -1,0 +1,33 @@
+{
+  "id": "mumbai-st-john-baptist-ruins",
+  "slug": "st-john-baptist-church-ruins-seepz",
+  "name": "St. John the Baptist Church Ruins",
+  "short_name": "St. John Ruins",
+  "category": "spiritual",
+  "subcategory": "1579 Jesuit Ruin Engulfed by Ancient Ficus Roots",
+  "spot_tier": "hidden_gem",
+  "city": "Mumbai",
+  "neighborhood": "SEEPZ / Andheri East",
+  "latitude": 19.1235,
+  "longitude": 72.8765,
+  "access_type": "public",
+  "safety_level": "medium",
+  "safety_notes": "Located in green buffer zone near MIDC. Daylight visit advised.",
+  "hiddenness_score": 0.95,
+  "vibe_score": 0.96,
+  "safety_score": 0.93,
+  "accessibility_score": 0.84,
+  "crowd_level": 1,
+  "best_time_to_visit": "Early morning or overcast monsoon days for atmospheric mist",
+  "description": "Erected by Portuguese Jesuits in 1579, these roofless stone gothic arches and altar are dramatically reclaimed by giant banyan roots and wild ferns, creating an eerie, romantic monument.",
+  "vibe_tags": [
+    "gothic-ruins",
+    "jesuit-stone",
+    "banyan-roots",
+    "atmospheric"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?w=1000&auto=format&fit=crop&q=80",
+  "budget_tier": "free",
+  "approx_cost": "Free",
+  "price_level": 0
+}
