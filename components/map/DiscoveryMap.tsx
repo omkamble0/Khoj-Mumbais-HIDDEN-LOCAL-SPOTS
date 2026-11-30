@@ -46,10 +46,13 @@ interface DiscoveryMapProps {
 // Category Theme Accents
 const CATEGORY_COLORS: Record<string, { dot: string; border: string; bg: string }> = {
   cafes: { dot: '#d97706', border: '#b45309', bg: '#fffbeb' },      // Amber
+  fast_food_chains: { dot: '#D32F2F', border: '#B71C1C', bg: '#FFF8E1' }, // Bold Red / Mustard Gold
+  local_fast_food: { dot: '#E65100', border: '#BF360C', bg: '#FFF3E0' },  // Zesty Amber / Chutney
   bars: { dot: '#be185d', border: '#9d174d', bg: '#fdf2f8' },       // Deep Wine Rose
   forts: { dot: '#2563eb', border: '#1d4ed8', bg: '#eff6ff' },      // Blue
   walks: { dot: '#059669', border: '#047857', bg: '#ecfdf5' },      // Emerald Walk
   treks: { dot: '#15803d', border: '#166534', bg: '#f0fdf4' },      // Forest Trek
+  nature_trails: { dot: '#1B5E20', border: '#0D3310', bg: '#E8F5E9' }, // Forest Pine / Mint
   gardens: { dot: '#10b981', border: '#059669', bg: '#d1fae5' },    // Garden Green
   viewpoints: { dot: '#ff3e18', border: '#e52c07', bg: '#fff1ee' }, // Vermilion
   waterfront: { dot: '#0891b2', border: '#0e7490', bg: '#ecfeff' }, // Cyan

@@ -24,6 +24,18 @@ import initialPlacesData from '@/data/places_mumbai.json';
 // Default center: Mumbai (Bandra / Dadar central coordinates)
 const DEFAULT_MUMBAI_CENTER = { lat: 19.0418, lng: 72.8398 };
 
+// Memoized transit profile cache keyed by coordinates to avoid repeating ~150 station loops
+const transitProfileCache = new Map<string, ReturnType<typeof getSanctuaryTransitProfile>>();
+function getCachedTransitProfile(lat: number, lng: number) {
+  const key = `${lat.toFixed(4)},${lng.toFixed(4)}`;
+  let profile = transitProfileCache.get(key);
+  if (!profile) {
+    profile = getSanctuaryTransitProfile(lat, lng);
+    transitProfileCache.set(key, profile);
+  }
+  return profile;
+}
+
 // Brand and chain search aliases (e.g. typing 'mcd' surfaces all McDonald's outlets & malls)
 const BRAND_SEARCH_ALIASES: Record<string, string[]> = {
   mcd: ['mcd', 'mcdonald', 'mcdonalds', "mcdonald's", 'mcspicy', 'big mac', 'mcflurry'],
@@ -159,6 +171,7 @@ export default function HomePage() {
         ...place,
         distance_meters: Math.round(distance),
         composite_score: computeCompositeScore(place, distance),
+        transit_profile: getCachedTransitProfile(place.latitude, place.longitude),
       };
     });
   }, [allPlaces, userLocation]);
@@ -192,7 +205,7 @@ export default function HomePage() {
 
         // Transit proximity / Travelling options filter
         if (filters.transitAccess && filters.transitAccess !== 'all') {
-          const profile = getSanctuaryTransitProfile(place.latitude, place.longitude);
+          const profile = place.transit_profile || getCachedTransitProfile(place.latitude, place.longitude);
           if (filters.transitAccess === 'near_metro') {
             if (!profile.nearestMetro || profile.nearestMetro.distanceMeters > 1000) return false;
           } else if (filters.transitAccess === 'near_railway') {
@@ -206,7 +219,7 @@ export default function HomePage() {
 
         // Specific Transit Line / Corridor filtering
         if (filters.transitLine && filters.transitLine !== 'all') {
-          const profile = getSanctuaryTransitProfile(place.latitude, place.longitude);
+          const profile = place.transit_profile || getCachedTransitProfile(place.latitude, place.longitude);
           if (filters.transitLine === 'local') {
             const isLocalClosest =
               !profile.nearestMetro ||
@@ -392,6 +405,7 @@ export default function HomePage() {
           setSelectedPlace(null);
           refreshFavorites();
         }}
+        onFavoriteChange={refreshFavorites}
         onOpenReport={(p) => setReportingPlace(p)}
         onOpenTransit={(p) => {
           setSelectedPlace(p);

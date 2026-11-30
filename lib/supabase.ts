@@ -12,14 +12,18 @@ export async function getPlacesFromDb(): Promise<Place[]> {
   if (SUPABASE_URL && SUPABASE_KEY) {
     try {
       const endpoint = `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/places?select=*&order=id.asc`;
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 2000);
       const res = await fetch(endpoint, {
         headers: {
           'apikey': SUPABASE_KEY,
           'Authorization': `Bearer ${SUPABASE_KEY}`,
         },
+        signal: controller.signal,
         // Edge CDN Cache on Vercel/Next.js for 1 hour (Instant response, zero database exhaustion)
         next: { revalidate: 3600 },
       });
+      clearTimeout(timeoutId);
 
       if (res.ok) {
         const data = await res.json();
@@ -46,13 +50,17 @@ export async function getPlaceByIdFromDb(id: string): Promise<Place | undefined>
   if (SUPABASE_URL && SUPABASE_KEY) {
     try {
       const endpoint = `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/places?or=(id.eq.${id},slug.eq.${id})&limit=1`;
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 2000);
       const res = await fetch(endpoint, {
         headers: {
           'apikey': SUPABASE_KEY,
           'Authorization': `Bearer ${SUPABASE_KEY}`,
         },
+        signal: controller.signal,
         next: { revalidate: 3600 },
       });
+      clearTimeout(timeoutId);
 
       if (res.ok) {
         const data = await res.json();

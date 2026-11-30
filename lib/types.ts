@@ -71,6 +71,7 @@ export interface Place {
   source: string;
   distance_meters?: number;
   composite_score?: number;
+  transit_profile?: any;
 
   // Youth Hubs, Malls & Fast Food Chains
   hub_type?: 'mall' | 'food_hub' | 'standalone_drive_thru';

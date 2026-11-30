@@ -34,6 +34,7 @@ interface PlaceCardDrawerProps {
   onOpenReport: (place: Place) => void;
   onOpenTransit?: (place: Place) => void;
   onOpenSmartCommute?: (place: Place) => void;
+  onFavoriteChange?: (placeId: string, isFav: boolean) => void;
 }
 
 const FALLBACK_IMAGE =
@@ -57,6 +58,7 @@ export default function PlaceCardDrawer({
   onOpenReport,
   onOpenTransit,
   onOpenSmartCommute,
+  onFavoriteChange,
 }: PlaceCardDrawerProps) {
   const [isFavorited, setIsFavorited] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -97,6 +99,7 @@ export default function PlaceCardDrawer({
         setIsFavorited(true);
       }
       localStorage.setItem('hidden_favs', JSON.stringify(updated));
+      onFavoriteChange?.(place.id, !favs.includes(place.id));
     } catch (e) {
       console.error(e);
     }
