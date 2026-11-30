@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import './globals.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://khoj-mumbai.vercel.app'),
   title: 'KHOJ | खोज · Hyperlocal Discovery & Urban Transit Engine',
   description:
     'Discover 610+ verified hidden sanctuaries, transit corridors, and dining flagships across the Mumbai Metropolitan Region with real-time transit proximity.',
@@ -62,6 +63,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://images.unsplash.com" />
+        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+      </head>
       <body className="antialiased min-h-screen bg-wabi text-sumi font-sans selection:bg-vermilion selection:text-white">
         {children}
       </body>
