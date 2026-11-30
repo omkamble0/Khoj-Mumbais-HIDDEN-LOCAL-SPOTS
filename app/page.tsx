@@ -67,6 +67,8 @@ const BRAND_SEARCH_ALIASES: Record<string, string[]> = {
   'food court': ['food court', 'mall', 'malls'],
   'fast-food': ['fast-food', 'fast food', 'food court', 'food-court', 'burger', 'pizza', 'kfc', 'mcd', 'subway'],
   'fast food': ['fast-food', 'fast food', 'food court', 'food-court', 'burger', 'pizza', 'kfc', 'mcd', 'subway'],
+  'drive-thru': ['drive-thru', 'drive thru', 'drivethru'],
+  'drive thru': ['drive-thru', 'drive thru', 'drivethru'],
 };
 
 export default function HomePage() {
@@ -259,7 +261,14 @@ export default function HomePage() {
           // Mall hub keyword matching
           const mMall = (query === 'mall' || query === 'malls') && place.hub_type === 'mall';
 
-          if (!mName && !mShort && !mDesc && !mNeighbor && !mCat && !mTags && !mCost && !mOutlet && !mMall) {
+          // Drive-thru keyword matching
+          const mDriveThru = (query.includes('drive-thru') || query.includes('drive thru')) && (
+            Boolean(place.outlets?.some((o) => o.has_drive_thru)) ||
+            place.description.toLowerCase().includes('drive-thru') ||
+            place.vibe_tags.some((t) => t.includes('drive-thru'))
+          );
+
+          if (!mName && !mShort && !mDesc && !mNeighbor && !mCat && !mTags && !mCost && !mOutlet && !mMall && !mDriveThru) {
             return false;
           }
         }

@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { Place, FilterState } from '@/lib/types';
-import { formatDistance } from '@/lib/scoring';
+import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
 import { ArrowUpRight, ChevronLeft, ChevronRight, Zap, List, LayoutGrid, MapPin } from 'lucide-react';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow } from '@/lib/vibeRadar';
 
@@ -157,7 +157,7 @@ export default function ZineLookbook({
                 {/* Left Thumbnail */}
                 <div className="w-18 h-18 sm:w-20 sm:h-20 rounded-xl overflow-hidden border-2 border-sumi flex-shrink-0 bg-sumi-900 relative">
                   <img
-                    src={place.photo_url}
+                    src={getOptimizedImageUrl(place.photo_url, 240)}
                     alt={place.name}
                     loading="lazy"
                     onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}
@@ -223,7 +223,7 @@ export default function ZineLookbook({
                 {/* Photo Header */}
                 <div className="relative h-28 sm:h-36 w-full bg-sumi-900 overflow-hidden border-b-2 border-sumi flex-shrink-0">
                   <img
-                    src={place.photo_url}
+                    src={getOptimizedImageUrl(place.photo_url, 600)}
                     alt={place.name}
                     loading="lazy"
                     onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}

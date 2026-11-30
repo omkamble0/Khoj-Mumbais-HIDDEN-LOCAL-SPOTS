@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useMemo } from 'react';
 import { Place } from '@/lib/types';
-import { formatDistance } from '@/lib/scoring';
+import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow } from '@/lib/vibeRadar';
 import { getSanctuaryTransitProfile, formatTransitDistance, formatTransitProximity } from '@/lib/transit';
 import {
@@ -195,8 +195,9 @@ export default function PlaceCardDrawer({
             className="flex items-center gap-3 cursor-pointer"
           >
             <img
-              src={place.photo_url}
+              src={getOptimizedImageUrl(place.photo_url, 200)}
               alt={place.name}
+              loading="lazy"
               onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}
               className="w-14 h-14 rounded-xl object-cover border-2 border-sumi shadow-xs flex-shrink-0"
             />
@@ -259,7 +260,7 @@ export default function PlaceCardDrawer({
         {/* 1. Cinematic Hero Photo (Expansive view with safe spacing) */}
         <div className="relative h-60 sm:h-64 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden">
           <img
-            src={place.photo_url}
+            src={getOptimizedImageUrl(place.photo_url, 900)}
             alt={place.name}
             onError={(e) => {
               (e.target as HTMLImageElement).src = FALLBACK_IMAGE;

@@ -237,6 +237,26 @@ const CATEGORIES: CategoryConfig[] = [
   },
 ];
 
+const FAST_FOOD_BRAND_CHIPS = [
+  { id: 'all_ff', label: 'All Chains', emoji: '✨', query: '' },
+  { id: 'mcd', label: "McDonald's", emoji: '🍔', query: 'mcd' },
+  { id: 'kfc', label: 'KFC', emoji: '🍗', query: 'kfc' },
+  { id: 'bk', label: 'Burger King', emoji: '👑', query: 'burger king' },
+  { id: 'dominos', label: "Domino's", emoji: '🍕', query: 'dominos' },
+  { id: 'subway', label: 'Subway', emoji: '🥪', query: 'subway' },
+  { id: 'drive_thru', label: 'Drive-Thru', emoji: '🚗', query: 'drive-thru' },
+];
+
+const LOCAL_FOOD_CHIPS = [
+  { id: 'all_lf', label: 'All Street Food', emoji: '✨', query: '' },
+  { id: 'vada_pav', label: 'Vada Pav', emoji: '🥔', query: 'vada pav' },
+  { id: 'sandwich', label: 'Sandwiches', emoji: '🥪', query: 'sandwich' },
+  { id: 'frankie', label: 'Frankies & Rolls', emoji: '🌯', query: 'frankie' },
+  { id: 'pav_bhaji', label: 'Pav Bhaji', emoji: '🥘', query: 'pav bhaji' },
+  { id: 'misal', label: 'Misal', emoji: '🥣', query: 'misal' },
+  { id: 'juice', label: 'Juices & Shakes', emoji: '🧃', query: 'juice' },
+];
+
 const SPOT_TIERS: { id: SpotTier; label: string; badge: string; desc: string }[] = [
   { id: 'all', label: 'All Curation Tiers', badge: 'ALL', desc: 'Every curated sanctuary' },
   { id: 'hidden_gem', label: '✦ Hidden Gems', badge: 'HIDDEN', desc: 'Under-the-radar, zero commercial footprint' },
@@ -642,6 +662,36 @@ export default function FilterBar({
           )}
         </button>
       </div>
+
+      {/* ─────────────────────────────────────────────────────────────
+          1b. CONTEXTUAL BRAND & CUISINE QUICK CHIPS
+          Shown when Fast Food Chains or Local Street Food is active
+          ───────────────────────────────────────────────────────────── */}
+      {(filters.category === 'fast_food_chains' || filters.category === 'local_fast_food') && (
+        <div className="flex items-center gap-1.5 overflow-x-auto sliding-bar py-1 px-0.5 select-none animate-in fade-in duration-150">
+          <span className="text-[10px] font-mono font-black uppercase text-sumi/70 flex-shrink-0 pr-1.5 border-r border-sumi/20">
+            {filters.category === 'fast_food_chains' ? 'CHAIN BRANDS' : 'DESI STAPLES'}:
+          </span>
+          {(filters.category === 'fast_food_chains' ? FAST_FOOD_BRAND_CHIPS : LOCAL_FOOD_CHIPS).map((chip) => {
+            const isActive = chip.query === '' ? !filters.searchQuery : filters.searchQuery.toLowerCase() === chip.query.toLowerCase();
+            return (
+              <button
+                key={chip.id}
+                type="button"
+                onClick={() => onChange({ searchQuery: chip.query })}
+                className={`flex items-center gap-1 px-2.5 py-0.5 rounded-lg border text-xs font-mono font-bold whitespace-nowrap transition-all flex-shrink-0 active:scale-95 ${
+                  isActive
+                    ? 'bg-sumi text-wabi border-sumi shadow-xs font-black'
+                    : 'bg-white/90 hover:bg-white text-sumi border-sumi/30 hover:border-sumi'
+                }`}
+              >
+                <span>{chip.emoji}</span>
+                <span>{chip.label}</span>
+              </button>
+            );
+          })}
+        </div>
+      )}
 
       {/* ─────────────────────────────────────────────────────────────
           2. ACTIVE FILTER TRAY (Contained tactile paper bar)

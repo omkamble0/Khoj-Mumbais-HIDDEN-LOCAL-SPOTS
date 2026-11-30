@@ -53,3 +53,16 @@ export function computeCompositeScore(place: Place, distanceMeters: number): num
   return Math.round(score * 100) / 100;
 }
 
+/**
+ * Transforms external Unsplash URLs into lightweight, device-appropriate WebP/AVIF images.
+ * Defaults to 800px width and 75% compression to drastically save mobile bandwidth.
+ */
+export function getOptimizedImageUrl(url?: string, width: number = 800): string {
+  if (!url) return '';
+  if (url.includes('images.unsplash.com')) {
+    const base = url.split('?')[0];
+    return `${base}?w=${width}&auto=format&fit=crop&q=75`;
+  }
+  return url;
+}
+
