@@ -619,7 +619,15 @@ export default function PlaceCardDrawer({
                   <span className="text-xs sm:text-sm font-bold text-sumi">
                     {place.approx_cost || (place.budget_tier === 'free' ? 'Free Public Access' : 'Moderate')}
                   </span>
-                  <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-sumi/10 uppercase text-slate-700">
+                  <span className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded-full uppercase border ${
+                    place.budget_tier === 'free'
+                      ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
+                      : place.budget_tier === 'pocket_friendly'
+                      ? 'bg-amber-100 text-amber-800 border-amber-300'
+                      : place.budget_tier === 'moderate'
+                      ? 'bg-sky-100 text-sky-800 border-sky-300'
+                      : 'bg-purple-100 text-purple-800 border-purple-300'
+                  }`}>
                     {place.budget_tier === 'free'
                       ? '₹0 Free'
                       : place.budget_tier === 'pocket_friendly'
@@ -763,9 +771,10 @@ export default function PlaceCardDrawer({
                 onClick={() => onOpenSmartCommute(place)}
                 className="w-full flex items-center justify-center gap-2 bg-sumi hover:bg-slate-800 text-white font-mono font-bold py-2.5 px-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
               >
-                <Zap className="w-4 h-4 text-amber-300" />
-                <span>PLAN FOOLPROOF COMMUTE (FAST/SLOW & CROWD RADAR)</span>
-                <ArrowRight className="w-4 h-4" />
+                <Zap className="w-4 h-4 text-amber-300 flex-shrink-0" />
+                <span className="truncate">PLAN FOOLPROOF COMMUTE</span>
+                <span className="hidden sm:inline text-[10px] text-amber-300 font-normal ml-0.5">(FAST/SLOW & CROWD)</span>
+                <ArrowRight className="w-4 h-4 flex-shrink-0" />
               </button>
             )}
 
@@ -786,7 +795,7 @@ export default function PlaceCardDrawer({
           </div>
 
           {/* Vibe Tags Strip (At the very end of the card) */}
-          <div className="pt-3 pb-2 border-t border-sumi/15">
+          <div className="pt-3 pb-8 md:pb-3 border-t border-sumi/15">
             <div className="flex flex-wrap gap-1.5 sm:gap-2">
               {place.vibe_tags.map((tag) => (
                 <span

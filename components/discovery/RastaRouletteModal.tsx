@@ -3,7 +3,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Place, PlaceCategory } from '@/lib/types';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow, rollRastaRoulette } from '@/lib/vibeRadar';
-import { formatDistance } from '@/lib/scoring';
+import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
 import {
   Dices,
   Navigation,
@@ -443,7 +443,7 @@ export default function RastaRouletteModal({
                   {/* Photo Header */}
                   <div className="relative h-48 sm:h-52 w-full bg-sumi-900 border-b-2 border-sumi overflow-hidden">
                     <img
-                      src={winnerPlace.photo_url}
+                      src={getOptimizedImageUrl(winnerPlace.photo_url, 600)}
                       alt={winnerPlace.name}
                       className="w-full h-full object-cover"
                     />
@@ -520,7 +520,7 @@ export default function RastaRouletteModal({
                     <div className="bg-wabi border-2 border-sumi rounded-2xl overflow-hidden shadow-riso-sm flex flex-col justify-between hover:border-vermilion transition-all group">
                       <div>
                         <div className="relative h-32 w-full bg-sumi-900 border-b border-sumi overflow-hidden">
-                          <img src={duelPair[0].photo_url} alt={duelPair[0].name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                          <img src={getOptimizedImageUrl(duelPair[0].photo_url, 400)} alt={duelPair[0].name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                           <div className="absolute top-2 left-2 px-2 py-0.5 rounded bg-sumi text-wabi text-[10px] font-mono font-bold uppercase">
                             CONTENDER A
                           </div>
@@ -555,7 +555,7 @@ export default function RastaRouletteModal({
                     <div className="bg-wabi border-2 border-sumi rounded-2xl overflow-hidden shadow-riso-sm flex flex-col justify-between hover:border-vermilion transition-all group">
                       <div>
                         <div className="relative h-32 w-full bg-sumi-900 border-b border-sumi overflow-hidden">
-                          <img src={duelPair[1].photo_url} alt={duelPair[1].name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                          <img src={getOptimizedImageUrl(duelPair[1].photo_url, 400)} alt={duelPair[1].name} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
                           <div className="absolute top-2 left-2 px-2 py-0.5 rounded bg-rose-600 text-white text-[10px] font-mono font-bold uppercase">
                             CONTENDER B
                           </div>
