@@ -198,7 +198,8 @@ export default function Header({
               title="Mumbai Local Train & Metro Smart Directions"
             >
               <Train className="w-3.5 h-3.5 text-rose-600" />
-              <span>LOCAL & METRO</span>
+              <span className="hidden sm:inline">LOCAL & METRO</span>
+              <span className="sm:hidden">TRANSIT</span>
             </button>
           </div>
 

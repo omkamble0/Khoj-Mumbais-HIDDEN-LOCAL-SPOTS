@@ -256,8 +256,8 @@ export default function PlaceCardDrawer({
           <div className="w-12 h-1.5 bg-sumi/40 rounded-full hover:bg-sumi/60 transition-colors" />
         </div>
 
-        {/* 1. Cinematic Hero Photo (Expansive view) */}
-        <div className="relative h-52 sm:h-64 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden">
+        {/* 1. Cinematic Hero Photo (Expansive view with safe spacing) */}
+        <div className="relative h-60 sm:h-64 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden">
           <img
             src={place.photo_url}
             alt={place.name}
@@ -270,17 +270,17 @@ export default function PlaceCardDrawer({
           <div className="absolute inset-0 bg-riso-dots opacity-20 pointer-events-none" />
           
           {/* Top dark gradient vignette for readable buttons */}
-          <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-black/70 to-transparent pointer-events-none z-10" />
+          <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/80 via-black/40 to-transparent pointer-events-none z-10" />
 
           {/* Bottom dark gradient vignette for bottom badges */}
-          <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/70 to-transparent pointer-events-none z-10" />
+          <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-black/80 to-transparent pointer-events-none z-10" />
 
           {/* Top Header Bar Over Photo */}
           <div className="absolute top-2.5 sm:top-3.5 inset-x-2.5 sm:inset-x-3.5 flex items-center justify-between gap-2 z-20 pointer-events-none">
             {/* Top Left: Category & Tier Badges (Compact & clean, never overlaps) */}
             <div className="flex items-center gap-1.5 min-w-0 pointer-events-auto">
               <span className="px-2.5 py-1 rounded-lg text-xs font-mono font-black uppercase tracking-wider bg-sumi/90 text-wabi border border-white/20 shadow-sm truncate">
-                {place.category.toUpperCase()}
+                {place.category.toUpperCase().replace('_', ' ')}
               </span>
               <span className={`px-2 py-1 rounded-lg text-xs font-mono font-black uppercase border shadow-sm truncate ${
                 place.spot_tier === 'iconic'
@@ -294,7 +294,7 @@ export default function PlaceCardDrawer({
             </div>
 
             {/* Top Right: Unified Glass Action Cluster (Save, Minimize, Close) */}
-            <div className="flex items-center gap-1 bg-sumi/80 backdrop-blur-md border border-white/20 rounded-xl p-0.5 shadow-sm pointer-events-auto flex-shrink-0">
+            <div className="flex items-center gap-1 bg-sumi/90 backdrop-blur-md border border-white/20 rounded-xl p-0.5 shadow-md pointer-events-auto flex-shrink-0">
               <button
                 type="button"
                 onClick={toggleFavorite}
@@ -304,6 +304,7 @@ export default function PlaceCardDrawer({
                     : 'text-white hover:bg-white/20'
                 }`}
                 title="Save to favorites"
+                aria-label="Save to favorites"
               >
                 <Heart className={`w-4 h-4 ${isFavorited ? 'fill-current' : ''}`} />
               </button>
@@ -312,6 +313,7 @@ export default function PlaceCardDrawer({
                 onClick={() => setIsMobileMinimized(true)}
                 className="p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors md:hidden"
                 title="Minimize to peek card (explore map & lines)"
+                aria-label="Minimize drawer"
               >
                 <ChevronDown className="w-4 h-4" />
               </button>
@@ -320,33 +322,26 @@ export default function PlaceCardDrawer({
                 onClick={onClose}
                 className="p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors"
                 title="Close place"
+                aria-label="Close place"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
           </div>
 
-          {/* Bottom Badges Over Photo (Clean, positioned at bottom corners) */}
+          {/* Bottom Badges Over Photo (Clean & uncluttered: Distance + Cost only) */}
           <div className="absolute bottom-2.5 sm:bottom-3.5 inset-x-2.5 sm:inset-x-3.5 flex items-center justify-between gap-2 z-20 pointer-events-none">
             {place.distance_meters !== undefined ? (
-              <span className="px-2.5 py-0.5 rounded-lg text-[11px] font-mono font-bold bg-black/60 text-white backdrop-blur-md border border-white/20 shadow-sm pointer-events-auto">
+              <span className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-black/75 text-white backdrop-blur-md border border-white/20 shadow-sm pointer-events-auto">
                 📍 {formatDistance(place.distance_meters)} away
               </span>
             ) : <span />}
 
-            <div className="flex items-center gap-1.5 pointer-events-auto">
-              {place.approx_cost && (
-                <span className="px-2.5 py-0.5 rounded-lg text-[11px] font-mono font-bold bg-amber-400 text-sumi border border-amber-600 shadow-sm">
-                  🪙 {place.approx_cost}
-                </span>
-              )}
-              {peakInfo.isPeaking && (
-                <span className="px-2 py-0.5 rounded-lg text-[10px] font-mono font-black uppercase bg-emerald-600 text-white border border-emerald-400 shadow-sm flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
-                  <span>PEAK TIME</span>
-                </span>
-              )}
-            </div>
+            {place.approx_cost && (
+              <span className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-amber-400 text-sumi border border-amber-600 shadow-sm pointer-events-auto truncate max-w-[200px]">
+                🪙 {place.approx_cost}
+              </span>
+            )}
           </div>
         </div>
 
