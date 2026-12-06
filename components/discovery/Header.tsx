@@ -1,9 +1,11 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { Compass, LocateFixed, Search, Map, LayoutGrid, Heart, Dices, Train } from 'lucide-react';
+import Link from 'next/link';
+import { Compass, LocateFixed, Search, Map, LayoutGrid, Heart, Dices, Train, User, LogOut } from 'lucide-react';
 import FilterBar from './FilterBar';
 import { FilterState } from '@/lib/types';
+import { supabase } from '@/lib/supabaseClient';
 import TactileSliderBar from '@/components/transit/TactileSliderBar';
 
 interface HeaderProps {
@@ -48,7 +50,29 @@ export default function Header({
   onToggleTransitOverlay,
 }: HeaderProps) {
   const [localQuery, setLocalQuery] = useState(searchQuery);
+  const [userEmail, setUserEmail] = useState<string | null>(null);
   const ribbonContainerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!supabase) return;
+    let active = true;
+    supabase.auth.getUser().then(({ data }) => {
+      if (active) setUserEmail(data.user?.email ?? null);
+    });
+    const { data: listener } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (active) setUserEmail(session?.user?.email ?? null);
+    });
+    return () => {
+      active = false;
+      listener.subscription.unsubscribe();
+    };
+  }, []);
+
+  const handleSignOut = async () => {
+    if (!supabase) return;
+    await supabase.auth.signOut();
+    setUserEmail(null);
+  };
 
   useEffect(() => {
     setLocalQuery(searchQuery);
@@ -163,6 +187,29 @@ export default function Header({
                 <LocateFixed className={`w-4 h-4 sm:w-3.5 sm:h-3.5 ${hasUserLocation ? 'text-emerald-700' : 'text-vermilion'} ${isLocating ? 'animate-spin' : ''}`} />
                 <span className="hidden lg:inline">{isLocating ? '...' : hasUserLocation ? 'GPS ON' : 'NEAR ME'}</span>
               </button>
+
+              {userEmail ? (
+                <button
+                  type="button"
+                  onClick={handleSignOut}
+                  className="p-1.5 sm:px-2.5 sm:py-1 min-h-[34px] min-w-[34px] bg-sumi text-wabi hover:bg-vermilion border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold active:scale-95 transition-colors flex items-center justify-center gap-1"
+                  title={`Signed in as ${userEmail} — Click to sign out`}
+                  aria-label="Sign out"
+                >
+                  <LogOut className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-amber-300" />
+                  <span className="hidden lg:inline truncate max-w-[90px]">{userEmail.split('@')[0]}</span>
+                </button>
+              ) : (
+                <Link
+                  href="/login"
+                  className="p-1.5 sm:px-2.5 sm:py-1 min-h-[34px] min-w-[34px] bg-wabi/95 hover:bg-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold text-sumi active:scale-95 transition-transform flex items-center justify-center gap-1"
+                  title="Sign in to KHOJ"
+                  aria-label="Sign in"
+                >
+                  <User className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-sumi" />
+                  <span className="hidden lg:inline">LOGIN</span>
+                </Link>
+              )}
             </div>
           </div>
         </div>
