@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Andheri West",
-  "latitude": 19.1211,
-  "longitude": 72.8398,
+  "latitude": 19.120572,
+  "longitude": 72.840193,
   "access_type": "public",
   "safety_level": "medium",
   "safety_notes": "Steep stone steps to the summit. Safety railings installed; visit before dusk.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJcxbdo9DJ5zsRiTqYo7MrDMk",
-  "gmaps_address": "Gilbert hill, Sagar City, Andheri West, Mumbai, Maharashtra 400058, India"
+  "gmaps_address": "Gilbert hill, Sagar City, Andheri West, Mumbai, Maharashtra 400058, India",
+  "source_url": "https://maps.google.com/?cid=14487002151887846025&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

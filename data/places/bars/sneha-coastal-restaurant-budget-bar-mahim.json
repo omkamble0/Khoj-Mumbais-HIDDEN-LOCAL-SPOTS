@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Mahim West / Near Paradise Cinema",
-  "latitude": 19.0345,
-  "longitude": 72.8425,
+  "latitude": 19.038116,
+  "longitude": 72.841942,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-loved family and working-class eatery. Safe, humble, and clean.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJpTIeetLO5zsRmmLxiyXhU9w",
+  "gmaps_address": "shop no 7, EIDU Manzil, 76A, Lady Jamshedji Rd, next to Mangalore store, Wanjawadi, Mahim West, Mahim, Mumbai, Maharashtra 400016, India",
+  "source_url": "https://maps.google.com/?cid=15876280662789022362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

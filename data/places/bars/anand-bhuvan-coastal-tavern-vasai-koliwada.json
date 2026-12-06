@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Vasai / MMR",
   "neighborhood": "Vasai Gaothan / Koliwada Jetty",
-  "latitude": 19.3365,
-  "longitude": 72.8042,
+  "latitude": 19.372828,
+  "longitude": 72.822793,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Peaceful heritage fishing hamlet. Very hospitable and safe.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJO9EvRoCv5zsRoNapgXVO714",
+  "gmaps_address": "Shop no.7, 1st floor, Rejoy bldg.,Mary Villa, opp canara bank, near Sunil gym,vasai (W) 401201 Vasai Station Road, Mary Villa, Main road, Navghar Manikpur, Manickpur, Vasai West, Vasai-Virar, Maharashtra 401202, India",
+  "source_url": "https://maps.google.com/?cid=6840772625592604320&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

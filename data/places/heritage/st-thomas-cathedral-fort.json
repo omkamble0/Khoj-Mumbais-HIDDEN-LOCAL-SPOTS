@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Horniman Circle, Fort",
-  "latitude": 18.9324,
-  "longitude": 72.8338,
+  "latitude": 18.9319,
+  "longitude": 72.833685,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Active church. Modest dress recommended; peaceful sanctuary.",
@@ -32,5 +32,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJU5P-qdzR5zsR6SylFFDnNbc",
-  "gmaps_address": "3, Veer Nariman Rd, near Bombay House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India"
+  "gmaps_address": "3, Veer Nariman Rd, near Bombay House, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=13201712213836246249&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

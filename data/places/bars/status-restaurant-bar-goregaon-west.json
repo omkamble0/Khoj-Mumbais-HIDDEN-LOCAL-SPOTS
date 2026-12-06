@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Goregaon West",
-  "latitude": 19.1685,
-  "longitude": 72.8348,
+  "latitude": 19.164955,
+  "longitude": 72.845936,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Link Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJzRg6WAC35zsRkERk2cG1CAY",
+  "gmaps_address": "Swami Vivekanand Rd, opposite Film Stan Studio, Jawahar Nagar, Goregaon West, Mumbai, Maharashtra 400104, India",
+  "source_url": "https://maps.google.com/?cid=434797208221795472&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

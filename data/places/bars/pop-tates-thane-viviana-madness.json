@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Thane / MMR",
   "neighborhood": "Thane West / Near Viviana",
-  "latitude": 19.2085,
-  "longitude": 72.9715,
+  "latitude": 19.217808,
+  "longitude": 72.970373,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-monitored suburban entertainment venue with enthusiastic hospitality.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹550–1,100 for two",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJB4UjO8e55zsRgpxQ72FPPc8",
+  "gmaps_address": "UNIT NO. 101, 1ST FLOOR, Zone-1, Jagdale Avesa, Municipal Corporation, Pokharan Rd No. 2, Unnathi Gardens, Thane West, Thane, Maharashtra 400601, India",
+  "source_url": "https://maps.google.com/?cid=14933179221475892354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

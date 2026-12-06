@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJv7l06sDR5zsRjH-prbHVwUE",
+  "gmaps_address": "Shop 24, Ground Floor, B K Boman Behram Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=4738303242069966732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

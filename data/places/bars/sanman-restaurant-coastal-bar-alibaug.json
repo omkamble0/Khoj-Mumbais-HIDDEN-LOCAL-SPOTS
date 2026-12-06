@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Alibaug / MMR",
   "neighborhood": "Alibaug Town / Israel Ali",
-  "latitude": 18.6412,
-  "longitude": 72.8715,
+  "latitude": 18.643571,
+  "longitude": 72.875739,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Historic coastal town lane. Family-run, clean, and highly respected.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJU016Dmp66DsR-NG4TzJ8ptI",
+  "gmaps_address": "Ground Floor, Ganesh Krup Building, Israil Lane, opp. Chirag Executive, Thikrul Naka Mitra, Shribag No.3, Alibag, Maharashtra 402201, India",
+  "source_url": "https://maps.google.com/?cid=15178956149626556920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

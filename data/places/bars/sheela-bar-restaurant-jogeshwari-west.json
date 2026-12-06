@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Jogeshwari West",
-  "latitude": 19.1362,
-  "longitude": 72.8485,
+  "latitude": 19.144829,
+  "longitude": 72.836877,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along SV Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJzXyFgTm25zsRewLYVollh9E",
+  "gmaps_address": "Shah Compound, Link Rd, Patliputra, Behram Baug, Jogeshwari West, Mumbai, Maharashtra 400102, India",
+  "source_url": "https://maps.google.com/?cid=15098147916324799099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

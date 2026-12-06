@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Khar West",
-  "latitude": 19.0712,
-  "longitude": 72.8365,
+  "latitude": 19.073627,
+  "longitude": 72.826321,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located on Dr. B.R. Ambedkar Road near Chuim Village, Khar West.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJN6QVaHPJ5zsR_oa26X0a1LA",
+  "gmaps_address": "66, Dr Ambedkar Rd, Khar, Chuim Village, Danda, Pali Hill, Mumbai, Maharashtra 400052, India",
+  "source_url": "https://maps.google.com/?cid=12741838373832263422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

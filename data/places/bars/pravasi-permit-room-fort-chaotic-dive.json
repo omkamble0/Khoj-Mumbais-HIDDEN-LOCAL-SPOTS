@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Fort / Near Horniman Circle",
-  "latitude": 18.9315,
-  "longitude": 72.8348,
+  "latitude": 18.930306,
+  "longitude": 72.831584,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Fast-paced downtown permit room. Honest, noisy, and very safe for groups.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJhSdXI8PR5zsRlMmMa1IZfPY",
+  "gmaps_address": "95, Mahatma Gandhi Road, off Ash Lane, near Fountain circle, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=17761098872224795028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

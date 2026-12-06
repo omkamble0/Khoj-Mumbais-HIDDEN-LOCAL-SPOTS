@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Grant Road East",
-  "latitude": 18.9634,
-  "longitude": 72.8158,
+  "latitude": 18.962546,
+  "longitude": 72.816117,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Iconic heritage bakery right outside Grant Road station. Morning rush for warm mawa cakes.",
@@ -34,5 +34,7 @@
   "price_level": 1,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJSTyBHgDP5zsRk5kpPJi4xS8",
-  "gmaps_address": "next to Mallam Terrace, near B.MERWAN HOTEL, Pannalal Terrace, Grant Road East, Bharat Nagar, Grant Road, Mumbai, Maharashtra 400007, India"
+  "gmaps_address": "next to Mallam Terrace, near B.MERWAN HOTEL, Pannalal Terrace, Grant Road East, Bharat Nagar, Grant Road, Mumbai, Maharashtra 400007, India",
+  "source_url": "https://maps.google.com/?cid=3442360454178511251&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "verification_status": "closed_reported"
 }

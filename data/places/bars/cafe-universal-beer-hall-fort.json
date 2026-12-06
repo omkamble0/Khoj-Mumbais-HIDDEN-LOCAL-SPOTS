@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Fort / Shahid Bhagat Singh Road",
-  "latitude": 18.9348,
-  "longitude": 72.8365,
+  "latitude": 18.936138,
+  "longitude": 72.837612,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-guarded heritage tavern in South Mumbai's financial center.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJrbQpQdrR5zsRmeZifdGntCs",
+  "gmaps_address": "299, Shahid Bhagat Singh Rd, opp. Geo Chem Laboratories, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

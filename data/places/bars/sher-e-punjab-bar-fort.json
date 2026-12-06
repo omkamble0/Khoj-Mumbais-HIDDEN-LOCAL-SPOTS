@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Fort",
-  "latitude": 18.9372,
-  "longitude": 72.8359,
+  "latitude": 18.937917,
+  "longitude": 72.837743,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along 262.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJvRGk2RfR5zsR4U_hily9mMM",
+  "gmaps_address": "Plot No. 257, Shahid Bhagat Singh Rd, Near G.P.O, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=14094223239020629985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -34,5 +34,7 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJiSdyySXP5zsRnebHDaW6cQ8",
-  "gmaps_address": "XRJ7+68Q, Lala Lajpatrai Marg, Haji Ali Government Colony, Mahalakshmi, Mumbai, Maharashtra 400018, India"
+  "gmaps_address": "XRJ7+68Q, Lala Lajpatrai Marg, Haji Ali Government Colony, Mahalakshmi, Mumbai, Maharashtra 400018, India",
+  "source_url": "https://maps.google.com/?cid=1112875801000797853&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "verification_status": "closed_reported"
 }

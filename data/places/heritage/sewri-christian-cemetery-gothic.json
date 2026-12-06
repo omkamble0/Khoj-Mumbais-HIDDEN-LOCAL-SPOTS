@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Sewri West",
-  "latitude": 19.000434,
-  "longitude": 72.851632,
+  "latitude": 19.003426,
+  "longitude": 72.851554,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Sacred memorial grounds. Speak quietly. Respect grave markers.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJGYrSVx3P5zsR5Q63yY5avEY",
-  "gmaps_address": "Sakharam Lanjekar Marg, Sewri West, Shivaji Nagar, Sewri, Mumbai, Maharashtra 400015, India"
+  "gmaps_address": "Sakharam Lanjekar Marg, Sewri West, Shivaji Nagar, Parel, Mumbai, Maharashtra 400015, India",
+  "source_url": "https://maps.google.com/?cid=5097048447592632037&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

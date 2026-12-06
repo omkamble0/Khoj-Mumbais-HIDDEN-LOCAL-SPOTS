@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Malad East",
-  "latitude": 19.1872,
-  "longitude": 72.8535,
+  "latitude": 19.182922,
+  "longitude": 72.856474,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Poddar Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJZzF1EI235zsRXJJ97B4FOQI",
+  "gmaps_address": "Shop no 16/17, Sunrise Tower, Rani Sati Rd, near passport office, Malad, Kasam Baug, Malad East, Mumbai, Maharashtra 400097, India",
+  "source_url": "https://maps.google.com/?cid=160164892123173468&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

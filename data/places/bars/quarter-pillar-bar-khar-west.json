@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Khar West / Ram Krishna Nagar",
-  "latitude": 19.0712,
-  "longitude": 72.8365,
+  "latitude": 19.070344,
+  "longitude": 72.839872,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Inside Hotel Singhs International. Well-patrolled and safe.",
@@ -33,5 +33,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJdweNVQXJ5zsRxpOw1sHAd2U",
+  "gmaps_address": "Hotel Singhs International, Rd No. 3, Khar, Ram Krishna Nagar, Khar West, Mumbai, Maharashtra 400052, India",
+  "source_url": "https://maps.google.com/?cid=7311524458822407110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

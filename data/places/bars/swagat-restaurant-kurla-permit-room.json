@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Kurla West / LBS Marg",
-  "latitude": 19.0885,
-  "longitude": 72.8875,
+  "latitude": 19.103724,
+  "longitude": 72.88833,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Busy commercial road location. Safe, prompt, and hospitable.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJPcE3H3LI5zsRk4qjHGvylKc",
+  "gmaps_address": "Shop No. 3, Gadekar Colony, Ghatkopar-Andheri, Link Road, opposite Holiday Inn, near Ganesh mandir, Bandi Bazaar, Mohili, Saki Naka, Mumbai, Maharashtra 400072, India",
+  "source_url": "https://maps.google.com/?cid=12075543042743044755&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

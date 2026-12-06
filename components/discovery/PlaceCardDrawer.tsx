@@ -165,11 +165,22 @@ export default function PlaceCardDrawer({
   const cleanCity = place.city ? place.city.replace(/\s*\/\s*MMR(\s*Coast)?/i, '').trim() : 'Mumbai';
   const cleanSearchTarget = [place.name, place.neighborhood, cleanCity].filter(Boolean).join(', ');
 
-  // Directions link uses exact verified GPS coordinates for 100% foolproof turn-by-turn navigation
-  const googleMapsDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${place.latitude},${place.longitude}`;
-  
-  // Landmark card link opens Google Places knowledge card with verified business name, photos, and ratings
-  const googleMapsPlaceUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleanSearchTarget)}`;
+  // Directions link uses exact verified GPS coordinates (+ Place ID when verified) for 100% foolproof turn-by-turn navigation
+  const googleMapsDirectionsUrl = place.gmaps_place_id
+    ? `https://www.google.com/maps/dir/?api=1&destination=${place.latitude},${place.longitude}&destination_place_id=${encodeURIComponent(place.gmaps_place_id)}`
+    : `https://www.google.com/maps/dir/?api=1&destination=${place.latitude},${place.longitude}`;
+
+  // Landmark card link prefers official verified googleMapsUri, then Place ID, then clean name+neighborhood search
+  const hasOfficialGmapsUrl = Boolean(
+    place.source_url &&
+      (place.source_url.startsWith('https://maps.google.com/') ||
+        place.source_url.startsWith('https://www.google.com/maps/'))
+  );
+  const googleMapsPlaceUrl = hasOfficialGmapsUrl
+    ? place.source_url!
+    : place.gmaps_place_id
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleanSearchTarget)}&query_place_id=${encodeURIComponent(place.gmaps_place_id)}`
+    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleanSearchTarget)}`;
 
   const { window: currentVibeWindow } = getCurrentVibeWindow();
   const peakInfo = checkIsPlacePeakingNow(place, currentVibeWindow);
@@ -425,6 +436,21 @@ export default function PlaceCardDrawer({
               </span>
             </div>
           </div>
+
+          {/* Permanently Closed Warning Banner */}
+          {place.verification_status === 'closed_reported' && (
+            <div className="bg-rose-50 border-2 border-rose-400 rounded-2xl p-3 flex items-start gap-2.5 text-rose-950 shadow-2xs font-mono text-xs animate-in fade-in duration-100">
+              <AlertTriangle className="w-4 h-4 text-rose-600 flex-shrink-0 mt-0.5" />
+              <div className="flex-1 min-w-0">
+                <span className="font-bold uppercase tracking-wider block text-[10px] text-rose-900">
+                  Reported Permanently Closed on Google Maps
+                </span>
+                <p className="text-[11px] text-rose-800 mt-0.5 leading-relaxed">
+                  Check official Google Maps hours before travelling here.
+                </p>
+              </div>
+            </div>
+          )}
 
           {/* Unverified OpenStreetMap Candidate Banner */}
           {place.verification_status === 'candidate_unverified' && (

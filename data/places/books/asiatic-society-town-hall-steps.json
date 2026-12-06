@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Fort",
-  "latitude": 18.9323,
-  "longitude": 72.8368,
+  "latitude": 18.931849,
+  "longitude": 72.8358,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Broad public white stone steps. Great breeze in evenings.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJ34AWLdvR5zsR-dMSwVoB5Cw",
-  "gmaps_address": "Town Hall, Shahid Bhagat Singh Rd, Fort, Mumbai, Maharashtra 400001, India"
+  "gmaps_address": "Town Hall, Shahid Bhagat Singh Rd, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=3234711921656779769&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

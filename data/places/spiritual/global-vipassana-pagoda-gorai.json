@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Gorai Creek",
-  "latitude": 19.2291,
-  "longitude": 72.8066,
+  "latitude": 19.228203,
+  "longitude": 72.805889,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Free admission. Strict silence maintained in meditation hall.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJx2cgIlix5zsRupjgduNr6Ew",
-  "gmaps_address": "Gorai - Borivali Rd, West, Borivali, Mumbai, Maharashtra 400091, India"
+  "gmaps_address": "Gorai - Borivali Rd, West, Borivali, Mumbai, Maharashtra 400091, India",
+  "source_url": "https://maps.google.com/?cid=5541797966175574202&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

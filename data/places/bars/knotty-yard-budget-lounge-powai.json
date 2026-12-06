@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Powai / Jalvayu Vihar",
-  "latitude": 19.1195,
-  "longitude": 72.9125,
+  "latitude": 19.118111,
+  "longitude": 72.906587,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Beside Hiranandani bus depot 19. Safe, well-lit suburban hub.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJGdA-1hbP5zsRaAW_w-z5sjI",
+  "gmaps_address": "First Floor Besides, Hiranandani bus depot 19, MHADA Colony, Jalvayu Vihar, Powai, Mumbai, Maharashtra 400076, India",
+  "source_url": "https://maps.google.com/?cid=3653257043042567528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

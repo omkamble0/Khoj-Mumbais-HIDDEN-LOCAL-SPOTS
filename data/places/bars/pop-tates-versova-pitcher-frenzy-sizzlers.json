@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Versova / 7 Bungalows",
-  "latitude": 19.1328,
-  "longitude": 72.8212,
+  "latitude": 19.130056,
+  "longitude": 72.821521,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Beloved student and suburban watering hole. Very safe and bustling.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJyeKXGBy25zsRpcRez87-UvM",
+  "gmaps_address": "Versova Metro Station, 8, JP Rd, Gharkul Society, Aram Nagar, Seven Bunglow, Andheri West, Mumbai, Maharashtra 400053, India",
+  "source_url": "https://maps.google.com/?cid=17533356463502574757&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Thane / MMR",
   "neighborhood": "Thane West / Station Road",
-  "latitude": 19.1885,
-  "longitude": 72.9752,
+  "latitude": 19.191006,
+  "longitude": 72.976619,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main road establishment with disciplined security and fast service.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJP5rNuCa55zsRzKiICkEJo_w",
+  "gmaps_address": "1st Floor, NandVihar Building, Doctor Moose Road, opp. Zilla Parishad Office, near Talao Pali, Jambli Naka, Thane West, Thane, Maharashtra 400602, India",
+  "source_url": "https://maps.google.com/?cid=18204404293715929292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

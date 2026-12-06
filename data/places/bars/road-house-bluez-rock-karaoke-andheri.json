@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Andheri West / Azad Nagar",
-  "latitude": 19.1285,
-  "longitude": 72.8345,
+  "latitude": 19.127431,
+  "longitude": 72.836069,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Close-knit rock community bar. Very supportive, inclusive, and secure.",
@@ -33,5 +33,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJgyGiYye25zsRighbIU0bsKQ",
+  "gmaps_address": "Shopno 1, Tokyo house building, Ground, JP Rd, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053, India",
+  "source_url": "https://maps.google.com/?cid=11867015036207302794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

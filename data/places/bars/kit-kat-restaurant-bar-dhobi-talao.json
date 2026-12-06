@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Dhobi Talao / Metro Cinema",
-  "latitude": 18.9425,
-  "longitude": 72.8288,
+  "latitude": 18.943143,
+  "longitude": 72.828406,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Busy vintage junction tavern. Fastidious management and prompt service.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJM5GBAyDO5zsRZwy5BQUIIYs",
+  "gmaps_address": "WRVH+792, Anandilal Podar Marg, Opposite Metro Adlabs, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=10025303063167306855&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

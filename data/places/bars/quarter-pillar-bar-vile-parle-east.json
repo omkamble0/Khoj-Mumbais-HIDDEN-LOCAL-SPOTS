@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Vile Parle East / Navpada",
-  "latitude": 19.0988,
-  "longitude": 72.8525,
+  "latitude": 19.09533,
+  "longitude": 72.851126,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Pleasant suburban street near Vile Parle station. Safe and welcoming.",
@@ -33,5 +33,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹400–750 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJz1IrtLLJ5zsRwicKCE2JYMU",
+  "gmaps_address": "Dayaldas Rd, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400057, India",
+  "source_url": "https://maps.google.com/?cid=14222518587176396738&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

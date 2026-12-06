@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Goregaon West",
-  "latitude": 19.1648,
-  "longitude": 72.8456,
+  "latitude": 19.174368,
+  "longitude": 72.863522,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along SV Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ57nhE2C35zsRktJgIDLRX3A",
+  "gmaps_address": "Gokuldham Shopping Centre, Yashodham, Film City Road, Dindoshi, Goregaon East, Mumbai, Maharashtra 400063, India",
+  "source_url": "https://maps.google.com/?cid=8097420668257227410&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Mahim West",
-  "latitude": 19.0354,
-  "longitude": 72.8415,
+  "latitude": 19.036978,
+  "longitude": 72.841402,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Safe and vibrant market road off LJ Road near Mahim station.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJARMtaC3J5zsRxrXopQQBon0",
+  "gmaps_address": "2RPQ+RXF, Kapad Bazar Rd, beside Royal Guest House, Mahim Bazar, Mahim West, Mahim, Mumbai, Maharashtra 400016, India",
+  "source_url": "https://maps.google.com/?cid=9052799320443106758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

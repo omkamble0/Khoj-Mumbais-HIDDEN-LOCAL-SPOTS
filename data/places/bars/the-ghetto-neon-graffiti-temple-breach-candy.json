@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Breach Candy / Bhulabhai Desai Road",
-  "latitude": 18.9712,
-  "longitude": 72.8055,
+  "latitude": 18.97634,
+  "longitude": 72.807283,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "South Mumbai cult institution with disciplined door bouncers. Welcoming regulars.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJd1xYtXnO5zsR_k94OSN05vM",
+  "gmaps_address": "30B, Bhulabhai Desai Rd, opp. Tirupati Apartment, Mahalaxmi West, Breach Candy, Mahalakshmi, Mumbai, Maharashtra 400026, India",
+  "source_url": "https://maps.google.com/?cid=17574862290496802814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

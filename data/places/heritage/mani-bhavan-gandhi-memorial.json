@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Laburnum Road, Gamdevi",
-  "latitude": 18.9601,
-  "longitude": 72.8128,
+  "latitude": 18.959845,
+  "longitude": 72.811515,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Free public museum. Shoeless wooden floors; deep reverent quiet.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJVVURaQzO5zsR_Tn4kfd1scA",
-  "gmaps_address": "Mani Bhavan, 19, Laburnum Rd, Babulnath, Gamdevi, Mumbai, Maharashtra 400007, India"
+  "gmaps_address": "Mani Bhavan, 19, Laburnum Rd, Babulnath, Gamdevi, Mumbai, Maharashtra 400007, India",
+  "source_url": "https://maps.google.com/?cid=13885008832326285821&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

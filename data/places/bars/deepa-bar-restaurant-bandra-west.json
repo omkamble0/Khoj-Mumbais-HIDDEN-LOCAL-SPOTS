@@ -33,5 +33,9 @@
   "approx_cost": "₹ Pocket Friendly",
   "price_level": 1,
   "osm_verified": true,
-  "osm_name": "Deepa Bar and Restaurant, Jarimari Road, Bandra Reclamation, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India"
+  "osm_name": "Deepa Bar and Restaurant, Jarimari Road, Bandra Reclamation, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+  "gmaps_place_id": "ChIJcxCqrD3J5zsRgY6NYaavx9g",
+  "gmaps_address": "Central Hindu Hotel, National Library Naka, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=15620646961693953665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

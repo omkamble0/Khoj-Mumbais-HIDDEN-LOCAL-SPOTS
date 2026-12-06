@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Kurla East / Pant Nagar",
-  "latitude": 19.0745,
-  "longitude": 72.8952,
+  "latitude": 19.080026,
+  "longitude": 72.911825,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Residential neighborhood commercial road; friendly local staff.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ6WL6AwDH5zsR0QXxTQxqmB0",
+  "gmaps_address": "Shop Number. 1, New, near Sunil Bar, Pant Nagar, Ghatkopar East, Mumbai, Maharashtra 400075, India",
+  "source_url": "https://maps.google.com/?cid=2132571024639722961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

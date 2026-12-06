@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Apollo Bunder / Strand Hotel",
-  "latitude": 18.9208,
-  "longitude": 72.8338,
+  "latitude": 18.91885,
+  "longitude": 72.831994,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Rooftop of historic Strand Hotel. Very safe with breezy harbor views.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJc1cDbb_R5zsRaO0QnDd1ohQ",
+  "gmaps_address": "25, PJ Ramchandani Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=1486879708687691112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

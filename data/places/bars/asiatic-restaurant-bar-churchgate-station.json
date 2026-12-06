@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Churchgate, South Mumbai",
-  "latitude": 18.9338,
-  "longitude": 72.8277,
+  "latitude": 18.932819,
+  "longitude": 72.82692,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Steps away from the police chowki and Churchgate terminus.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJzYBEwb3R5zsRgPUFVIPHULY",
+  "gmaps_address": "Rehmat Manzil, Bldg, Ground Floor, Backside of the Bldg, 75, Veer Nariman Rd, Churchgate, Mumbai, Maharashtra 400020, India",
+  "source_url": "https://maps.google.com/?cid=13137219479904056704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Kurla West / CST Road",
-  "latitude": 19.0742,
-  "longitude": 72.8712,
+  "latitude": 19.069482,
+  "longitude": 72.878792,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located in Hirakhumbar Chawl on CST Road. Safe and prompt service.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJw0aqapHJ5zsRaWVINyu-_aY",
+  "gmaps_address": "Shop number, Hirakhumbar Chawl, 39, CST Road, Brahmanwadi, Kurla West, Kurla, Mumbai, Maharashtra 400070, India",
+  "source_url": "https://maps.google.com/?cid=12032982872224195945&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

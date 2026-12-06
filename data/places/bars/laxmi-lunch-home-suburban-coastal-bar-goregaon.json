@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Goregaon West / Bangur Nagar",
-  "latitude": 19.1625,
-  "longitude": 72.8395,
+  "latitude": 19.163376,
+  "longitude": 72.837056,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Neighborhood commercial complex. Safe, polite, and unhurried.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJl6jT5lq25zsR71rOQyAldi0",
+  "gmaps_address": "Shop No 4, Unnat Nagar Shoping Centre, Bus Stop, Mahatma Gandhi Rd, opp. Mitha Nagar, Unnat Nagar No. 4, Motilal Nagar III, Goregaon West, Mumbai, Maharashtra 400104, India",
+  "source_url": "https://maps.google.com/?cid=3275846599465392879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

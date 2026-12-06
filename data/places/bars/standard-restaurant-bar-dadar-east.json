@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Dadar East",
-  "latitude": 19.0182,
-  "longitude": 72.8436,
+  "latitude": 19.017348,
+  "longitude": 72.843469,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Directly facing Dadar Central station with constant crowds.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJw6gcdADP5zsRhYog9LkzHMc",
+  "gmaps_address": "Dadar East, Dadar, Mumbai, Maharashtra 400014, India",
+  "source_url": "https://maps.google.com/?cid=14347399386653297285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

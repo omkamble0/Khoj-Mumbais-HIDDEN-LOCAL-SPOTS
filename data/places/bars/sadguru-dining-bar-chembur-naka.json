@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Chembur Naka",
-  "latitude": 19.0601,
-  "longitude": 72.8988,
+  "latitude": 19.061567,
+  "longitude": 72.899708,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Prominent junction in Chembur with heavy foot traffic.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJT_xRuR_G5zsRRCf_mSrGctM",
+  "gmaps_address": "Hotel jewel of, BMC Office, Rd No. 1, Chembur Gaothan, Chembur, Mumbai, Maharashtra 400071, India",
+  "source_url": "https://maps.google.com/?cid=15236458375622371140&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

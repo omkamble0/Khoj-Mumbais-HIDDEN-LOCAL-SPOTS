@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Goregaon East",
-  "latitude": 19.1725,
-  "longitude": 72.8688,
+  "latitude": 19.175687,
+  "longitude": 72.877901,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Film City Road.",
@@ -31,5 +31,10 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJY_QMyp-35zsR3CKmFgtktJA",
+  "gmaps_address": "1st floor, Suyash Shopping Centre, Plot No.30, Nagri Niwara Cooperative Housing Society, Goregaon East, Mumbai, Maharashtra 400065, India",
+  "source_url": "https://maps.google.com/?cid=10427069036056945372&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

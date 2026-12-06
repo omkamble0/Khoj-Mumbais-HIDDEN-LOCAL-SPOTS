@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Thane / MMR",
   "neighborhood": "Thane West / Khopat",
-  "latitude": 19.2012,
-  "longitude": 72.9785,
+  "latitude": 19.200173,
+  "longitude": 72.972659,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Neighborhood landmark with polite service and loyal locals. Very safe.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ17MLVzy55zsRos_t5zqR2fQ",
+  "gmaps_address": "Next to Akruti S.M.C, Near Khopat, S.T.Workshop, Lal Bahadur Shastri Marg, Khopat, Ganeshwadi, Thane West, Thane, Maharashtra 400601, India",
+  "source_url": "https://maps.google.com/?cid=17643292697385881506&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -32,5 +32,7 @@
   "price_level": 1,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJVX5nir7R5zsRZZaP2sPLBAQ",
-  "gmaps_address": "Strategic House, 44, Mint Rd, Borabazar Precinct, Fort, Mumbai, Maharashtra 400001, India"
+  "gmaps_address": "Strategic House, 44, Mint Rd, Borabazar Precinct, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=289580318104458853&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "verification_status": "closed_reported"
 }

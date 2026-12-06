@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Kurla West / Phoenix Marketcity",
-  "latitude": 19.0862,
-  "longitude": 72.8895,
+  "latitude": 19.087135,
+  "longitude": 72.889205,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Inside Phoenix Marketcity Mall. Premier mall security and family friendly.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJSW8nbn3I5zsR7r1kPCK7mBc",
+  "gmaps_address": "F-33,34, 35,36, Lal Bahadur Shastri Marg, Kurla West, Kurla, Mumbai, Maharashtra 400070, India",
+  "source_url": "https://maps.google.com/?cid=1700314615048879598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

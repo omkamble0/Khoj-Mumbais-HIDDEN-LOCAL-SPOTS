@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Mumbai Central / Dalal Estate",
-  "latitude": 18.9695,
-  "longitude": 72.8192,
+  "latitude": 18.968638,
+  "longitude": 72.821345,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Opposite S.T. Depot in Shivlal Motilal Mansion. Safe, working-class crowd.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ-0XW-2rO5zsRgi6AEC1a8fg",
+  "gmaps_address": "15/C, 301, Shivlal Motilal Mansion, opposite S.T. Depot, Navjeevan Society, Dalal Estate, Mumbai Central, Mumbai, Maharashtra 400008, India",
+  "source_url": "https://maps.google.com/?cid=17938217940390260354&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

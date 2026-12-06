@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Pali Mala Road",
-  "latitude": 19.0621,
-  "longitude": 72.8298,
+  "latitude": 19.062781,
+  "longitude": 72.828084,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Intimate neighborhood eatery and tavern on a peaceful tree-lined avenue.",
@@ -33,5 +33,9 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJH0iTBxPJ5zsRqVP7_pYW0gA",
+  "gmaps_address": "Ground Floor, Silver Croft, Pali Mala Rd, Pali Market, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=59134582888027049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

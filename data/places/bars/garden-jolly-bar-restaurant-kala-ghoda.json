@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Kala Ghoda",
-  "latitude": 18.9288,
-  "longitude": 72.8322,
+  "latitude": 18.930652,
+  "longitude": 72.832904,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Rope Walk Lane.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJeauVSMPR5zsR41EMqdzAsSI",
+  "gmaps_address": "Raja Bahadur Compound Building Number 5, 43, M Shetty Marg, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=2499991322128830947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

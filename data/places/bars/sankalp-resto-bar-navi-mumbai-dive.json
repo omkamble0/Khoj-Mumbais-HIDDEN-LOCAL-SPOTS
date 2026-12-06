@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Navi Mumbai / MMR",
   "neighborhood": "Vashi / Sector 9",
-  "latitude": 19.0785,
-  "longitude": 72.9925,
+  "latitude": 19.088094,
+  "longitude": 73.002183,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Established neighborhood permit room. Welcoming, secure, and family friendly.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJi73RVS7B5zsRtGZMet9FkCU",
+  "gmaps_address": "Gana Nagar, Juhu Village, Sector 11, Vashi, Navi Mumbai, Maharashtra 400703, India",
+  "source_url": "https://maps.google.com/?cid=2706740202181519028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

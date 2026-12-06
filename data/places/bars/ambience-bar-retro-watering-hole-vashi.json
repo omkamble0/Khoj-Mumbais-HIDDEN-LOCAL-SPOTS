@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Navi Mumbai / MMR",
   "neighborhood": "Vashi / Sector 17",
-  "latitude": 19.0745,
-  "longitude": 72.9985,
+  "latitude": 19.073133,
+  "longitude": 72.998256,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Longstanding commercial hub bar with disciplined service and regulars.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJPzMYCUrB5zsRmk3QuCXVUYc",
+  "gmaps_address": "Plot no. 10, next to Hotel Navaratna, Sector 17, Vashi, Navi Mumbai, Maharashtra 400703, India",
+  "source_url": "https://maps.google.com/?cid=9750809026224999834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

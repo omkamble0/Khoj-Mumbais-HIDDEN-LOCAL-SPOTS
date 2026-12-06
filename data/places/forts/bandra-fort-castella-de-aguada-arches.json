@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Land's End, Bandra West",
-  "latitude": 19.0418,
-  "longitude": 72.8188,
+  "latitude": 19.042846,
+  "longitude": 72.818551,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Public ASI garden with stone amphitheatre. Gates lock at 7:30 PM.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJqb2PpU_J5zsRi8rDl8vwfqE",
-  "gmaps_address": "Lands End Garden, Bandra Fort Trail, Mount Mary, Bandra West, Mumbai, Maharashtra 400050, India"
+  "gmaps_address": "Lands End Garden, Bandra Fort Trail, Mount Mary, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=11637003244387158667&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

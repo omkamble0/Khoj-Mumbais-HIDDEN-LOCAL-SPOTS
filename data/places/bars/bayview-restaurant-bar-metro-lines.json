@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Marine Lines / Near Metro Inox",
-  "latitude": 18.9418,
-  "longitude": 72.8292,
+  "latitude": 18.943088,
+  "longitude": 72.829023,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "High-footfall downtown location. Respectful family management and rapid turnaround.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJjRonGODR5zsRPn-RQrkHFAY",
+  "gmaps_address": "Mahatma Gandhi Road, Dhobi Talao, New Marine Lines, Junction, Mumbai, Maharashtra 400020, India",
+  "source_url": "https://maps.google.com/?cid=437983556028956478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

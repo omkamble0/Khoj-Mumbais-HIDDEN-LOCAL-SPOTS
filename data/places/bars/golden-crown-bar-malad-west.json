@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Malad West",
-  "latitude": 19.1895,
-  "longitude": 72.8352,
+  "latitude": 19.175034,
+  "longitude": 72.837646,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Marve Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJYSCohQG35zsRt39e13hHbR0",
+  "gmaps_address": "New Link Road, Chincholi Bunder Rd, next to Mahanagar Gas Pump, opp. Vinay Industrial Estate, Malad, Sunder Nagar, Malad West, Mumbai, Maharashtra 400064, India",
+  "source_url": "https://maps.google.com/?cid=2120429583896313783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

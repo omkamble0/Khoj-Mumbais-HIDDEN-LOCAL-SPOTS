@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Andheri West",
-  "latitude": 19.1255,
-  "longitude": 72.8312,
+  "latitude": 19.147365,
+  "longitude": 72.836706,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Link Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJbUGV_zi25zsRZmBCQrJV_HE",
+  "gmaps_address": "Vridhavan Chawl, Link Rd, opposite Techweb Centre, Patliputra, Behram Baug, Jogeshwari West, Mumbai, Maharashtra 400102, India",
+  "source_url": "https://maps.google.com/?cid=8213534044521128038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

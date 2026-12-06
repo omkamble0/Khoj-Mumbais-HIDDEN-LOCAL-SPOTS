@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Andheri East / Bima Nagar",
-  "latitude": 19.1165,
-  "longitude": 72.8612,
+  "latitude": 19.117714,
+  "longitude": 72.85299,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial connector road. Safe, disciplined service for budget drinkers.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ8SGcXS3I5zsRgxWtZCRDAo0",
+  "gmaps_address": "Ladiwala Chawl, 201, Andheri - Kurla Rd, Bima Nagar, Andheri East, Mumbai, Maharashtra 400069, India",
+  "source_url": "https://maps.google.com/?cid=10160757532888208771&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Colaba / Behind Taj",
-  "latitude": 18.9231,
-  "longitude": 72.8315,
+  "latitude": 18.923103,
+  "longitude": 72.832315,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Beloved historic institution. Safe, crowded with artists, college alumni, and sailors.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ68CQTVnR5zsRipjM3KbPk5I",
+  "gmaps_address": "Gokul Bar & Restaurant, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=10562013866689861770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

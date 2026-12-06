@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Malad West",
-  "latitude": 19.1912,
-  "longitude": 72.8425,
+  "latitude": 19.195665,
+  "longitude": 72.820623,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Orlem.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJdfyd7L225zsRzu4vWqvydEk",
+  "gmaps_address": "Marve Rd, Near Malvani no-1 bus stop, Malad, Kharodi Village, Malad West, Mumbai, Maharashtra 400095, India",
+  "source_url": "https://maps.google.com/?cid=5293122279833595598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

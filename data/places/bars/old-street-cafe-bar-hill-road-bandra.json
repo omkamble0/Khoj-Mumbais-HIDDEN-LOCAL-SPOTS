@@ -33,5 +33,9 @@
   "approx_cost": "₹₹ Paisa Vasool",
   "price_level": 2,
   "osm_verified": true,
-  "osm_name": "Old Street Cafe & Bar, Hill Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India"
+  "osm_name": "Old Street Cafe & Bar, Hill Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
+  "gmaps_place_id": "ChIJ8_igYNXJ5zsRq_o3nvWP1Hg",
+  "gmaps_address": "Fernande's Villa, 95, Hill Rd, opposite St Andrews Chruch, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=8706742264698239659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

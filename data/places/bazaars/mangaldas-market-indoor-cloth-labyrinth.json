@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Kalbadevi / Marine Lines",
-  "latitude": 18.9488,
-  "longitude": 72.8318,
+  "latitude": 18.948324,
+  "longitude": 72.832586,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Enclosed pedestrian cloth market. Friendly shopkeepers.",
@@ -34,5 +34,6 @@
   "price_level": 1,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJr7KRXiHO5zsRo4ChHkK1wAk",
-  "gmaps_address": "Mangaldas Market, 103/A2, Sheikh Memon St, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India"
+  "gmaps_address": "Mangaldas Market, 103/A2, Sheikh Memon St, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=702760837456167075&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

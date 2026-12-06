@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Matunga West",
-  "latitude": 19.0272,
-  "longitude": 72.8423,
+  "latitude": 19.030311,
+  "longitude": 72.84699,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Directly facing Matunga Road station on Senapati Bapat Marg.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJcT8voNbO5zsRXufSRYHqVrM",
+  "gmaps_address": "Rajview Building, Senapati Bapat Marg, opp. Matunga Road Railway Station, Matunga West, Mahalaxmi Sindhi Colony, Mahim, Mumbai, Maharashtra 400016, India",
+  "source_url": "https://maps.google.com/?cid=12922774021729347422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

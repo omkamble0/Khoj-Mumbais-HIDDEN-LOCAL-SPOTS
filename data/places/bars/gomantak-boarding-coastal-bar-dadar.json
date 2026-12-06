@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Dadar West / Miranda Chawl",
-  "latitude": 19.0195,
-  "longitude": 72.8422,
+  "latitude": 19.023196,
+  "longitude": 72.842368,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Historic mill-district eatery. Welcoming, family-run, and safe.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJp9p499rO5zsRD4HahGGklMg",
+  "gmaps_address": "Kasaravadi, Dadar West, Dadar, Mumbai, Maharashtra 400028, India",
+  "source_url": "https://maps.google.com/?cid=14453357842886459663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

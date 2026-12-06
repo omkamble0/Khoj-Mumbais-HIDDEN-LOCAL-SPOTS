@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Sion / Chembur Border",
-  "latitude": 19.0558,
-  "longitude": 72.8942,
+  "latitude": 19.053877,
+  "longitude": 72.890849,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Sion-Trombay arterial highway location opposite Wasan House.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJD6aguqXI5zsRuWZ9bUDzcE8",
+  "gmaps_address": "Sion - Trombay Rd, opposite Wasan House, Sindhi Society, Chembur, Mumbai, Maharashtra 400071, India",
+  "source_url": "https://maps.google.com/?cid=5724342584428291769&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Hill Road",
-  "latitude": 19.0542,
-  "longitude": 72.8315,
+  "latitude": 19.056562,
+  "longitude": 72.839207,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Hidden passageway location off main Hill Road. Safe and quiet.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJJ1-wMT3J5zsR1zduh3ALcQY",
+  "gmaps_address": "21-A, Turner Rd, near Sahakari Bhandar, Patkar Blocks, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=464164814532261847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

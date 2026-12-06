@@ -31,5 +31,10 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJ482M38DR5zsRtCEkkM28UlQ",
+  "gmaps_address": "Ground Floor, Roosevelt House, Nowroji Furdonji Road, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=6076126438348825012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

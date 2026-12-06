@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Marine Drive / Churchgate",
-  "latitude": 18.9324,
-  "longitude": 72.8242,
+  "latitude": 18.931283,
+  "longitude": 72.823076,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Luxury waterfront hotel lounge. Valet parking, very safe.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJVdRBhx7O5zsRmL-p9zqeA74",
+  "gmaps_address": "Hotel Marine Plaza, 29 Marine Drive, 2nd Cross Rd, Churchgate, Mumbai, Maharashtra 400020, India",
+  "source_url": "https://maps.google.com/?cid=13691961268236828568&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

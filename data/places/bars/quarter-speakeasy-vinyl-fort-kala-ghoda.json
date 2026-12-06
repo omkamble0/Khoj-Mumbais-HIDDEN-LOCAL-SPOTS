@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Fort / Kala Ghoda",
-  "latitude": 18.9298,
-  "longitude": 72.8335,
+  "latitude": 18.928277,
+  "longitude": 72.831861,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located in historic art district. Sophisticated and safe.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJ3Yaqp8PR5zsRAB_124Hf8lg",
+  "gmaps_address": "1st, Temple Bar Building, 145, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=6409430968535686912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

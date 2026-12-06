@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Khar West",
-  "latitude": 19.0698,
-  "longitude": 72.8365,
+  "latitude": 19.071271,
+  "longitude": 72.839912,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Busy road near Khar station with constant local activity.",
@@ -32,5 +32,9 @@
   "source": "curated_karaoke_bars",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJf6VZ19nJ5zsRoltKrFz0Dlc",
+  "gmaps_address": "Hotel, Evergreen Building, Railway Station, Rd No. 3, near Khar, Khar, Ram Krishna Nagar, Khar West, Mumbai, Maharashtra 400052, India",
+  "source_url": "https://maps.google.com/?cid=6273220009838402466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

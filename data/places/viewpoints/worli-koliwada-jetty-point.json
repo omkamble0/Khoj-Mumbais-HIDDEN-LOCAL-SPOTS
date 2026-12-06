@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Worli Koliwada",
-  "latitude": 19.0268,
-  "longitude": 72.8152,
+  "latitude": 19.026148,
+  "longitude": 72.815445,
   "access_type": "public",
   "safety_level": "medium",
   "safety_notes": "Slippery rocks at high tide. Stay on concrete jetty breakwater; visit before dark.",
@@ -32,5 +32,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJQT40HgDP5zsRIJykIcDer4U",
-  "gmaps_address": "2RG8+F54, Koliwada, Worli, Mumbai, Maharashtra 400030, India"
+  "gmaps_address": "2RG8+F54, Koliwada, Worli, Mumbai, Maharashtra 400030, India",
+  "source_url": "https://maps.google.com/?cid=9633163044748303392&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

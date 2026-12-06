@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Ghatkopar East",
-  "latitude": 19.0863,
-  "longitude": 72.9084,
+  "latitude": 19.079921,
+  "longitude": 72.905661,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Directly on Station Road, Ghatkopar East, footsteps from the railway station.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJjYvbxC7G5zsR1s2rxg4DTjc",
+  "gmaps_address": "Happy Home, Vallabhbaug Ln, Raja Wadi, Sindhu Wadi, Ghatkopar East, Mumbai, Maharashtra 400077, India",
+  "source_url": "https://maps.google.com/?cid=3985126082267041238&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

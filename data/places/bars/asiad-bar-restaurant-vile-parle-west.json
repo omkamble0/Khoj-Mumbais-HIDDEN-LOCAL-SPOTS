@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Vile Parle West",
-  "latitude": 19.1042,
-  "longitude": 72.8385,
+  "latitude": 19.108296,
+  "longitude": 72.839727,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Near Prime Mall.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJi61pJ8bJ5zsRUy9gAWOtqXk",
+  "gmaps_address": "Arif Mansion, Market, opposite Prime Mall, Navpada, Irla, Vile Parle West, Mumbai, Maharashtra 400056, India",
+  "source_url": "https://maps.google.com/?cid=8766728790389829459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

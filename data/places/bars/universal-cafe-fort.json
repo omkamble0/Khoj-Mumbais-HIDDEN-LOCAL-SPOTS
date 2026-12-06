@@ -33,5 +33,9 @@
   "approx_cost": "₹ Pocket Friendly",
   "price_level": 1,
   "osm_verified": true,
-  "osm_name": "Cafe Universal, 299, Shahid Bhagat Singh Road, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India"
+  "osm_name": "Cafe Universal, 299, Shahid Bhagat Singh Road, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India",
+  "gmaps_place_id": "ChIJrbQpQdrR5zsRmeZifdGntCs",
+  "gmaps_address": "299, Shahid Bhagat Singh Rd, opp. Geo Chem Laboratories, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

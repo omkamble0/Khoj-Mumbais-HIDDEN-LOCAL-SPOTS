@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Andheri West",
-  "latitude": 19.1388,
-  "longitude": 72.8324,
+  "latitude": 19.137954,
+  "longitude": 72.832874,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Spacious commercial complex opposite Citi Mall with bouncers and valet.",
@@ -32,5 +32,9 @@
   "source": "curated_karaoke_bars",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJ-wP2SSO25zsR7dcDfbAO_Lw",
+  "gmaps_address": "Ground Floor, B-57, Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053, India",
+  "source_url": "https://maps.google.com/?cid=13617775524435974125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

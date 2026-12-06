@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Kalbadevi / Chira Bazaar",
-  "latitude": 18.9485,
-  "longitude": 72.8273,
+  "latitude": 18.949106,
+  "longitude": 72.827712,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Narrow pedestrian lanes. Friendly local residents; avoid loud late-night noise.",
@@ -32,5 +32,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJk9iYphjO5zsRsbx1iDBl3r4",
-  "gmaps_address": "Dr Viegas St, Marine Lines East, Chira Bazaar, Kalbadevi, Mumbai, Maharashtra 400002, India"
+  "gmaps_address": "Dr Viegas St, Marine Lines East, Chira Bazaar, Kalbadevi, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=13753541571158326449&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

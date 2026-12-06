@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Santacruz East",
-  "latitude": 19.0945,
-  "longitude": 72.8542,
+  "latitude": 19.097396,
+  "longitude": 72.85478,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Secure hotel premises near domestic airport with valet and tight security.",
@@ -32,5 +32,9 @@
   "source": "curated_karaoke_bars",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJ31q5ULHJ5zsRr-CmDveG7co",
+  "gmaps_address": "The Orchid, 70C, Nehru Rd, Navpada, Vile Parle East, Vile Parle, Mumbai, Maharashtra 400099, India",
+  "source_url": "https://maps.google.com/?cid=14622491960802730159&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Dhobi Talao / Marine Lines",
-  "latitude": 18.9431,
-  "longitude": 72.8279,
+  "latitude": 18.943678,
+  "longitude": 72.828621,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Free historic public library. Total pin-drop silence observed.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJqUaGGSDO5zsRiCNGxb7FIN8",
-  "gmaps_address": "Jagannath Shankar Seth Rd, opp. Metro Inox Cinemas, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India"
+  "gmaps_address": "Jagannath Shankar Seth Rd, opp. Metro Inox Cinemas, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=16078068092856837000&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

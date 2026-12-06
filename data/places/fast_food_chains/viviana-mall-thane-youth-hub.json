@@ -86,5 +86,9 @@
     "free_wifi": true,
     "clean_washrooms": true,
     "parking": true
-  }
+  },
+  "gmaps_place_id": "ChIJ8TbWBHO55zsRzPnTvcIt1tc",
+  "gmaps_address": "On Eastern Express Highway, Service Rd, Laxmi Nagar, Thane West, Thane, Maharashtra 400601, India",
+  "source_url": "https://maps.google.com/?cid=15552668677602277836&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

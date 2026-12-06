@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Fort",
-  "latitude": 18.9405,
-  "longitude": 72.8342,
+  "latitude": 18.939414,
+  "longitude": 72.834552,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Capitol Cinema Building.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJibkPMNnR5zsRerULjC7O2c4",
+  "gmaps_address": "Capital Cinema Building, 132, Dr Dadabhai Naoroji Rd, opposite CST Station, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=14905171141072762234&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

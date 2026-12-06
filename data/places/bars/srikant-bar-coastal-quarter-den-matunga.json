@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Matunga East / Station Road",
-  "latitude": 19.0252,
-  "longitude": 72.8535,
+  "latitude": 19.030613,
+  "longitude": 72.846931,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Traditional neighborhood bar with loyal local regulars. Safe and peaceful.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJfdv_HtTO5zsR0OomuMrvl6A",
+  "gmaps_address": "Ground Floor, 2RJW+6RH Ratan Terrace, Takandas Kataria Marg, Matunga West, Mahim United Industrial Estate, Mahim, Mumbai, Maharashtra 400016, India",
+  "source_url": "https://maps.google.com/?cid=11571981421503769296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

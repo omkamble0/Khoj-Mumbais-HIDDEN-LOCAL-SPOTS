@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Flora Fountain, Fort",
-  "latitude": 18.9324,
-  "longitude": 72.8315,
+  "latitude": 18.931976,
+  "longitude": 72.831863,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Public bookshop with in-house artisanal café. Air-conditioned comfort.",
@@ -34,5 +34,6 @@
   "price_level": 1,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJVVVltNzR5zsRcUGbr8YTw8s",
-  "gmaps_address": "Somaiya Bhavan, 45/47, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India"
+  "gmaps_address": "Somaiya Bhavan, 45/47, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=14682600954228588913&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

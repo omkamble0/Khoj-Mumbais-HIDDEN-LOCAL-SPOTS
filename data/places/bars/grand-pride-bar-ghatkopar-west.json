@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Ghatkopar West / Subhash Nagar",
-  "latitude": 19.0985,
-  "longitude": 72.9052,
+  "latitude": 19.097989,
+  "longitude": 72.897656,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Subhash Nagar neighborhood dive. Safe, lively, and very generous.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJwaqq-nfI5zsRPO1fzek-kH4",
+  "gmaps_address": "Subhash Nagar, Mohili, Ghatkopar West, Mumbai, Maharashtra 400084, India",
+  "source_url": "https://maps.google.com/?cid=9119858419319172412&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

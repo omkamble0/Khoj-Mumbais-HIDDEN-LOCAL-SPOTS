@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Tardeo / Mumbai Central",
-  "latitude": 18.9712,
-  "longitude": 72.8185,
+  "latitude": 18.969743,
+  "longitude": 72.814954,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Friendly, fastidious neighborhood institution. Safe and welcoming.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJN0r5HnLO5zsRN3sF2SB1htw",
+  "gmaps_address": "166-A, Junction, Pandit Madan Mohan Malviya Marg, Janata Nagar, Tardeo, Mumbai, Maharashtra 400034, India",
+  "source_url": "https://maps.google.com/?cid=15890517119163792183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

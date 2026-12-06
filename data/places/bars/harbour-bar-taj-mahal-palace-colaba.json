@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJo6_JyMDR5zsR9AgUxi5bT74",
+  "gmaps_address": "The Taj Mahal Palace Hotel, K Boman Behram Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=13713279646816274676&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

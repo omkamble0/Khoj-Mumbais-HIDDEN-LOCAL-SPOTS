@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Goregaon East",
-  "latitude": 19.1672,
-  "longitude": 72.8524,
+  "latitude": 19.163487,
+  "longitude": 72.837055,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Near Goregaon Station.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJtyFD4Vq25zsRxritxODCqVk",
+  "gmaps_address": "Shop No.10, Unnat Nagar Shoping Centre, 2326, Mahatma Gandhi Rd, Unnat Nagar No. 4, Motilal Nagar II, Goregaon West, Mumbai, Maharashtra 400104, India",
+  "source_url": "https://maps.google.com/?cid=6460909411067869382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

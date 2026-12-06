@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Juhu Koliwada / Santacruz West",
-  "latitude": 19.0885,
-  "longitude": 72.8282,
+  "latitude": 19.084602,
+  "longitude": 72.832034,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Authentic coastal village road setting. Safe, respectful neighborhood regular spot.",
@@ -31,5 +31,9 @@
   "source": "user_curated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJlXw6DXDJ5zsRP91emGb0cR0",
+  "gmaps_address": "3RMJ+RRV Gajudhar Band, Juhu Tara Rd, Juhu Koliwada, Santacruz (West), Mumbai, Maharashtra 400054, India",
+  "source_url": "https://maps.google.com/?cid=2121745620948409663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

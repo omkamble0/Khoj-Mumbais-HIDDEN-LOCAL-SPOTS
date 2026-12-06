@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Dadar West",
-  "latitude": 19.0175,
-  "longitude": 72.8448,
+  "latitude": 19.016738,
+  "longitude": 72.846405,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Pritam Estates.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJdzwCkN7O5zsRNIDrf6TlCjw",
+  "gmaps_address": "1, Swami Ganjivandas Marg, Lokmanya Tilak Colony, Dadar, Mumbai, Maharashtra 400014, India",
+  "source_url": "https://maps.google.com/?cid=4326522886726320180&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

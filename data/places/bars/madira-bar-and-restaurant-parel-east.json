@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Parel East",
-  "latitude": 19.0012,
-  "longitude": 72.8428,
+  "latitude": 18.998847,
+  "longitude": 72.839467,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Dr. Ambedkar Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJVdnT1u_P5zsRZgEJ5YKHsdo",
+  "gmaps_address": "GuruKrupa Bldg, Dr.E, Dr Ernest Borges Rd, Parel East, Parel, Mumbai, Maharashtra 400012, India",
+  "source_url": "https://maps.google.com/?cid=15758525567404147046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

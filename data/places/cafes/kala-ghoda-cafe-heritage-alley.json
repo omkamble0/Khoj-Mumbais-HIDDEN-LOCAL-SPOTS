@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Kala Ghoda, Fort",
-  "latitude": 18.9288,
-  "longitude": 72.8335,
+  "latitude": 18.928495,
+  "longitude": 72.832207,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Intimate dining space. Limited seating during peak weekend brunch.",
@@ -33,5 +33,6 @@
   "price_level": 3,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJuSeZCsPR5zsRI0vnqPEX-JM",
-  "gmaps_address": "10, Rope Walk Ln, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India"
+  "gmaps_address": "10, Rope Walk Ln, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=10662298444487936803&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

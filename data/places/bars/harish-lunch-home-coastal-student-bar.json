@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Vile Parle West / Irla Market",
-  "latitude": 19.1085,
-  "longitude": 72.8392,
+  "latitude": 19.108496,
+  "longitude": 72.840284,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-guarded suburban coastal eatery. Very safe, polite, and lively.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJnf6VHLjJ5zsRgfqhL1XB9F0",
+  "gmaps_address": "115, Swami Vivekanand Rd, Navpada, Irla, Vile Parle West, Mumbai, Maharashtra 400056, India",
+  "source_url": "https://maps.google.com/?cid=6770248711460223617&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

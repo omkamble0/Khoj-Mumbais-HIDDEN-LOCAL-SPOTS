@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "GTB Nagar / Sion Koliwada",
-  "latitude": 19.0358,
-  "longitude": 72.8685,
+  "latitude": 19.034446,
+  "longitude": 72.862913,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Post-partition refugee colony landmark. Very safe, bustling with regulars.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJVQIrjy3P5zsRwfmJjI40SaQ",
+  "gmaps_address": "Shop No:15, Hukumchand C, Julka Chowk, Guru Teg Bahadur Nagar, Sion East, Sion, Mumbai, Maharashtra 400037, India",
+  "source_url": "https://maps.google.com/?cid=11838050882367912385&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

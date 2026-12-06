@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Hill Road",
-  "latitude": 19.0565,
-  "longitude": 72.8292,
+  "latitude": 19.050472,
+  "longitude": 72.826999,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Boutique gastro-bar with strict reservations. High-end, safe, and lively.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJY6aU-TrJ5zsREHwCKiV8NSU",
+  "gmaps_address": "Rose Minar, 87, Chapel Rd, Annexe, Reclamation, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=2681185652229438480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

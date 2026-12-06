@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Seven Bungalows, Andheri West",
-  "latitude": 19.1311,
-  "longitude": 72.8249,
+  "latitude": 19.130025,
+  "longitude": 72.821588,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-lit and lively commercial hub right beneath the Versova metro.",
@@ -32,5 +32,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ3dJWIBy25zsRwzAQc3TU6AQ",
+  "gmaps_address": "Shiv Shopping, 16, JP Rd, near Bon Bon, Gharkul Society, Seven Bunglow, Andheri West, Mumbai, Maharashtra 400053, India",
+  "source_url": "https://maps.google.com/?cid=353766167360319683&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Churchgate, South Mumbai",
-  "latitude": 18.9324,
-  "longitude": 72.8282,
+  "latitude": 18.931807,
+  "longitude": 72.82806,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Prestigious South Mumbai Art Deco boulevard facing Oval Maidan.",
@@ -32,5 +32,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ3f6_ocLR5zsRkxSUDIK8osE",
+  "gmaps_address": "Kambatta Building, Maharshi Karve Rd, Churchgate, Mumbai, Maharashtra 400020, India",
+  "source_url": "https://maps.google.com/?cid=13952921862290019475&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -87,8 +87,13 @@ export interface Place {
   osm_type?: 'node' | 'way' | 'relation';
   source_url?: string;
   imported_at?: string;
-  verification_status?: 'verified' | 'candidate_unverified' | 'curated';
+  verification_status?: 'verified' | 'candidate_unverified' | 'curated' | 'closed_reported';
   possible_duplicate_of?: string;
+
+  // Google Places API Verification Metadata
+  gmaps_verified?: boolean;
+  gmaps_place_id?: string;
+  gmaps_address?: string;
 }
 
 export type TransitAccessFilter = 'all' | 'near_metro' | 'near_railway' | 'walkable_transit';

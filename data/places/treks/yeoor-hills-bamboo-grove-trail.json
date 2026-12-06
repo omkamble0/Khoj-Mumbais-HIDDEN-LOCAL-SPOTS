@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Thane",
   "neighborhood": "Upvan Buffer Zone, Thane West",
-  "latitude": 19.2275,
-  "longitude": 72.946,
+  "latitude": 19.224419,
+  "longitude": 72.949515,
   "access_type": "trail_required",
   "safety_level": "medium",
   "safety_notes": "Gentle gradient trail. Wear trail shoes; pristine natural stream crossings.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJBQrl3Qe75zsR01MXjIGr0yg",
-  "gmaps_address": "6WFX+QR6, Yeoor Hls Rd, Yeoor, Upvan, Thane West, Thane, Maharashtra 400606, India"
+  "gmaps_address": "6WFX+QR6, Yeoor Hls Rd, Yeoor, Upvan, Thane West, Thane, Maharashtra 400606, India",
+  "source_url": "https://maps.google.com/?cid=2941883554492535763&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

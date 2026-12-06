@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Andheri East",
-  "latitude": 19.1125,
-  "longitude": 72.8715,
+  "latitude": 19.110619,
+  "longitude": 72.872073,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located at Marol Pipeline, Andheri East.",
@@ -31,5 +31,10 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJfw0EJxHI5zsREdE3WL67aAE",
+  "gmaps_address": "Abu Asad Compound, Marol Pipeline Rd, opp. Mukund Hospital, Mariyyman Nagar, Andheri (E, Andheri East, Mumbai, Maharashtra 400059, India",
+  "source_url": "https://maps.google.com/?cid=101537417814069521&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

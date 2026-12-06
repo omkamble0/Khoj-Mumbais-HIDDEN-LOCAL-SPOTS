@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Dadar East",
-  "latitude": 19.0195,
-  "longitude": 72.8452,
+  "latitude": 19.009387,
+  "longitude": 72.842193,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Standard commercial street frontage along Near Dadar Railway Station.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJQREVUebO5zsRQ303Ql9GQz0",
+  "gmaps_address": "G.K. Road, Hindmata, Dadar East, Dadar, Mumbai, Maharashtra 400014, India",
+  "source_url": "https://maps.google.com/?cid=4414449434699988291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

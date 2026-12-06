@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJVVVVaeW25zsR9hp7nAaDLDI",
+  "gmaps_address": "25, Mamletdarwadi Main Rd, Malad, Navy Colony, Adarsh Nagar, Malad West, Mumbai, Maharashtra 400064, India",
+  "source_url": "https://maps.google.com/?cid=3615408665290021622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

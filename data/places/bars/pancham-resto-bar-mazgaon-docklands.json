@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Mazgaon / Near Dockyard Road",
-  "latitude": 18.9642,
-  "longitude": 72.8445,
+  "latitude": 18.965339,
+  "longitude": 72.84419,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Port trust and dockland avenue. Safe, gritty, and full of character.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJu_dXajbO5zsRYBC8PfLC1H0",
+  "gmaps_address": "321, Nasser Palace, Nawab Tank Bridge Rd, Dockyard, Wadi Bandar, Mazgaon, Mumbai, Maharashtra 400010, India",
+  "source_url": "https://maps.google.com/?cid=9067086295477260384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

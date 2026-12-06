@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Bhandup West / LBS Marg",
-  "latitude": 19.1585,
-  "longitude": 72.9422,
+  "latitude": 19.141747,
+  "longitude": 72.931338,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Main LBS Marg commercial stretch near Bhandup station.",
@@ -57,5 +57,9 @@
       "floor": "Level 2 Food Court",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJh5w69J655zsRiClNP-ytlv8",
+  "gmaps_address": "1, Lal Bahadur Shastri Marg, Ganesh Nagar, Bhandup West, Mumbai, Maharashtra 400078, India",
+  "source_url": "https://maps.google.com/?cid=18417098956364130696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

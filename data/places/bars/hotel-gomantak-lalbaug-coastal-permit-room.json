@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Lalbaug / Chinchpokli",
-  "latitude": 18.9912,
-  "longitude": 72.8348,
+  "latitude": 18.991674,
+  "longitude": 72.835765,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Deep inside historic Lalbaug mill district. Safe, honest, and respectful.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ0exmWJjP5zsRJXV2Xv_JZkw",
+  "gmaps_address": "Mohamadi building, shop number 9/9A, Dr Babasaheb Ambedkar Rd, Chinchpokli East, Parel, Mumbai, Maharashtra 400012, India",
+  "source_url": "https://maps.google.com/?cid=5505309693145675045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

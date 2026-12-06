@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Pali Naka",
-  "latitude": 19.0645,
-  "longitude": 72.8312,
+  "latitude": 19.063148,
+  "longitude": 72.829545,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Vibrant and safe Pali Naka street. Very welcoming staff and neighborhood crowd.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJu6ZBnxTJ5zsRvHMC18xfZnQ",
+  "gmaps_address": "78/A, Doctor BR Ambedkar Road, Pali Mala Rd, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=8387496689409356732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }
