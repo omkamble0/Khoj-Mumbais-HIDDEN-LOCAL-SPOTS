@@ -1,7 +1,11 @@
 const fs = require('fs');
 const path = require('path');
 
-const API_KEY = process.env.GOOGLE_MAPS_API_KEY || 'AIzaSyA6Ev35vqkwEWyAJOkEC1fU_g8UR8iZXfk';
+const API_KEY = process.env.GOOGLE_MAPS_API_KEY;
+if (!API_KEY) {
+  console.error('❌ Missing GOOGLE_MAPS_API_KEY environment variable. Set it in .env.local or your shell before running.');
+  process.exit(1);
+}
 const CACHE_FILE = path.join(__dirname, '..', 'data', 'google_maps_cache.json');
 const MASTER_FILE = path.join(__dirname, '..', 'data', 'places_mumbai.json');
 const CAT_DIR = path.join(__dirname, '..', 'data', 'places_mumbai');

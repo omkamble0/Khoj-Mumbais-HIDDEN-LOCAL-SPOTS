@@ -1,8 +1,15 @@
+import { createClient } from '@supabase/supabase-js';
 import { Place } from './types';
 import { getAllPlaces, getPlaceById } from './places';
 
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-const SUPABASE_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
+// Prefer server-only env vars when available; fallback to NEXT_PUBLIC_ for backward compatibility
+const SUPABASE_URL = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || '';
+const SUPABASE_KEY = process.env.SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
+const SAFE_IDENTIFIER_REGEX = /^[a-zA-Z0-9_-]{1,120}$/;
+
+export function isValidPlaceIdentifier(id: string): boolean {
+  return SAFE_IDENTIFIER_REGEX.test(id);
+}
 
 /**
  * Fetch all places from Supabase Cloud Database with automatic edge caching
@@ -47,9 +54,14 @@ export async function getPlacesFromDb(): Promise<Place[]> {
  * Fetch a single place by ID or slug from Supabase or local fallback.
  */
 export async function getPlaceByIdFromDb(id: string): Promise<Place | undefined> {
+  if (!isValidPlaceIdentifier(id)) {
+    return undefined;
+  }
+
   if (SUPABASE_URL && SUPABASE_KEY) {
     try {
-      const endpoint = `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/places?or=(id.eq.${id},slug.eq.${id})&limit=1`;
+      const encodedId = encodeURIComponent(id);
+      const endpoint = `${SUPABASE_URL.replace(/\/$/, '')}/rest/v1/places?or=(id.eq.${encodedId},slug.eq.${encodedId})&limit=1`;
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 2000);
       const res = await fetch(endpoint, {
@@ -76,10 +88,10 @@ export async function getPlaceByIdFromDb(id: string): Promise<Place | undefined>
   return getPlaceById(id);
 }
 
+const PUBLIC_SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
+const PUBLIC_SUPABASE_ANON_KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
 
-import { createClient } from "@supabase/supabase-js";
-
-export const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
+export const supabase =
+  PUBLIC_SUPABASE_URL && PUBLIC_SUPABASE_ANON_KEY
+    ? createClient(PUBLIC_SUPABASE_URL, PUBLIC_SUPABASE_ANON_KEY)
+    : null;

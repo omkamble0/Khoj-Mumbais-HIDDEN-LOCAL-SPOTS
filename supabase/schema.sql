@@ -84,6 +84,11 @@ AS $$
     geom::geography,
     ST_SetSRID(ST_MakePoint(user_lng, user_lat), 4326)::geography
   ) ASC;
+$$;
+
+-- Explicitly enforce read-only public access (all writes require service_role key)
+REVOKE INSERT, UPDATE, DELETE ON places FROM anon, authenticated;
+
 -- 6. Youth Malls & Fast Food Hub Columns
 ALTER TABLE places ADD COLUMN IF NOT EXISTS hub_type TEXT;
 ALTER TABLE places ADD COLUMN IF NOT EXISTS outlets JSONB;

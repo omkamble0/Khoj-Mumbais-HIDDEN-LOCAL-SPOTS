@@ -24,14 +24,20 @@ export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
 
-    const lat = parseFloat(searchParams.get('lat') || '19.0418');
-    const lng = parseFloat(searchParams.get('lng') || '72.8398');
-    const radiusKm = parseFloat(searchParams.get('radiusKm') || '40');
+    const rawLat = parseFloat(searchParams.get('lat') || '19.0418');
+    const rawLng = parseFloat(searchParams.get('lng') || '72.8398');
+    const rawRadiusKm = parseFloat(searchParams.get('radiusKm') || '40');
+    const rawMaxCrowd = parseInt(searchParams.get('maxCrowd') || '5', 10);
+
+    const lat = Number.isFinite(rawLat) ? Math.min(90, Math.max(-90, rawLat)) : 19.0418;
+    const lng = Number.isFinite(rawLng) ? Math.min(180, Math.max(-180, rawLng)) : 72.8398;
+    const radiusKm = Number.isFinite(rawRadiusKm) ? Math.min(500, Math.max(0.5, rawRadiusKm)) : 40;
+    const maxCrowd = Number.isFinite(rawMaxCrowd) ? Math.min(5, Math.max(1, rawMaxCrowd)) : 5;
+
     const category = (searchParams.get('category') || 'all') as PlaceCategory;
     const spotTier = (searchParams.get('spotTier') || 'all') as SpotTier;
     const budget = (searchParams.get('budget') || 'all') as BudgetTier;
-    const maxCrowd = parseInt(searchParams.get('maxCrowd') || '5', 10);
-    const query = (searchParams.get('q') || '').toLowerCase().trim();
+    const query = (searchParams.get('q') || '').toLowerCase().trim().slice(0, 100);
 
     const places: Place[] = await getPlacesFromDb();
     if (places.length === 0) {

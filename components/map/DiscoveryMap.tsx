@@ -24,6 +24,15 @@ export type TransitFilterMode = 'all' | 'local' | 'metro' | TransitLineType;
 export type { TransitLineFilterChip };
 export { TRANSIT_FILTER_CHIPS };
 
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
 interface DiscoveryMapProps {
   places: Place[];
   userLocation: { lat: number; lng: number } | null;
@@ -556,11 +565,13 @@ export default function DiscoveryMap({
           ? 'NMM'
           : 'TR';
 
+        const safeStationId = escapeHtml(station.id);
+        const safeStationName = escapeHtml(station.name);
         const stationHtml = `
-          <div class="transit-station-pin flex flex-col items-center select-none cursor-pointer group" data-station-id="${station.id}">
+          <div class="transit-station-pin flex flex-col items-center select-none cursor-pointer group" data-station-id="${safeStationId}">
             <div class="station-pill ${isSelected ? 'station-selected' : ''} px-2 py-0.5 rounded-lg border-2 border-sumi flex items-center gap-1 bg-white text-sumi hover:bg-amber-100 hover:border-vermilion transition-all font-mono whitespace-nowrap shadow-sm">
               <span class="w-2 h-2 rounded-full flex-shrink-0" style="background-color: ${lineColor};"></span>
-              <span class="text-[10px] font-bold text-sumi">${station.name}</span>
+              <span class="text-[10px] font-bold text-sumi">${safeStationName}</span>
               <span class="text-[8px] font-black px-1 rounded text-white" style="background-color: ${lineColor};">${lineBadge}</span>
               ${station.fast_train_stop ? '<span class="text-[8px] text-rose-600 font-black">⚡</span>' : ''}
             </div>
@@ -709,7 +720,7 @@ export default function DiscoveryMap({
 
         // Simple, clean tooltip on hover/tap
         connector.bindTooltip(
-          `${isMetro ? '🚇' : '🚆'} ${primaryStn.name} → ${selectedPlace.name}: ${formatTransitProximity(primaryDist, primaryWalkMin)}`,
+          `${isMetro ? '🚇' : '🚆'} ${escapeHtml(primaryStn.name)} → ${escapeHtml(selectedPlace.name)}: ${escapeHtml(formatTransitProximity(primaryDist, primaryWalkMin))}`,
           { sticky: true, className: 'transit-connector-tooltip' }
         );
 
@@ -719,8 +730,8 @@ export default function DiscoveryMap({
           html: `
             <div style="display:inline-flex;align-items:center;gap:4px;background:#141518;color:#f8fafc;border:2px solid ${isMetro ? '#38bdf8' : '#fb7185'};padding:3px 8px;border-radius:12px;font-family:monospace;font-size:11px;font-weight:bold;box-shadow:0 2px 8px rgba(0,0,0,0.35);white-space:nowrap;">
               <span>${isMetro ? '🚇' : '🚆'}</span>
-              <span>${primaryStn.name}</span>
-              <span style="color:#fde047;font-size:10px;margin-left:2px;">${formatTransitDistance(primaryDist)}</span>
+              <span>${escapeHtml(primaryStn.name)}</span>
+              <span style="color:#fde047;font-size:10px;margin-left:2px;">${escapeHtml(formatTransitDistance(primaryDist))}</span>
             </div>
           `,
           iconSize: [130, 26],
@@ -782,8 +793,10 @@ export default function DiscoveryMap({
             ? '✦'
             : '●';
 
+        const safePlaceId = escapeHtml(place.id);
+        const safeDisplayName = escapeHtml(displayName);
         const markerHtml = `
-          <div id="pin-${place.id}" class="custom-pin cursor-pointer flex flex-col items-center group -translate-x-1/2 -translate-y-full pointer-events-auto select-none" data-place-id="${place.id}">
+          <div id="pin-${safePlaceId}" class="custom-pin cursor-pointer flex flex-col items-center group -translate-x-1/2 -translate-y-full pointer-events-auto select-none" data-place-id="${safePlaceId}">
             <div class="origin-bottom flex flex-col items-center group-hover:-translate-y-1 group-hover:scale-105 transition-transform duration-100 ease-out">
               <div class="pin-pill ${isSelected ? 'pin-selected' : ''} px-2.5 py-1 rounded-xl border-2 ${isMallHub ? 'border-indigo-800 bg-indigo-50/95 font-black text-indigo-950' : 'border-sumi bg-wabi text-sumi'} flex items-center gap-1.5 shadow-riso-sm font-sans whitespace-nowrap group-hover:bg-white group-hover:border-vermilion transition-colors duration-100">
                 ${
@@ -793,7 +806,7 @@ export default function DiscoveryMap({
                         ${isPeaking ? `<span class="absolute w-3.5 h-3.5 rounded-full border border-emerald-500 bg-emerald-500/25"></span>` : ''}
                       </span>`
                 }
-                <span class="pin-label text-xs font-bold tracking-normal">${displayName}</span>
+                <span class="pin-label text-xs font-bold tracking-normal">${safeDisplayName}</span>
                 <span class="pin-tier text-xs font-mono font-bold opacity-80">${tierBadge}</span>
                 ${isPeaking ? `<span class="pin-tier text-[10px] text-emerald-600 font-bold" title="Peaking Now">⚡</span>` : ''}
               </div>
