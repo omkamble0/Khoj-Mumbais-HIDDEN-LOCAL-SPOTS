@@ -656,7 +656,7 @@ export default function TransitNavigatorView({
           </h1>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl font-sans">
-            Mumbai's local trains and underground metros are the city's pulse. Hop off at any station along the Western, Central, or Metro line and walk straight into Portuguese fortresses, colonial reading halls, or fragrant spice alleys.
+            Mumbai&apos;s local trains and underground metros are the city&apos;s pulse. Hop off at any station along the Western, Central, or Metro line and walk straight into Portuguese fortresses, colonial reading halls, or fragrant spice alleys.
           </p>
 
           {/* Live Rush Hour Radar Box */}
@@ -1636,7 +1636,7 @@ export default function TransitNavigatorView({
               <span>⚡ Fast vs Slow Trains</span>
             </div>
             <p className="text-slate-300 text-xs leading-relaxed">
-              On display indicators, <strong>'F'</strong> means Fast (skips smaller halts like Marine Lines, Charni Road, Matunga Road, Khar Road). <strong>'S'</strong> means Slow (stops at all stations). Board slow trains when visiting local neighborhood gems.
+              On display indicators, <strong>&apos;F&apos;</strong> means Fast (skips smaller halts like Marine Lines, Charni Road, Matunga Road, Khar Road). <strong>&apos;S&apos;</strong> means Slow (stops at all stations). Board slow trains when visiting local neighborhood gems.
             </p>
           </div>
 

@@ -846,7 +846,7 @@ export default function FilterBar({
             {/* Active Search Query */}
             {filters.searchQuery && (
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-100 border-2 border-amber-600/70 text-amber-950 text-xs font-mono font-bold flex-shrink-0 shadow-2xs">
-                <span>🔍 "{filters.searchQuery}"</span>
+                <span>🔍 &ldquo;{filters.searchQuery}&rdquo;</span>
                 <button
                   type="button"
                   onClick={() => onChange({ searchQuery: '' })}

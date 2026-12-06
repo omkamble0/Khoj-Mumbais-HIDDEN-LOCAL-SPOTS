@@ -25,7 +25,7 @@ export default function LoginForm() {
         </h1>
 
         <p className="text-zinc-400 mt-2">
-          Discover Mumbai's Hidden Gems
+          Discover Mumbai&apos;s Hidden Gems
         </p>
       </div>
 
@@ -76,7 +76,7 @@ export default function LoginForm() {
       </form>
 
       <div className="text-center mt-6 text-zinc-400">
-        Don't have an account?
+        Don&apos;t have an account?
         <a
           href="/signup"
           className="text-yellow-400 ml-2 hover:text-yellow-300"
