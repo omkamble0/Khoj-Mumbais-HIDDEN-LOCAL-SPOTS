@@ -114,6 +114,7 @@ export interface FilterState {
   searchQuery: string;
   transitAccess?: TransitAccessFilter;
   transitLine?: TransitFilterMode;
+  sortBy?: 'recommended' | 'nearest' | 'hidden';
 }
 
 export interface PlaceReportPayload {

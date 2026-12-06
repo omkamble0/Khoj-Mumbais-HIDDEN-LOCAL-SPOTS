@@ -1,10 +1,15 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Place } from '@/lib/types';
 import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow } from '@/lib/vibeRadar';
-import { getSanctuaryTransitProfile, formatTransitDistance, formatTransitProximity } from '@/lib/transit';
+import {
+  getSanctuaryTransitProfile,
+  formatTransitDistance,
+  formatTransitProximity,
+  getMumbaiTransitCrowdAdvisory,
+} from '@/lib/transit';
 import {
   Navigation,
   ShieldCheck,
@@ -63,6 +68,33 @@ export default function PlaceCardDrawer({
   const [isFavorited, setIsFavorited] = useState(false);
   const [copied, setCopied] = useState(false);
   const [isMobileMinimized, setIsMobileMinimized] = useState(true);
+  const touchStartYRef = useRef<number | null>(null);
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartYRef.current = e.touches[0]?.clientY ?? null;
+  };
+
+  const handlePeekTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartYRef.current === null) return;
+    const endY = e.changedTouches[0]?.clientY ?? touchStartYRef.current;
+    const deltaY = endY - touchStartYRef.current;
+    touchStartYRef.current = null;
+    if (deltaY < -35) {
+      setIsMobileMinimized(false);
+    } else if (deltaY > 65) {
+      onClose();
+    }
+  };
+
+  const handleExpandedTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartYRef.current === null) return;
+    const endY = e.changedTouches[0]?.clientY ?? touchStartYRef.current;
+    const deltaY = endY - touchStartYRef.current;
+    touchStartYRef.current = null;
+    if (deltaY > 45) {
+      setIsMobileMinimized(true);
+    }
+  };
 
   // When a new place is selected, start in compact Peek Mode so the mobile map and transit lines are visible
   useEffect(() => {
@@ -141,14 +173,28 @@ export default function PlaceCardDrawer({
 
   const { window: currentVibeWindow } = getCurrentVibeWindow();
   const peakInfo = checkIsPlacePeakingNow(place, currentVibeWindow);
+  const crowdAdvisory = getMumbaiTransitCrowdAdvisory();
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 md:left-auto md:right-6 md:bottom-6 md:w-[540px] lg:w-[580px] pb-safe transition-transform duration-300 ease-out font-sans">
       {/* 1. MOBILE COMPACT PEEK CARD (Shown on mobile when minimized so map, pins & lines stay 100% visible) */}
       {isMobileMinimized && (
-        <div className="md:hidden bg-wabi/95 backdrop-blur-xl rounded-t-3xl border-2 border-sumi shadow-riso p-3.5 flex flex-col gap-2.5 animate-in slide-in-from-bottom-2 duration-200">
+        <div
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handlePeekTouchEnd}
+          className="md:hidden bg-wabi/95 backdrop-blur-xl rounded-t-3xl border-2 border-sumi shadow-riso px-3.5 pt-2 pb-3 flex flex-col gap-2.5 animate-in slide-in-from-bottom-2 duration-200"
+        >
+          {/* Swipe-Up Handle Pill */}
+          <div
+            onClick={() => setIsMobileMinimized(false)}
+            className="w-full py-1 flex justify-center cursor-pointer"
+            title="Swipe or tap to expand details"
+          >
+            <div className="w-10 h-1 bg-sumi/35 rounded-full" />
+          </div>
+
           {/* Top Bar: Tap to expand + Close */}
-          <div 
+          <div
             onClick={() => setIsMobileMinimized(false)}
             className="w-full flex items-center justify-between cursor-pointer"
           >
@@ -170,7 +216,7 @@ export default function PlaceCardDrawer({
                   e.stopPropagation();
                   setIsMobileMinimized(false);
                 }}
-                className="px-2 py-1 rounded-lg bg-amber-400 text-sumi border border-sumi font-mono text-[10px] font-black flex items-center gap-1 shadow-2xs hover:bg-amber-300"
+                className="px-2.5 py-1.5 rounded-lg bg-amber-400 text-sumi border border-sumi font-mono text-[10px] font-black flex items-center gap-1 shadow-2xs hover:bg-amber-300 active:scale-95"
                 title="Expand Full Details"
               >
                 <span>EXPAND</span>
@@ -181,8 +227,9 @@ export default function PlaceCardDrawer({
                   e.stopPropagation();
                   onClose();
                 }}
-                className="p-1 rounded-lg text-slate-500 hover:text-sumi hover:bg-black/10"
+                className="p-2 -mr-1 rounded-lg text-slate-600 hover:text-sumi hover:bg-black/10 active:scale-95"
                 title="Close Place"
+                aria-label="Close place"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -190,7 +237,7 @@ export default function PlaceCardDrawer({
           </div>
 
           {/* Middle Row: Photo + Name + Transit Distances */}
-          <div 
+          <div
             onClick={() => setIsMobileMinimized(false)}
             className="flex items-center gap-3 cursor-pointer"
           >
@@ -206,10 +253,19 @@ export default function PlaceCardDrawer({
                 {place.name}
               </h3>
               {transitProfile && (
-                <div className="flex items-center gap-2 text-[11px] font-mono text-slate-700 mt-1 flex-wrap">
+                <div className="flex items-center gap-x-2 gap-y-0.5 text-[11px] font-mono text-slate-700 mt-1 flex-wrap">
                   <span className="text-rose-700 font-bold truncate">
                     🚆 {transitProfile.nearestRailway.station.name} ({formatTransitDistance(transitProfile.nearestRailway.distanceMeters)})
                   </span>
+                  {transitProfile.nearestRailway.station.fast_train_stop ? (
+                    <span className="text-[9px] px-1 py-0.2 rounded bg-emerald-100 text-emerald-800 border border-emerald-300 font-black">
+                      ⚡ FAST
+                    </span>
+                  ) : (
+                    <span className="text-[9px] px-1 py-0.2 rounded bg-amber-100 text-amber-900 border border-amber-300 font-black">
+                      SLOW ONLY
+                    </span>
+                  )}
                   {transitProfile.nearestMetro && (
                     <span className="text-sky-700 font-bold truncate">
                       🚇 {transitProfile.nearestMetro.station.name} ({formatTransitDistance(transitProfile.nearestMetro.distanceMeters)})
@@ -226,7 +282,7 @@ export default function PlaceCardDrawer({
               href={googleMapsPlaceUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 flex items-center justify-center gap-1.5 bg-white text-sumi border-2 border-sumi rounded-xl py-2 px-2 text-[11px] font-mono font-bold shadow-xs hover:bg-slate-50"
+              className="flex-1 min-h-[40px] flex items-center justify-center gap-1.5 bg-white text-sumi border-2 border-sumi rounded-xl py-2 px-2 text-[11px] font-mono font-bold shadow-xs hover:bg-slate-50 active:scale-[0.98]"
             >
               <MapPin className="w-3.5 h-3.5 text-vermilion" />
               <span className="truncate">GOOGLE CARD</span>
@@ -236,7 +292,7 @@ export default function PlaceCardDrawer({
               href={googleMapsDirectionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 flex items-center justify-center gap-1.5 bg-sumi text-white border-2 border-sumi rounded-xl py-2 px-2 text-[11px] font-mono font-bold shadow-xs hover:bg-slate-800"
+              className="flex-1 min-h-[40px] flex items-center justify-center gap-1.5 bg-sumi text-white border-2 border-sumi rounded-xl py-2 px-2 text-[11px] font-mono font-bold shadow-xs hover:bg-slate-800 active:scale-[0.98]"
             >
               <Navigation className="w-3.5 h-3.5 text-amber-300" />
               <span className="truncate">DIRECTIONS</span>
@@ -248,17 +304,23 @@ export default function PlaceCardDrawer({
 
       {/* 2. FULL EXPANDED DRAWER (Always visible on desktop md:flex, or on mobile when !isMobileMinimized) */}
       <div className={`bg-wabi/95 backdrop-blur-xl md:rounded-3xl rounded-t-3xl border-2 border-sumi shadow-riso overflow-hidden max-h-[85dvh] md:max-h-[88vh] flex-col ${isMobileMinimized ? 'hidden md:flex' : 'flex'}`}>
-        {/* Mobile Tactile Drag Pill (Tap to minimize back to peek card) */}
-        <div 
+        {/* Mobile Tactile Drag Pill & Swipe Area */}
+        <div
           onClick={() => setIsMobileMinimized(true)}
-          className="w-full py-2 cursor-pointer md:hidden flex justify-center flex-shrink-0"
-          title="Tap to minimize to peek card"
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleExpandedTouchEnd}
+          className="w-full py-2.5 cursor-pointer md:hidden flex justify-center flex-shrink-0"
+          title="Swipe down or tap to minimize to peek card"
         >
           <div className="w-12 h-1.5 bg-sumi/40 rounded-full hover:bg-sumi/60 transition-colors" />
         </div>
 
-        {/* 1. Cinematic Hero Photo (Expansive view with safe spacing) */}
-        <div className="relative h-60 sm:h-64 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden">
+        {/* 1. Cinematic Hero Photo (Compact h-44 on mobile so title & transit sit above the fold) */}
+        <div
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleExpandedTouchEnd}
+          className="relative h-44 sm:h-60 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden"
+        >
           <img
             src={getOptimizedImageUrl(place.photo_url, 900)}
             alt={place.name}
@@ -295,11 +357,11 @@ export default function PlaceCardDrawer({
             </div>
 
             {/* Top Right: Unified Glass Action Cluster (Save, Minimize, Close) */}
-            <div className="flex items-center gap-1 bg-sumi/90 backdrop-blur-md border border-white/20 rounded-xl p-0.5 shadow-md pointer-events-auto flex-shrink-0">
+            <div className="flex items-center gap-1 bg-sumi/90 backdrop-blur-md border border-white/20 rounded-xl p-1 shadow-md pointer-events-auto flex-shrink-0">
               <button
                 type="button"
                 onClick={toggleFavorite}
-                className={`p-1.5 rounded-lg transition-all active:scale-95 ${
+                className={`p-2 sm:p-1.5 rounded-lg transition-all active:scale-95 ${
                   isFavorited
                     ? 'bg-vermilion text-white'
                     : 'text-white hover:bg-white/20'
@@ -312,7 +374,7 @@ export default function PlaceCardDrawer({
               <button
                 type="button"
                 onClick={() => setIsMobileMinimized(true)}
-                className="p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors md:hidden"
+                className="p-2 sm:p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors md:hidden"
                 title="Minimize to peek card (explore map & lines)"
                 aria-label="Minimize drawer"
               >
@@ -321,7 +383,7 @@ export default function PlaceCardDrawer({
               <button
                 type="button"
                 onClick={onClose}
-                className="p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors"
+                className="p-2 sm:p-1.5 rounded-lg text-white hover:bg-white/20 active:scale-95 transition-colors"
                 title="Close place"
                 aria-label="Close place"
               >
@@ -642,31 +704,42 @@ export default function PlaceCardDrawer({
 
             {/* Local Train & Metro Directions Row */}
             {transitProfile && (
-              <div className="p-4 flex items-start gap-3.5 bg-amber-50/70 border-t border-sumi/10">
+              <div className="p-3.5 sm:p-4 flex items-start gap-3 bg-amber-50/75 border-t border-sumi/10">
                 <div className="w-8 h-8 rounded-xl bg-amber-200 text-amber-900 flex items-center justify-center flex-shrink-0 mt-0.5 border border-amber-400/40">
                   <Train className="w-4 h-4 sm:w-5 sm:h-5 text-rose-700" />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600 block">
-                      Local Train & Metro Access
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-600">
+                      Local Train & Metro
                     </span>
                     {onOpenTransit && (
                       <button
                         onClick={() => onOpenTransit(place)}
-                        className="text-[10px] font-mono font-bold text-vermilion hover:underline flex items-center gap-0.5"
+                        className="px-2.5 py-1 rounded-lg bg-amber-200/80 hover:bg-amber-300 border border-amber-500/40 text-[10px] font-mono font-black text-amber-950 flex items-center gap-1 transition-colors active:scale-95 flex-shrink-0"
                       >
-                        <span>FULL GUIDE</span>
+                        <span>STATION GUIDE</span>
                         <ArrowRight className="w-3 h-3" />
                       </button>
                     )}
                   </div>
-                  <div className="mt-1 space-y-1 text-xs">
+                  <div className="mt-1.5 space-y-1.5 text-xs">
                     {transitProfile.nearestRailway && (
-                      <div className="flex items-baseline justify-between gap-2 text-sumi">
-                        <span className="font-bold truncate">
-                          🚆 {transitProfile.nearestRailway.station.name} ({transitProfile.nearestRailway.station.lines.join('/')})
-                        </span>
+                      <div className="flex flex-wrap items-center justify-between gap-1.5 text-sumi">
+                        <div className="flex items-center gap-1.5 min-w-0">
+                          <span className="font-bold truncate">
+                            🚆 {transitProfile.nearestRailway.station.name} ({transitProfile.nearestRailway.station.lines.join('/')})
+                          </span>
+                          {transitProfile.nearestRailway.station.fast_train_stop ? (
+                            <span className="text-[9px] font-mono font-black px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800 border border-emerald-300 flex-shrink-0">
+                              ⚡ FAST STOP
+                            </span>
+                          ) : (
+                            <span className="text-[9px] font-mono font-black px-1.5 py-0.2 rounded bg-amber-100 text-amber-900 border border-amber-400 flex-shrink-0">
+                              ⚠️ SLOW ONLY
+                            </span>
+                          )}
+                        </div>
                         <span className="font-mono text-[11px] text-slate-600 flex-shrink-0">
                           {formatTransitProximity(transitProfile.nearestRailway.distanceMeters, transitProfile.nearestRailway.walkMinutes)}
                         </span>
@@ -682,101 +755,94 @@ export default function PlaceCardDrawer({
                         </span>
                       </div>
                     )}
-                    <p className="text-[11px] text-slate-600 font-sans pt-0.5 leading-relaxed">
+                    <p className="text-[11px] text-slate-700 font-sans pt-0.5 leading-relaxed">
                       {transitProfile.recommendedConnection}
                     </p>
+                    <div className="flex items-center gap-1.5 pt-0.5">
+                      <span className={`px-1.5 py-0.5 rounded text-[9px] font-mono font-black ${crowdAdvisory.color}`}>
+                        {crowdAdvisory.badge}
+                      </span>
+                      <span className="text-[10px] font-mono text-slate-600 truncate">
+                        {crowdAdvisory.status}
+                      </span>
+                    </div>
                   </div>
                 </div>
               </div>
             )}
           </div>
 
-          {/* Action Hub (1: Google Landmark & Reviews, 2: Wander Here, 3: Local Metro, 4: Plan Foolproof) */}
-          <div className="pt-2 flex flex-col gap-2.5">
-            {/* 1. FIRST & HIGHLIGHTED: Official Google Maps Landmark Card & Live Reviews */}
-            <a
-              href={googleMapsPlaceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full flex items-center justify-between gap-3 bg-white hover:bg-slate-50 text-sumi p-3 sm:p-3.5 rounded-2xl border-2 border-sumi shadow-sm hover:shadow-md transition-all active:scale-[0.99]"
-              title="Open official Google Maps place card with reviews, photos, and live ratings"
-            >
-              <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-                <div className="w-10 h-10 rounded-xl bg-vermilion text-white flex items-center justify-center font-bold flex-shrink-0 border-2 border-sumi shadow-sm">
-                  <MapPin className="w-5 h-5 text-white" />
-                </div>
-                <div className="min-w-0 text-left">
-                  <div className="flex items-center gap-1.5 flex-wrap">
-                    <span className="font-mono font-black text-xs sm:text-sm tracking-wide uppercase text-sumi truncate">
-                      GOOGLE MAPS LANDMARK & REVIEWS
+          {/* Consolidated Mobile-First Action Dock */}
+          <div className="pt-1.5 flex flex-col gap-2">
+            {/* Row 1: Google Landmark Card & Official Reviews + GPS Navigation */}
+            <div className="grid grid-cols-2 gap-2">
+              <a
+                href={googleMapsPlaceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-[46px] flex items-center justify-between gap-2 bg-white hover:bg-slate-50 text-sumi p-2.5 sm:p-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-all active:scale-[0.99]"
+                title="Open official Google Maps place card with reviews, photos, and live ratings"
+              >
+                <div className="flex items-center gap-2 min-w-0">
+                  <div className="w-8 h-8 rounded-lg bg-vermilion text-white flex items-center justify-center flex-shrink-0 border border-sumi shadow-2xs">
+                    <Star className="w-4 h-4 fill-current text-amber-200" />
+                  </div>
+                  <div className="min-w-0 text-left">
+                    <span className="font-mono font-black text-[11px] sm:text-xs uppercase text-sumi block truncate">
+                      REVIEWS & MENU
                     </span>
-                    <span className="inline-flex items-center gap-0.5 text-[9px] sm:text-[10px] font-mono font-bold bg-amber-100 text-amber-900 px-1.5 py-0.5 rounded border border-amber-300">
-                      <Star className="w-2.5 h-2.5 fill-current text-amber-600" />
-                      <span>OFFICIAL CARD</span>
+                    <span className="text-[10px] text-slate-500 font-sans block truncate">
+                      Google Maps Card
                     </span>
                   </div>
-                  <p className="text-[11px] sm:text-xs text-slate-600 font-sans truncate mt-0.5">
-                    Live crowd ratings, guest reviews, food photos & menu
-                  </p>
                 </div>
-              </div>
-              <ArrowUpRight className="w-5 h-5 text-slate-500 hover:text-sumi transition-colors flex-shrink-0" />
-            </a>
+                <ArrowUpRight className="w-4 h-4 text-slate-500 flex-shrink-0" />
+              </a>
 
-            {/* 2. SECOND: Wander Here (Turn-by-Turn GPS Navigation) + Share + Report */}
-            <div className="flex items-center gap-2 sm:gap-2.5">
               <a
                 href={googleMapsDirectionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex-1 flex items-center justify-center gap-2 bg-sumi hover:bg-slate-800 text-white font-mono font-bold py-3 sm:py-3.5 px-3 sm:px-4 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
+                className="min-h-[46px] flex items-center justify-center gap-2 bg-sumi hover:bg-slate-800 text-white font-mono font-bold py-2.5 px-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
               >
-                <Navigation className="w-4 h-4 text-amber-300" />
-                <span className="truncate">WANDER HERE (DIRECTIONS)</span>
+                <Navigation className="w-4 h-4 text-amber-300 flex-shrink-0" />
+                <span className="truncate">DIRECTIONS (GPS)</span>
                 <ArrowUpRight className="w-4 h-4 flex-shrink-0" />
               </a>
+            </div>
+
+            {/* Row 2: Plan Smart Commute + Share + Report */}
+            <div className="flex items-center gap-2">
+              {(onOpenSmartCommute || onOpenTransit) && (
+                <button
+                  onClick={() => (onOpenSmartCommute ? onOpenSmartCommute(place) : onOpenTransit?.(place))}
+                  className="flex-1 min-h-[44px] flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-sumi font-mono font-black py-2.5 px-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
+                >
+                  <Zap className="w-4 h-4 text-rose-700 flex-shrink-0" />
+                  <span className="truncate">PLAN COMMUTE</span>
+                  <span className="hidden sm:inline text-[10px] font-bold opacity-80">(FAST/SLOW & CROWD)</span>
+                  <ArrowRight className="w-4 h-4 flex-shrink-0" />
+                </button>
+              )}
 
               <button
                 onClick={handleShare}
-                className="p-3 sm:p-3.5 rounded-xl border-2 border-sumi bg-wabi text-slate-700 hover:text-sumi hover:bg-slate-100 shadow-sm transition-colors active:scale-95 flex-shrink-0"
+                className="min-h-[44px] min-w-[44px] p-3 rounded-xl border-2 border-sumi bg-wabi text-slate-700 hover:text-sumi hover:bg-slate-100 shadow-sm transition-colors active:scale-95 flex-shrink-0 flex items-center justify-center"
                 title="Share this spot"
+                aria-label="Share this spot"
               >
                 {copied ? <Check className="w-4 h-4 text-emerald-600" /> : <Share2 className="w-4 h-4" />}
               </button>
 
               <button
                 onClick={() => onOpenReport(place)}
-                className="p-3 sm:p-3.5 rounded-xl border-2 border-sumi bg-wabi text-slate-500 hover:text-red-600 hover:bg-red-50 shadow-sm transition-colors active:scale-95 flex-shrink-0"
+                className="min-h-[44px] min-w-[44px] p-3 rounded-xl border-2 border-sumi bg-wabi text-slate-500 hover:text-red-600 hover:bg-red-50 shadow-sm transition-colors active:scale-95 flex-shrink-0 flex items-center justify-center"
                 title="Report issue (closed, private property, unsafe)"
+                aria-label="Report issue"
               >
                 <AlertTriangle className="w-4 h-4" />
               </button>
             </div>
-
-            {/* 3. THIRD: Open Local Train & Metro Route */}
-            {onOpenTransit && (
-              <button
-                onClick={() => onOpenTransit(place)}
-                className="w-full flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-sumi font-mono font-bold py-2.5 px-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
-              >
-                <Train className="w-4 h-4 text-rose-700" />
-                <span>OPEN LOCAL TRAIN & METRO ROUTE</span>
-                <ArrowRight className="w-4 h-4" />
-              </button>
-            )}
-
-            {/* 4. FOURTH: Plan Foolproof Commute */}
-            {onOpenSmartCommute && (
-              <button
-                onClick={() => onOpenSmartCommute(place)}
-                className="w-full flex items-center justify-center gap-2 bg-sumi hover:bg-slate-800 text-white font-mono font-bold py-2.5 px-3 rounded-xl border-2 border-sumi shadow-sm hover:shadow-md transition-colors text-xs uppercase tracking-wider active:scale-[0.98]"
-              >
-                <Zap className="w-4 h-4 text-amber-300 flex-shrink-0" />
-                <span className="truncate">PLAN FOOLPROOF COMMUTE</span>
-                <span className="hidden sm:inline text-[10px] text-amber-300 font-normal ml-0.5">(FAST/SLOW & CROWD)</span>
-                <ArrowRight className="w-4 h-4 flex-shrink-0" />
-              </button>
-            )}
 
             {place.source === 'openstreetmap' && (
               <p className="text-center text-[10px] font-mono text-slate-400 pt-1">

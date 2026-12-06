@@ -56,6 +56,8 @@ const FALLBACK_IMAGE =
 export default function ZineLookbook({
   places,
   onSelectPlace,
+  filters,
+  onFilterChange,
 }: ZineLookbookProps) {
   const [currentPage, setCurrentPage] = useState(1);
   const [viewSize, setViewSize] = useState<CardViewSize>('medium');
@@ -100,11 +102,50 @@ export default function ZineLookbook({
       </div>
 
       {/* ─────────────────────────────────────────────────────────────
-          2. Tactile View Size Selector (Small / Medium)
+          2. Tactile Sort & View Size Selector (Small / Medium)
           ───────────────────────────────────────────────────────────── */}
-      <div className="max-w-7xl mx-auto mb-3.5 flex items-center justify-between gap-2 border-b-2 border-sumi/15 pb-2 font-mono">
-        <div className="text-xs text-slate-700 font-bold">
-          SHOWING <span className="text-sumi font-black">{startIndex + 1}–{Math.min(startIndex + pageSize, places.length)}</span> OF <span className="text-sumi font-black">{places.length}</span> SPOTS
+      <div className="max-w-7xl mx-auto mb-3.5 flex flex-wrap items-center justify-between gap-2 border-b-2 border-sumi/15 pb-2.5 font-mono">
+        <div className="flex items-center gap-2 flex-wrap">
+          <div className="text-[11px] sm:text-xs text-slate-700 font-bold">
+            <span className="text-sumi font-black">{places.length}</span> SPOTS
+          </div>
+
+          {/* Sort Quick Pills (Essential for mobile street browsing) */}
+          <div className="flex items-center gap-1 bg-white border-2 border-sumi rounded-xl p-0.5 shadow-2xs">
+            <button
+              type="button"
+              onClick={() => onFilterChange({ sortBy: 'recommended' })}
+              className={`px-2 py-1 rounded-lg text-[10px] sm:text-[11px] font-bold transition-all active:scale-95 ${
+                (filters.sortBy || 'recommended') === 'recommended'
+                  ? 'bg-sumi text-wabi font-black'
+                  : 'text-slate-600 hover:text-sumi'
+              }`}
+            >
+              ✨ VIBE
+            </button>
+            <button
+              type="button"
+              onClick={() => onFilterChange({ sortBy: 'nearest' })}
+              className={`px-2 py-1 rounded-lg text-[10px] sm:text-[11px] font-bold transition-all active:scale-95 ${
+                filters.sortBy === 'nearest'
+                  ? 'bg-vermilion text-white font-black'
+                  : 'text-slate-600 hover:text-sumi'
+              }`}
+            >
+              📍 NEAREST
+            </button>
+            <button
+              type="button"
+              onClick={() => onFilterChange({ sortBy: 'hidden' })}
+              className={`px-2 py-1 rounded-lg text-[10px] sm:text-[11px] font-bold transition-all active:scale-95 ${
+                filters.sortBy === 'hidden'
+                  ? 'bg-cobalt text-white font-black'
+                  : 'text-slate-600 hover:text-sumi'
+              }`}
+            >
+              💎 HIDDEN
+            </button>
+          </div>
         </div>
 
         {/* View Size Controls: ONLY SMALL & MEDIUM */}

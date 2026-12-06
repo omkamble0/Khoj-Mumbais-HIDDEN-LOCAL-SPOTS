@@ -333,10 +333,17 @@ const DESI_BUDGET_TIERS: {
   ];
 
 const RADII = [
-  { km: 10, label: '10 km', desc: 'Walking, cycling & neighbourhood bubble' },
-  { km: 25, label: '25 km', desc: 'Core Town & Suburbs (South & Bandra hub)' },
-  { km: 50, label: '50 km', desc: 'Greater Mumbai, Thane & Navi Mumbai' },
-  { km: 120, label: 'All MMR', desc: 'Full Mumbai Metropolitan Region' },
+  { km: 2, label: '2 km', desc: 'Walkable nearby (<25 min)' },
+  { km: 10, label: '10 km', desc: 'Neighbourhood bubble' },
+  { km: 25, label: '25 km', desc: 'Core Town & Suburbs' },
+  { km: 50, label: '50 km', desc: 'Mumbai, Thane & Navi Mumbai' },
+  { km: 120, label: 'All MMR', desc: 'Full Metropolitan Region' },
+];
+
+const SORT_OPTIONS: { id: 'recommended' | 'nearest' | 'hidden'; label: string; desc: string }[] = [
+  { id: 'recommended', label: '✨ Best Vibe', desc: 'Balanced hiddenness, proximity & quality' },
+  { id: 'nearest', label: '📍 Nearest First', desc: 'Closest spots to your GPS or center' },
+  { id: 'hidden', label: '💎 Most Hidden', desc: 'Highest obscurity gems at the top' },
 ];
 
 const TRANSIT_ACCESS_OPTIONS: { id: TransitAccessFilter; label: string; badge: string; desc: string; icon: string }[] = [
@@ -450,7 +457,9 @@ export default function FilterBar({
     (filters.spotTier !== 'all' ? 1 : 0);
 
   const categoryActiveCount = filters.category !== 'all' ? 1 : 0;
-  const radiusActiveCount = filters.radiusKm !== 120 ? 1 : 0;
+  const radiusActiveCount =
+    (filters.radiusKm !== 120 ? 1 : 0) +
+    (filters.sortBy && filters.sortBy !== 'recommended' ? 1 : 0);
   const queryActiveCount = filters.searchQuery ? 1 : 0;
 
   // Active secondary filters configured via the Filter Studio (transit, budget, tier, radius, brand/query)
@@ -508,6 +517,7 @@ export default function FilterBar({
       transitAccess: 'all',
       transitLine: 'all',
       searchQuery: '',
+      sortBy: 'recommended',
     });
   };
 
@@ -818,6 +828,21 @@ export default function FilterBar({
               </span>
             )}
 
+            {/* Active Sort Mode */}
+            {filters.sortBy && filters.sortBy !== 'recommended' && (
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-sky-100 border-2 border-sky-600/70 text-sky-950 text-xs font-mono font-bold flex-shrink-0 shadow-2xs">
+                <span>{filters.sortBy === 'nearest' ? '📍 Nearest First' : '💎 Most Hidden'}</span>
+                <button
+                  type="button"
+                  onClick={() => onChange({ sortBy: 'recommended' })}
+                  className="w-4 h-4 rounded-full bg-sky-200 hover:bg-vermilion hover:text-white text-sky-900 flex items-center justify-center transition-colors ml-0.5"
+                  title="Reset sort order"
+                >
+                  <X className="w-2.5 h-2.5" />
+                </button>
+              </span>
+            )}
+
             {/* Active Search Query */}
             {filters.searchQuery && (
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-amber-100 border-2 border-amber-600/70 text-amber-950 text-xs font-mono font-bold flex-shrink-0 shadow-2xs">
@@ -858,9 +883,9 @@ export default function FilterBar({
             className="fixed inset-0 bg-sumi/60 backdrop-blur-sm z-[99999] transition-opacity animate-in fade-in duration-150"
           />
 
-          <div className="relative w-full sm:max-w-xl max-h-[85dvh] sm:max-h-[80vh] bg-wabi rounded-t-3xl sm:rounded-3xl border-t-2 sm:border-2 border-sumi shadow-riso shadow-2xl shadow-sumi/35 p-3.5 sm:p-4 z-[100000] animate-in slide-in-from-bottom-4 sm:slide-in-from-top-2 duration-150 flex flex-col gap-2.5 overflow-y-auto pb-safe">
+          <div className="relative w-full sm:max-w-xl max-h-[88dvh] sm:max-h-[82vh] bg-wabi rounded-t-3xl sm:rounded-3xl border-t-2 sm:border-2 border-sumi shadow-riso shadow-2xl shadow-sumi/35 p-3.5 sm:p-4 z-[100000] animate-in slide-in-from-bottom-4 sm:slide-in-from-top-2 duration-150 flex flex-col gap-2.5 overflow-hidden pb-safe">
             {/* Header Row */}
-            <div className="flex items-center justify-between pb-2 border-b-2 border-sumi/15">
+            <div className="flex items-center justify-between pb-2 border-b-2 border-sumi/15 flex-shrink-0">
               <div className="flex items-center gap-2">
                 <div className="w-7 h-7 rounded-lg bg-sumi text-wabi flex items-center justify-center shadow-sm">
                   <SlidersHorizontal className="w-3.5 h-3.5" />
@@ -896,7 +921,7 @@ export default function FilterBar({
             </div>
 
             {/* Quick Curator Presets (One-click Bombay vibes) with Dedicated Horizontal Tactile Scroll Bar */}
-            <div className="space-y-1.5 select-none bg-sumi/5 p-2 rounded-2xl border border-sumi/15">
+            <div className="space-y-1.5 select-none bg-sumi/5 p-2 rounded-2xl border border-sumi/15 flex-shrink-0">
               <div className="flex items-center justify-between">
                 <span className="text-[10px] font-mono font-black text-sumi uppercase flex items-center gap-1.5">
                   <Zap className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
@@ -962,7 +987,7 @@ export default function FilterBar({
             </div>
 
             {/* Smart Segmented Switcher (Compact 4-tab bar) */}
-            <div className="grid grid-cols-4 gap-1 p-1 rounded-xl bg-sumi/5 border border-sumi/20 font-mono text-xs font-bold select-none">
+            <div className="grid grid-cols-4 gap-1 p-1 rounded-xl bg-sumi/5 border border-sumi/20 font-mono text-xs font-bold select-none flex-shrink-0">
               <button
                 type="button"
                 onClick={() => setActiveTab('transit')}
@@ -1019,7 +1044,7 @@ export default function FilterBar({
                   : 'text-slate-700 hover:bg-white/60'
                   }`}
               >
-                <span>🧭 RADIUS</span>
+                <span>📍 RANGE</span>
                 {radiusActiveCount > 0 && (
                   <span className="w-4 h-4 rounded-full bg-vermilion text-white text-[9px] flex items-center justify-center font-black">
                     {radiusActiveCount}
@@ -1028,8 +1053,8 @@ export default function FilterBar({
               </button>
             </div>
 
-            {/* Tab Panel Body (Compact height ~235px) */}
-            <div className="min-h-[225px] max-h-[265px] overflow-y-auto no-scrollbar py-0.5 space-y-3">
+            {/* Tab Panel Body (Fluid scroll area on mobile, prevents nested scroll-trapping) */}
+            <div className="flex-1 min-h-0 overflow-y-auto no-scrollbar py-0.5 space-y-3">
               {/* ─────────────────────────────────────────────────────────────
                   TAB 1: 🚆 TRANSIT & CORRIDORS
                   ───────────────────────────────────────────────────────────── */}
@@ -1310,42 +1335,74 @@ export default function FilterBar({
               )}
 
               {/* ─────────────────────────────────────────────────────────────
-                  TAB 4: 🧭 TRAVEL RADIUS & REGIONS
+                  TAB 4: 📍 RANGE, DISTANCE & SORT ORDER
                   ───────────────────────────────────────────────────────────── */}
               {activeTab === 'radius' && (
-                <div className="space-y-2 animate-in fade-in duration-100">
-                  <div className="flex items-center justify-between text-[11px] font-mono font-bold text-sumi">
-                    <span>DISTANCE CUTOFF FROM MUMBAI CENTER</span>
-                    <span className="text-[10px] text-slate-500 font-normal">
-                      {RADII.find((r) => r.km === filters.radiusKm)?.desc || 'Select travel range'}
-                    </span>
+                <div className="space-y-3 animate-in fade-in duration-100">
+                  <div className="space-y-1.5">
+                    <div className="flex items-center justify-between text-[11px] font-mono font-bold text-sumi">
+                      <span>1. TRAVEL RADIUS FROM YOUR POSITION</span>
+                      <span className="text-[10px] text-slate-500 font-normal">
+                        {RADII.find((r) => r.km === filters.radiusKm)?.desc || 'Select travel range'}
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 font-mono">
+                      {RADII.map((r) => {
+                        const isActive = filters.radiusKm === r.km;
+                        return (
+                          <button
+                            key={r.km}
+                            onClick={() => onChange({ radiusKm: r.km })}
+                            className={`p-2.5 rounded-xl border-2 text-left transition-all active:scale-95 ${isActive
+                              ? 'bg-vermilion text-white border-sumi shadow-riso-sm font-bold scale-[1.01]'
+                              : 'bg-white hover:bg-wabi-100 border-sumi/25 text-slate-800'
+                              }`}
+                          >
+                            <div className="text-sm font-black">{r.label}</div>
+                            <div className={`text-[10px] mt-0.5 line-clamp-1 ${isActive ? 'text-white/85' : 'text-slate-500'}`}>
+                              {r.desc}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 font-mono">
-                    {RADII.map((r) => {
-                      const isActive = filters.radiusKm === r.km;
-                      return (
-                        <button
-                          key={r.km}
-                          onClick={() => onChange({ radiusKm: r.km })}
-                          className={`p-2.5 rounded-xl border-2 text-left transition-all ${isActive
-                            ? 'bg-vermilion text-white border-sumi shadow-riso-sm font-bold scale-[1.01]'
-                            : 'bg-white hover:bg-wabi-100 border-sumi/25 text-slate-800'
-                            }`}
-                        >
-                          <div className="text-sm font-black">{r.label}</div>
-                          <div className={`text-[10px] mt-0.5 line-clamp-1 ${isActive ? 'text-white/80' : 'text-slate-500'}`}>
-                            {r.desc}
-                          </div>
-                        </button>
-                      );
-                    })}
+
+                  <div className="space-y-1.5 pt-1 border-t border-sumi/10">
+                    <div className="flex items-center justify-between text-[11px] font-mono font-bold text-sumi">
+                      <span>2. SORT ORDER</span>
+                      <span className="text-[10px] text-slate-500 font-normal">
+                        Prioritize nearby or ultra-hidden spots
+                      </span>
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 font-mono">
+                      {SORT_OPTIONS.map((opt) => {
+                        const isActive = (filters.sortBy || 'recommended') === opt.id;
+                        return (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            onClick={() => onChange({ sortBy: opt.id })}
+                            className={`p-2.5 rounded-xl border-2 text-left transition-all active:scale-95 ${isActive
+                              ? 'bg-sumi text-wabi border-sumi shadow-riso-sm font-bold'
+                              : 'bg-white hover:bg-wabi-100 border-sumi/25 text-slate-800'
+                              }`}
+                          >
+                            <div className="text-xs font-black">{opt.label}</div>
+                            <div className={`text-[10px] mt-0.5 ${isActive ? 'text-slate-300' : 'text-slate-500'}`}>
+                              {opt.desc}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
                 </div>
               )}
             </div>
 
             {/* Footer Submit CTA & Live Matches */}
-            <div className="pt-2 border-t-2 border-sumi/15 flex items-center justify-between gap-3">
+            <div className="pt-2 border-t-2 border-sumi/15 flex items-center justify-between gap-3 flex-shrink-0">
               <div className="text-xs font-mono text-slate-600">
                 {totalFound === 0 ? (
                   <span className="text-rose-600 font-bold flex items-center gap-1">

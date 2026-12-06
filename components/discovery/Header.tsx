@@ -10,6 +10,7 @@ interface HeaderProps {
   currentCity: string;
   onLocateMe: () => void;
   isLocating: boolean;
+  hasUserLocation?: boolean;
   searchQuery: string;
   onSearchChange: (q: string) => void;
   viewMode: 'map' | 'zine' | 'transit';
@@ -30,6 +31,7 @@ export default function Header({
   currentCity,
   onLocateMe,
   isLocating,
+  hasUserLocation = false,
   searchQuery,
   onSearchChange,
   viewMode,
@@ -103,7 +105,7 @@ export default function Header({
                   value={localQuery}
                   onChange={(e) => setLocalQuery(e.target.value)}
                   placeholder="Search 464 spots, ruins, cafes..."
-                  className="w-full pl-8 pr-7 py-0.5 sm:py-1 text-xs font-sans font-medium bg-white hover:bg-white focus:bg-white rounded-xl border-2 border-sumi focus:outline-none shadow-2xs focus:shadow-riso-red text-sumi placeholder-slate-400 transition-all truncate"
+                  className="w-full pl-8 pr-8 py-1 text-sm sm:text-xs font-sans font-medium bg-white hover:bg-white focus:bg-white rounded-xl border-2 border-sumi focus:outline-none shadow-2xs focus:shadow-riso-red text-sumi placeholder-slate-400 transition-all truncate"
                 />
                 {localQuery && (
                   <button
@@ -111,8 +113,9 @@ export default function Header({
                       setLocalQuery('');
                       onSearchChange('');
                     }}
-                    className="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-sumi font-mono text-xs font-bold p-0.5"
+                    className="absolute right-1.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-sumi font-mono text-xs font-bold p-1.5"
                     title="Clear search"
+                    aria-label="Clear search"
                   >
                     ✕
                   </button>
@@ -120,26 +123,27 @@ export default function Header({
               </div>
             </div>
 
-            {/* 3. Action Pills (Compact icon buttons on Mobile, labeled pills on Desktop) */}
+            {/* 3. Action Pills (Compact icon buttons on Mobile with >=34px targets, labeled pills on Desktop) */}
             <div className="flex items-center gap-1 sm:gap-1.5 flex-shrink-0">
               <button
                 type="button"
                 onClick={onOpenRoulette}
-                className="p-1 sm:px-2.5 sm:py-1 bg-vermilion hover:bg-vermilion/90 text-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold active:scale-95 transition-transform flex items-center gap-1"
+                className="p-1.5 sm:px-2.5 sm:py-1 min-h-[34px] min-w-[34px] bg-vermilion hover:bg-vermilion/90 text-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold active:scale-95 transition-transform flex items-center justify-center gap-1"
                 title="Roll Rasta Roulette for a random sanctuary"
                 aria-label="Roll Rasta Roulette"
               >
-                <Dices className="w-3.5 h-3.5 text-white" />
+                <Dices className="w-4 h-4 sm:w-3.5 sm:h-3.5 text-white" />
                 <span className="hidden lg:inline">ROULETTE 🎲</span>
               </button>
 
               <button
                 type="button"
                 onClick={onOpenSaved}
-                className="flex items-center gap-1 px-1.5 py-1 sm:px-2.5 bg-wabi/95 hover:bg-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold text-sumi active:scale-95 transition-transform"
+                className="flex items-center justify-center gap-1 px-2 py-1.5 sm:px-2.5 sm:py-1 min-h-[34px] bg-wabi/95 hover:bg-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold text-sumi active:scale-95 transition-transform"
                 title="Saved sanctuaries"
+                aria-label="Saved sanctuaries"
               >
-                <Heart className={`w-3.5 h-3.5 ${savedCount > 0 ? 'text-vermilion fill-current' : 'text-slate-500'}`} />
+                <Heart className={`w-4 h-4 sm:w-3.5 sm:h-3.5 ${savedCount > 0 ? 'text-vermilion fill-current' : 'text-slate-500'}`} />
                 <span className="font-mono text-xs">{savedCount}</span>
                 <span className="hidden lg:inline font-mono text-xs">SAVED</span>
               </button>
@@ -148,11 +152,16 @@ export default function Header({
                 type="button"
                 onClick={onLocateMe}
                 disabled={isLocating}
-                className="p-1 sm:px-2.5 sm:py-1 bg-wabi/95 hover:bg-white border-2 border-sumi rounded-xl shadow-2xs text-xs font-mono font-bold text-sumi active:scale-95 transition-transform flex items-center gap-1"
-                title="Recenter to my location"
+                className={`p-1.5 sm:px-2.5 sm:py-1 min-h-[34px] min-w-[34px] border-2 rounded-xl shadow-2xs text-xs font-mono font-bold active:scale-95 transition-all flex items-center justify-center gap-1 ${
+                  hasUserLocation
+                    ? 'bg-emerald-100 border-emerald-600 text-emerald-900'
+                    : 'bg-wabi/95 hover:bg-white border-sumi text-sumi'
+                }`}
+                title={hasUserLocation ? 'GPS active — tap to refresh location' : 'Recenter to my location'}
+                aria-label="Locate me"
               >
-                <LocateFixed className={`w-3.5 h-3.5 text-vermilion ${isLocating ? 'animate-spin' : ''}`} />
-                <span className="hidden lg:inline">{isLocating ? '...' : 'NEAR ME'}</span>
+                <LocateFixed className={`w-4 h-4 sm:w-3.5 sm:h-3.5 ${hasUserLocation ? 'text-emerald-700' : 'text-vermilion'} ${isLocating ? 'animate-spin' : ''}`} />
+                <span className="hidden lg:inline">{isLocating ? '...' : hasUserLocation ? 'GPS ON' : 'NEAR ME'}</span>
               </button>
             </div>
           </div>

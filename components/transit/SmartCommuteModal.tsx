@@ -84,11 +84,11 @@ export default function SmartCommuteModal({
   if (!isOpen || !currentDestination || !plan) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-sumi/60 backdrop-blur-sm animate-in fade-in duration-200 font-sans">
-      <div className="relative w-full max-w-2xl bg-wabi rounded-3xl border-2 border-sumi shadow-riso max-h-[90vh] flex flex-col overflow-hidden animate-in zoom-in-95 duration-200">
+    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-5 bg-sumi/60 backdrop-blur-sm animate-in fade-in duration-200 font-sans">
+      <div className="relative w-full max-w-2xl bg-wabi rounded-t-3xl sm:rounded-3xl border-t-2 sm:border-2 border-sumi shadow-riso max-h-[90dvh] flex flex-col overflow-hidden animate-in slide-in-from-bottom-4 sm:zoom-in-95 duration-200">
         
         {/* Header Strip */}
-        <div className="bg-sumi text-wabi px-5 py-4 border-b-2 border-sumi flex items-center justify-between flex-shrink-0">
+        <div className="bg-sumi text-wabi px-4 py-3.5 sm:px-5 sm:py-4 border-b-2 border-sumi flex items-center justify-between flex-shrink-0">
           <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 rounded-xl bg-vermilion text-white flex items-center justify-center border-2 border-white/20 shadow-sm">
               <Train className="w-4 h-4 text-white" />
@@ -237,7 +237,7 @@ export default function SmartCommuteModal({
         </div>
 
         {/* Sticky Action Footer */}
-        <div className="p-4 bg-wabi border-t-2 border-sumi flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0">
+        <div className="p-3.5 sm:p-4 bg-wabi border-t-2 border-sumi flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0 pb-safe">
           <div className="text-xs font-mono text-slate-600 hidden sm:block">
             📍 <strong>{plan.originStation.name}</strong> ➔ <strong>{plan.destinationStation.name}</strong> ➔ <strong>{currentDestination.name}</strong>
           </div>

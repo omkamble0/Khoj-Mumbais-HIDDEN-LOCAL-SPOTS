@@ -83,10 +83,10 @@ export default function SavedPlacesDrawer({
                   onSelectPlace(place);
                   onClose();
                 }}
-                className="group cursor-pointer bg-wabi rounded-2xl border-2 border-sumi shadow-riso-sm hover:shadow-riso hover:translate-y-[-1px] transition-all overflow-hidden flex items-center gap-3.5 p-3 sm:p-3.5"
+                className="group cursor-pointer bg-wabi rounded-2xl border-2 border-sumi shadow-riso-sm hover:shadow-riso hover:translate-y-[-1px] transition-all overflow-hidden flex items-center gap-3 p-2.5 sm:p-3.5 active:scale-[0.99]"
               >
                 {/* Thumbnail */}
-                <div className="relative w-24 h-24 rounded-xl overflow-hidden flex-shrink-0 border border-sumi bg-sumi-800">
+                <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden flex-shrink-0 border border-sumi bg-sumi-800">
                   <img
                     src={getOptimizedImageUrl(place.photo_url, 200)}
                     alt={place.name}
@@ -143,8 +143,9 @@ export default function SavedPlacesDrawer({
                     e.stopPropagation();
                     onRemoveFavorite(place.id);
                   }}
-                  className="p-2 text-slate-400 hover:text-red-500 hover:bg-red-50 rounded-lg transition-colors flex-shrink-0"
+                  className="min-w-[40px] min-h-[40px] p-2.5 text-slate-400 hover:text-red-500 hover:bg-red-50 rounded-xl transition-colors flex-shrink-0 flex items-center justify-center active:scale-95"
                   title="Remove from saved"
+                  aria-label="Remove from saved"
                 >
                   <X className="w-4 h-4" />
                 </button>

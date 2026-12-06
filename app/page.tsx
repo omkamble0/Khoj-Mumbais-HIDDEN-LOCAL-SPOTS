@@ -98,6 +98,7 @@ export default function HomePage() {
     searchQuery: '',
     transitAccess: 'all',
     transitLine: 'all',
+    sortBy: 'recommended',
   });
 
   // Load master places dataset & saved favorites once on mount
@@ -275,7 +276,15 @@ export default function HomePage() {
 
         return true;
       })
-      .sort((a, b) => (b.composite_score || 0) - (a.composite_score || 0));
+      .sort((a, b) => {
+        if (filters.sortBy === 'nearest') {
+          return (a.distance_meters ?? Infinity) - (b.distance_meters ?? Infinity);
+        }
+        if (filters.sortBy === 'hidden') {
+          return (b.hiddenness_score || 0) - (a.hiddenness_score || 0);
+        }
+        return (b.composite_score || 0) - (a.composite_score || 0);
+      });
   }, [placesWithScores, filters]);
 
   // Instant location toggle
@@ -326,6 +335,7 @@ export default function HomePage() {
         currentCity="Mumbai"
         onLocateMe={handleLocateMe}
         isLocating={isLocating}
+        hasUserLocation={Boolean(userLocation)}
         searchQuery={filters.searchQuery}
         onSearchChange={handleSearchChange}
         viewMode={viewMode}

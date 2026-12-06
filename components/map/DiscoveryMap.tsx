@@ -416,6 +416,20 @@ export default function DiscoveryMap({
     }
   }, [userLocation, radiusKm]);
 
+  // Smoothly fly map to user's GPS lock when "Near Me" triggers
+  useEffect(() => {
+    const map = mapInstanceRef.current;
+    if (!map || !userLocation) return;
+    try {
+      map.flyTo([userLocation.lat, userLocation.lng], Math.max(map.getZoom(), 14), {
+        animate: true,
+        duration: 0.85,
+      });
+    } catch (err) {
+      map.setView([userLocation.lat, userLocation.lng], 14);
+    }
+  }, [userLocation]);
+
   // 🚆 Render Mumbai Suburban Railway & Metro Network Overlay
   useEffect(() => {
     const map = mapInstanceRef.current;
