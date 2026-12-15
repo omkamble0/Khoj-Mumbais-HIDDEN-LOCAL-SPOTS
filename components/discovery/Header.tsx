@@ -130,7 +130,7 @@ export default function Header({
                   type="text"
                   value={localQuery}
                   onChange={(e) => setLocalQuery(e.target.value)}
-                  placeholder="Search 2,075+ spots, moods, cafes..."
+                  placeholder="Search 489 spots, moods, cafes..."
                   className="w-full pl-8 pr-8 py-1 text-sm sm:text-xs font-sans font-medium bg-white hover:bg-white focus:bg-white rounded-xl border-2 border-sumi focus:outline-none shadow-2xs focus:shadow-riso-red text-sumi placeholder-slate-400 transition-all truncate"
                 />
                 {localQuery && (
