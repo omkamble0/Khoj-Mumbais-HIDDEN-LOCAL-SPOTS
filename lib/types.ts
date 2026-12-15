@@ -15,7 +15,8 @@ export type PlaceCategory =
   | 'bazaars'
   | 'bars'
   | 'fast_food_chains'
-  | 'local_fast_food';
+  | 'local_fast_food'
+  | 'desserts';
 
 export type SpotTier = 'all' | 'hidden_gem' | 'underrated' | 'iconic';
 export type BudgetTier = 'all' | 'free' | 'pocket_friendly' | 'moderate' | 'splurge';

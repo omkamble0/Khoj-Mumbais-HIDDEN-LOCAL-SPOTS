@@ -39,6 +39,7 @@ import {
   AlertCircle,
   Train,
   Zap,
+  CakeSlice,
 } from 'lucide-react';
 import { TRANSIT_FILTER_CHIPS } from '@/lib/transit';
 import TactileSliderBar from '@/components/transit/TactileSliderBar';
@@ -124,6 +125,16 @@ const CATEGORIES: CategoryConfig[] = [
     secondary: '#FFF3E0',
     border: '#E65100',
     vibe: 'Zesty Amber & Chutney Red: Vada Pav, Pav Bhaji, Sandwiches & Frankies',
+  },
+  {
+    id: 'desserts',
+    label: 'Bakeries & Desserts',
+    marathi: 'बेकरी • आइस्क्रीम',
+    icon: <CakeSlice className="w-3.5 h-3.5" />,
+    primary: '#BE185D',
+    secondary: '#FFF1F2',
+    border: '#BE185D',
+    vibe: 'Berry Rose & Cream: Artisan gelato, ice cream walks & heritage bakeries',
   },
   {
     id: 'forts',

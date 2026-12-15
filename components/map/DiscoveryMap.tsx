@@ -57,6 +57,7 @@ const CATEGORY_COLORS: Record<string, { dot: string; border: string; bg: string 
   cafes: { dot: '#d97706', border: '#b45309', bg: '#fffbeb' },      // Amber
   fast_food_chains: { dot: '#D32F2F', border: '#B71C1C', bg: '#FFF8E1' }, // Bold Red / Mustard Gold
   local_fast_food: { dot: '#E65100', border: '#BF360C', bg: '#FFF3E0' },  // Zesty Amber / Chutney
+  desserts: { dot: '#BE185D', border: '#9D174D', bg: '#FFF1F2' },         // Berry Rose / Gelato Cream
   bars: { dot: '#be185d', border: '#9d174d', bg: '#fdf2f8' },       // Deep Wine Rose
   forts: { dot: '#2563eb', border: '#1d4ed8', bg: '#eff6ff' },      // Blue
   walks: { dot: '#059669', border: '#047857', bg: '#ecfdf5' },      // Emerald Walk
