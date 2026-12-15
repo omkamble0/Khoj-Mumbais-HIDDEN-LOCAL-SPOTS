@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Mazgaon / Byculla East",
-  "latitude": 18.9698,
-  "longitude": 72.8465,
+  "latitude": 18.964394,
+  "longitude": 72.839641,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Gated industrial studio compound. Check open studio schedules for exhibitions.",
@@ -29,5 +29,9 @@
   "photo_url": "https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=1000&auto=format&fit=crop&q=80",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹50–150 entry",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJJR_LnTfO5zsR__s7rz-3kQA",
+  "gmaps_address": "Space 118, locally known as “Kirti warehouse, 118, J Rathod Marg, Central Railway Godown, Mazgaon, Mumbai, Maharashtra 400010, India",
+  "source_url": "https://maps.google.com/?cid=41015355773811711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

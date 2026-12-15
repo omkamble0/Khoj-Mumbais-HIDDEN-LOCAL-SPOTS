@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Marine Lines / Theosophy Hall",
-  "latitude": 18.9378,
-  "longitude": 72.8285,
+  "latitude": 18.935944,
+  "longitude": 72.828429,
   "access_type": "permissive",
   "safety_level": "high",
   "safety_notes": "Located inside historic Theosophy Hall. Welcoming cultural hub.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "Free entry (Books from ₹100)",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJGcxoGt7R5zsRkj_qLa2YIkk",
+  "gmaps_address": "Head Office: 40, near Nirmala Niketan College of Social Work, New Marine Lines, Churchgate, Mumbai, Maharashtra 400020, India",
+  "source_url": "https://maps.google.com/?cid=5269942383543992210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

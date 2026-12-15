@@ -31,5 +31,9 @@
   "source": "curated_student_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJo49oV-rJ5zsRvNAzcQLkwO8",
+  "gmaps_address": "Apartment, Alongside, Prithvi Theatre, 20, Juhu Rd, Janki Kutir, Juhu, Mumbai, Maharashtra 400049, India",
+  "source_url": "https://maps.google.com/?cid=17276058869733511356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

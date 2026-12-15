@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Tardeo / AC Market Lane",
-  "latitude": 18.9682,
-  "longitude": 72.8152,
+  "latitude": 18.958185,
+  "longitude": 72.819709,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-lit street food lane. Safe, prompt, and friendly.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJNxwrTxHO5zsRfW5xgvPVgi0",
+  "gmaps_address": "Prarthana Samaj, opp. H.N. Hospital, Charni Road East, Shapur Baug, Girgaon, Mumbai, Maharashtra 400004, India",
+  "source_url": "https://maps.google.com/?cid=3279418720521383549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

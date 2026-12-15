@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Opp. Mehboob Studio",
-  "latitude": 19.0512,
-  "longitude": 72.8258,
+  "latitude": 19.051666,
+  "longitude": 72.824107,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Bustling historic junction cafe. Safe, friendly, and welcoming to all.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJVfrHL0HJ5zsRcGzJ3m-AAys",
+  "gmaps_address": "Mehboob Khan Chowk, 106, Hill Rd, opposite Mehboob Studio, next to South Indian Bank, Mount Mary, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=3099462186528500848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

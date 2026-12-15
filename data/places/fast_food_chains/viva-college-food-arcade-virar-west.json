@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Vasai-Virar",
   "neighborhood": "Virar West / Bolinj",
-  "latitude": 19.4625,
-  "longitude": 72.8082,
+  "latitude": 19.460141,
+  "longitude": 72.801008,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Vibrant collegiate street with active campus security patrols.",
@@ -57,5 +57,9 @@
       "floor": "Ground Arcade",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ1wrp6oOr5zsRrRE7axVYDB0",
+  "gmaps_address": "Shop No.12, New Viva College Rd, Gokul Aura, near D Mart Road, Y K Nagar, Virar West, Vasai-Virar, Maharashtra 401303, India",
+  "source_url": "https://maps.google.com/?cid=2093144775837028781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

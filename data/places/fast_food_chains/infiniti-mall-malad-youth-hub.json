@@ -94,5 +94,9 @@
     "metro_connected": true,
     "parking": true
   },
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJK63rBu625zsRfWUzxDWCKJw",
+  "gmaps_address": "Link Rd, Malad, Mindspace, Malad West, Mumbai, Maharashtra 400064, India",
+  "source_url": "https://maps.google.com/?cid=11252386836421764477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

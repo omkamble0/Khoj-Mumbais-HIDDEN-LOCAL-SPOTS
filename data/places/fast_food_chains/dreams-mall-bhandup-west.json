@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Bhandup West / LBS Marg",
-  "latitude": 19.1512,
-  "longitude": 72.9365,
+  "latitude": 19.145506,
+  "longitude": 72.935738,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "2 minutes walk from Bhandup railway station.",
@@ -49,5 +49,9 @@
       "floor": "Ground Floor",
       "timing": "10:00 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ0dMpejK55zsRRyEs6LCnBQM",
+  "gmaps_address": "Bhandup, Bhandup West, Mumbai, Maharashtra 400078, India",
+  "source_url": "https://maps.google.com/?cid=217764535248625991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

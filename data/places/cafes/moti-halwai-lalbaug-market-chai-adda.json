@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Lalbaug / Market Gate",
-  "latitude": 18.9925,
-  "longitude": 72.8355,
+  "latitude": 18.990607,
+  "longitude": 72.838415,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Historic wholesale vegetable bazaar. Very safe, bustling from 5:30 AM.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ84-HTPbO5zsR53pbXoce_fk",
+  "gmaps_address": "Harish nar, poonam park, A-2,/601, Dinshaw Petit Rd, near Laxmi Narayan Industry, Shree Ganesh Nagar, Lal Baug, Parel, Mumbai, Maharashtra 400012, India",
+  "source_url": "https://maps.google.com/?cid=18013587651304323815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

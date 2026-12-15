@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Thane / MMR",
   "neighborhood": "Yeoor Hills / Upvan Foothills",
-  "latitude": 19.2295,
-  "longitude": 72.9465,
+  "latitude": 19.245377,
+  "longitude": 72.948783,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Hilltop road with gate checkpoints. Best reached by personal car or cab.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJgaVcy5K75zsRR3kOGO4d1ys",
+  "gmaps_address": "Yeoor, Yeoor Hills, Thane West, Thane, Maharashtra 400610, India",
+  "source_url": "https://maps.google.com/?cid=3159026572066715975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

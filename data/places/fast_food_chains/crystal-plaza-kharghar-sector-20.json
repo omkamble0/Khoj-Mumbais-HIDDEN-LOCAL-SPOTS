@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Navi Mumbai",
   "neighborhood": "Kharghar / Sector 20",
-  "latitude": 19.0412,
-  "longitude": 73.0725,
+  "latitude": 19.050599,
+  "longitude": 73.074815,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Well-lit high-street market boulevard near Hiranandani Kharghar.",
@@ -70,5 +70,9 @@
       "floor": "Ground High Street",
       "timing": "11:00 AM – 11:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJjWWYg3HD5zsRzdUF2-5ucxU",
+  "gmaps_address": "Shop No. 03, Plot No, 51C, Sector 20, Kharghar, Panvel, Maharashtra 410210, India",
+  "source_url": "https://maps.google.com/?cid=1545701069274076621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

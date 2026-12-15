@@ -3754,5 +3754,1802 @@
       "text": "Manori Beach",
       "languageCode": "en"
     }
+  },
+  "q:Sunil Restaurant & Bar Lower Parel Lower Parel Mumbai India": {
+    "id": "ChIJ6WL6AwDH5zsR0QXxTQxqmB0",
+    "formattedAddress": "Shop Number. 1, New, near Sunil Bar, Pant Nagar, Ghatkopar East, Mumbai, Maharashtra 400075, India",
+    "location": {
+      "latitude": 19.080026099999998,
+      "longitude": 72.9118247
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2132571024639722961&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sunil bar and restaurant",
+      "languageCode": "en"
+    }
+  },
+  "q:Sunlight Restaurant & Heritage Permit Room Kalbadevi / Dhobi Talao Mumbai India": {
+    "id": "ChIJz3PX6yLO5zsRij_kOazvv30",
+    "formattedAddress": "537, Ravindra Apartments, Kalbadevi Rd, Dhobi Talao, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India",
+    "location": {
+      "latitude": 18.944673,
+      "longitude": 72.82938709999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sunlight Restaurant & Bar",
+      "languageCode": "en"
+    }
+  },
+  "q:Sujata Restaurant & Bar Santacruz West Mumbai India": {
+    "id": "ChIJLyVw2b_R5zsR0WXltfg7Z9U",
+    "formattedAddress": "Sugra Manzil, Lala Nigam Rd, Apollo Bandar, Colaba, Mumbai, Maharashtra 400005, India",
+    "location": {
+      "latitude": 18.917620799999998,
+      "longitude": 72.8282031
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15377325392069486033&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sujata Lunch House",
+      "languageCode": "en"
+    }
+  },
+  "q:Tap Resto-Bar Juhu Sports Arcade & Dancefloor Juhu / Juhu Tara Road Mumbai India": {
+    "id": "ChIJQ5EUnqHJ5zsRAQRLib3nc6Y",
+    "formattedAddress": "Juhu Tara Rd, opp. Juhu Beach, Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
+    "location": {
+      "latitude": 19.0977942,
+      "longitude": 72.8270035
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11994185033855992833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "displayName": {
+      "text": "TAP Resto Bar Juhu",
+      "languageCode": "en"
+    }
+  },
+  "q:Tamasha 9,000-Bulb High-Decibel Arena Lower Parel / Kamala Mills Mumbai India": {
+    "id": "ChIJ71X2RADP5zsRiA1sA24_7CA",
+    "formattedAddress": "Unit no 1A & 1B, Victoria House, Victoria Mills, 6, Pandurang Budhkar Marg, W, Lower Parel, Mumbai, Maharashtra 400013, India",
+    "location": {
+      "latitude": 19.00589,
+      "longitude": 72.8274579
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2372340845453774216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Not Just Tamasha",
+      "languageCode": "en"
+    }
+  },
+  "q:The Den Underground Cocktail Nook Khar West / 14th Road Mumbai India": {
+    "id": "ChIJU88zKBLJ5zsRjkxWjD3ZOKQ",
+    "formattedAddress": "Ground Floor, Prabhat Kunj, Rd Number 24, off Linking Road, Khar West, Mumbai, Maharashtra 400052, India",
+    "location": {
+      "latitude": 19.066144599999998,
+      "longitude": 72.833499
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11833446879286676622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "The Den",
+      "languageCode": "en"
+    }
+  },
+  "q:The Local Kala Ghoda / Fort Mumbai India": {
+    "id": "ChIJjQu1IsPR5zsREFGGwhYhHx4",
+    "formattedAddress": "111/A, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9299455,
+      "longitude": 72.8315975
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2170489927052448016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+      "text": "The Local",
+      "languageCode": "en"
+    }
+  },
+  "q:The House Bohemian Verandah & Speakeasy Versova / Aaram Nagar Mumbai India": {
+    "id": "ChIJ8zaoRWS35zsRbBTalpFpSHQ",
+    "formattedAddress": "27/1, Harmehar Rd, Part 1, Aram Nagar Part 1, Aram Nagar, Versova, Andheri West, Mumbai, Maharashtra 400061, India",
+    "location": {
+      "latitude": 19.1319771,
+      "longitude": 72.8145346
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8379063180744856684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Blondie House",
+      "languageCode": "en"
+    }
+  },
+  "q:Toto's Garage Retro Rock Pub Bandra West / Pali Naka Mumbai India": {
+    "id": "ChIJrThZlxTJ5zsRLNcq3lL8AEM",
+    "formattedAddress": "7/8, Lourdes Haven, Pali, Junction, 30th Rd, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0624854,
+      "longitude": 72.8298542
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4828136233386039084&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Toto's Garage",
+      "languageCode": "en"
+    }
+  },
+  "q:Tight Vashi, Navi Mumbai Mumbai India": {
+    "id": "ChIJL2MOaTHB5zsRfqH2mH6iHCQ",
+    "formattedAddress": "First Floor, Inorbit Mall, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+    "location": {
+      "latitude": 19.0657735,
+      "longitude": 73.00073859999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2602133349329183102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Tight",
+      "languageCode": "en"
+    }
+  },
+  "q:Uday Restaurant & Bar Kandivali West Mumbai India": {
+    "id": "ChIJYw2becW25zsRrie9N6eninI",
+    "formattedAddress": "Shop No. 7, 8, Bobby Shopping Centre, MG Rd, Kandivali, Dahanukar Wadi, Kandivali West, Mumbai, Maharashtra 400067, India",
+    "location": {
+      "latitude": 19.207397399999998,
+      "longitude": 72.835883
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8253593603746375598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Hotel Uday Restaurant",
+      "languageCode": "en"
+    }
+  },
+  "q:Vaishali Bar & Restaurant Jogeshwari West Mumbai India": {
+    "id": "ChIJy3GrLKy35zsR1RnOrnoGvFk",
+    "formattedAddress": "1st Floor, near Om Heera Panna Mall, Anand Nagar, Oshiwara, Jogeshwari West, Mumbai, Maharashtra 400102, India",
+    "location": {
+      "latitude": 19.1486985,
+      "longitude": 72.8340393
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6466050288985709013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+      "text": "Vaishali Bar And Resturant",
+      "languageCode": "en"
+    }
+  },
+  "q:Vashi Social Street-Art Warehouse & LIIT Towers Vashi / Inorbit Mall Promenade Navi Mumbai India": {
+    "id": "ChIJk1HUUqvB5zsR_MzB9-fZl5k",
+    "formattedAddress": "F31 Plot No. 39, Inorbit Mall, 1, Palm Beach Rd, opposite Vashi, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+    "location": {
+      "latitude": 19.065827799999997,
+      "longitude": 73.0010497
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11067554199603629308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Vashi SOCIAL",
+      "languageCode": "en"
+    }
+  },
+  "q:Vihar Resto-Bar Student Den Churchgate / Near Station Mumbai India": {
+    "id": "ChIJ-WwqbwfJ5zsRlXa3ZZZV_tg",
+    "formattedAddress": "3RJV+99W, Bandra Railway Rd, Sen Nagar, Santacruz East, Mumbai, Maharashtra 400055, India",
+    "location": {
+      "latitude": 19.0809872,
+      "longitude": 72.8434637
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15636029060716918421&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Vihar Bar",
+      "languageCode": "en"
+    }
+  },
+  "q:What's Your Plan Saki Naka Saki Naka / Marol Mumbai India": {
+    "id": "ChIJbXtFYQDJ5zsRspgcxmfy03M",
+    "formattedAddress": "Unit 14, Shivai Industrial Estate, Plot 89, Andheri - Kurla Rd, behind McDonald's, Saki Naka, Mumbai, Maharashtra 400072, India",
+    "location": {
+      "latitude": 19.1054541,
+      "longitude": 72.8843114
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8346281061966977202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "What's Your Plan",
+      "languageCode": "en"
+    }
+  },
+  "q:Woodside Inn Andheri Pub Trivia Mayhem Oshiwara / Andheri West Mumbai India": {
+    "id": "ChIJtef4BD-25zsRKu4N3GtcrgE",
+    "formattedAddress": "Shop No.11 & 12, Link Plaza Commercial Complex, Bhau Tatoba Toraskar Marg, Mhada Colony, Oshiwara, Andheri West, Mumbai, Maharashtra 400102, India",
+    "location": {
+      "latitude": 19.1482597,
+      "longitude": 72.8316191
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=121135858308738602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+      "text": "Woodside Inn - Andheri",
+      "languageCode": "en"
+    }
+  },
+  "q:Woodside Inn 120-Year Heritage Bar Colaba / Wodehouse Road Mumbai India": {
+    "id": "ChIJ4wL3ZcHR5zsRN-L-yoYZkAU",
+    "formattedAddress": "Indian Mercantile Mansion, Wodehouse Road, Opposite Regal Cinema, Colaba Causeway, Colaba, Dr Ambedkar Statue Chowk Area, Colaba, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9248583,
+      "longitude": 72.8318556
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=400848433557987895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Woodside Inn",
+      "languageCode": "en"
+    }
+  },
+  "q:Yacht Resto-Bar Hill Road Bandra West / Hill Road Mumbai India": {
+    "id": "ChIJw66hUUDJ5zsRuawk1oUgKAU",
+    "formattedAddress": "29, Hill Rd, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.054896799999998,
+      "longitude": 72.8255157
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=371582728453532857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "YACHT Resto Bar",
+      "languageCode": "en"
+    }
+  },
+  "q:Bandra Bazaar Road Vintage Antique Enclaves Bandra West / Old Town Mumbai India": {
+    "id": "ChIJBTTdkz7J5zsRnwF3jrllYlc",
+    "formattedAddress": "93, Bazar Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0539305,
+      "longitude": 72.83270259999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6296707076650893727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sam Scrap House",
+      "languageCode": "en"
+    }
+  },
+  "q:Yeoor Forest-Edge Hilltop Open-Air Lounge Yeoor Hills / Upvan Foothills Thane India": {
+    "id": "ChIJgaVcy5K75zsRR3kOGO4d1ys",
+    "formattedAddress": "Yeoor, Yeoor Hills, Thane West, Thane, Maharashtra 400610, India",
+    "location": {
+      "latitude": 19.2453774,
+      "longitude": 72.9487832
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3159026572066715975&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Yeoor Forest Spot",
+      "languageCode": "en"
+    }
+  },
+  "q:Kumbharwada Artisan Colony Dharavi / Sion Mumbai India": {
+    "id": "ChIJjTYR19TI5zsR8MfA7n-jL4E",
+    "formattedAddress": "Kumbhar Wada, Dharavi, Mumbai, Maharashtra 400017, India",
+    "location": {
+      "latitude": 19.037519,
+      "longitude": 72.854754
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=9308838724659890160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Kumbharwada (Dharavi)",
+      "languageCode": "en"
+    }
+  },
+  "q:Matunga Heritage Spice & Flower Lane Matunga Central Mumbai India": {
+    "id": "ChIJdahVo3jP5zsRdERw8zLUJs8",
+    "formattedAddress": "Shop 3-6 ground floor, Jamnadas Mansion, bazar, Laxmi Narayan Ln, Matunga (C.R.), Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.0279267,
+      "longitude": 72.851789
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14926851330263762036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Ram Ashraya",
+      "languageCode": "en"
+    }
+  },
+  "q:Alliance Française Library Marine Lines / Theosophy Hall Mumbai India": {
+    "id": "ChIJGcxoGt7R5zsRkj_qLa2YIkk",
+    "formattedAddress": "Head Office: 40, near Nirmala Niketan College of Social Work, New Marine Lines, Churchgate, Mumbai, Maharashtra 400020, India",
+    "location": {
+      "latitude": 18.9359441,
+      "longitude": 72.8284288
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5269942383543992210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Alliance Française de Bombay",
+      "languageCode": "fr"
+    }
+  },
+  "q:Null Bazaar Copper Utensil Galli Bhuleshwar / Bhendi Bazaar Border Mumbai India": {
+    "id": "ChIJ0dLXgHzP5zsRNyjICTIP6yc",
+    "formattedAddress": "XR3J+753, Kalbadevi Rd, Charni Road East, Panjarpole, Bhuleshwar, Mumbai, Maharashtra 400002, India",
+    "location": {
+      "latitude": 18.9531462,
+      "longitude": 72.8304247
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2876409494593087543&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Tamba Kata Market",
+      "languageCode": "en"
+    }
+  },
+  "q:Asha Sweet Sindhi Dal Pakwan & Chai Adda Chembur Camp / Dr. Choitram Gidwani Road Mumbai India": {
+    "id": "ChIJp93m5yDJ5zsRTxNfG0ETw60",
+    "formattedAddress": "Rc barrack no 21 room 250, near rk spice hotel, opposite to acce coaching classes, Chembur Camp, Ramdeo Nagar, Indira Nagar, Chembur, Mumbai, Maharashtra 400074, India",
+    "location": {
+      "latitude": 19.047542,
+      "longitude": 72.8954219
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12520872559373128527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Lala Dal Moong Wala",
+      "languageCode": "en"
+    }
+  },
+  "q:Max Mueller Bhavan Library Kala Ghoda / Fort Mumbai India": {
+    "id": "ChIJOXyAlMPR5zsRYX6Pzn13TtA",
+    "formattedAddress": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (CSMVS, Located at: 159, Max Mueller Bhavan, 161, Mahatma Gandhi Road, Nagin Nagar Chawl, Dhuru Wadi, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9977608,
+      "longitude": 72.8287918
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15010065990292569697&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Goethe-Institut, Mumbai",
+      "languageCode": "en"
+    }
+  },
+  "q:Babu Bhai Cutting Chai & Pav Stall Tardeo / AC Market Lane Mumbai India": {
+    "id": "ChIJNxwrTxHO5zsRfW5xgvPVgi0",
+    "formattedAddress": "Prarthana Samaj, opp. H.N. Hospital, Charni Road East, Shapur Baug, Girgaon, Mumbai, Maharashtra 400004, India",
+    "location": {
+      "latitude": 18.958185,
+      "longitude": 72.8197089
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3279418720521383549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Babubhai Jagjivandas",
+      "languageCode": "en"
+    }
+  },
+  "q:Café Colony 1930s Hindu Colony Adda Dadar East / Hindu Colony Mumbai India": {
+    "id": "ChIJIewetN7O5zsRwntUr_mJpcc",
+    "formattedAddress": "Shrikant Lodge, Tilak Rd, near Tilak Bridge, Dadar TT, Hindu Colony, Dadar, Mumbai, Maharashtra 400014, India",
+    "location": {
+      "latitude": 19.0186997,
+      "longitude": 72.84683989999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14386056290186329026&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Colony Stores & Restaurant",
+      "languageCode": "en"
+    }
+  },
+  "q:Cafe Excelsior Fort / CST Mumbai India": {
+    "id": "ChIJ--qErN7R5zsRlV8CdX_voes",
+    "formattedAddress": "Kitab Mahal, 23, AK Nayak Marg, opp. Excelsior Cinema, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9375723,
+      "longitude": 72.8336571
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16979115400866455445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Excelsior",
+      "languageCode": "en"
+    }
+  },
+  "q:Cafe Military Fort / Ali Chamber Mumbai India": {
+    "id": "ChIJG37VNsPR5zsR4hJRW-RYPuc",
+    "formattedAddress": "Alli Chambers, Nagindas Master Rd, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9307767,
+      "longitude": 72.83202399999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16662853409125241570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Military",
+      "languageCode": "en"
+    }
+  },
+  "q:Café Irani Chaii & Student Nostalgia Mahim West / Near Paradise Mumbai India": {
+    "id": "ChIJDzVFqy3J5zsRrleWdoPHrc4",
+    "formattedAddress": "Rosary Building, Mia Mohd Chhotani Rd, Geeta Nagar, Mahim West, Mahim, Mumbai, Maharashtra 400016, India",
+    "location": {
+      "latitude": 19.0390084,
+      "longitude": 72.8426801
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14892778910228305838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Irani Chaii",
+      "languageCode": "en"
+    }
+  },
+  "q:Café New Shirin 1940s Byculla Irani Byculla East / Near Station Mumbai India": {
+    "id": "ChIJJyFdXEPO5zsRWEJiy8i8OmU",
+    "formattedAddress": "XRGM+F86, Dr Babasaheb Ambedkar Rd, Near Jijamat Udyan, Byculla East, Byculla, Mumbai, Maharashtra 400027, India",
+    "location": {
+      "latitude": 18.9761698,
+      "longitude": 72.8332724
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7294350117071635032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Regal Restaurant & Bakery",
+      "languageCode": "en"
+    }
+  },
+  "q:Café Modern East Indian Village Nook Kurla West / Christian Village Mumbai India": {
+    "id": "ChIJp6m_lFXJ5zsR8J8DUFXfHLY",
+    "formattedAddress": "Shop No, Ground Floor, Highrise Heights, 7/8, SG Barve Marg, near Orchid school, Brahmanwadi, W, Kurla, Mumbai, Maharashtra 400070, India",
+    "location": {
+      "latitude": 19.0682881,
+      "longitude": 72.8789838
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13122608971758411760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "NEW INDIA RESTAURANT",
+      "languageCode": "en"
+    }
+  },
+  "q:City Bakery & Mawa Cake Tea Stall Worli Naka / Dr. Annie Besant Road Mumbai India": {
+    "id": "ChIJrZ8o4Y_O5zsRDilp54GzwWw",
+    "formattedAddress": "204, Dr Annie Besant Rd, Worli Naka, BDD Chawls Worli, Worli, Mumbai, Maharashtra 400018, India",
+    "location": {
+      "latitude": 18.9998576,
+      "longitude": 72.8169724
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "City Bakery",
+      "languageCode": "en"
+    }
+  },
+  "q:Good Luck Café & Irani Chai Adda Bandra West / Opp. Mehboob Studio Mumbai India": {
+    "id": "ChIJVfrHL0HJ5zsRcGzJ3m-AAys",
+    "formattedAddress": "Mehboob Khan Chowk, 106, Hill Rd, opposite Mehboob Studio, next to South Indian Bank, Mount Mary, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0516663,
+      "longitude": 72.8241067
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3099462186528500848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Good Luck Restaurant",
+      "languageCode": "en"
+    }
+  },
+  "q:Ideal Corner Fort / Gunbow Street Mumbai India": {
+    "id": "ChIJqWd7htvR5zsRKcsV-_GtbCA",
+    "formattedAddress": "Hornby View Building, 12/F/G, Rustom Sidhwa Marg, near Fort fire brigade, near post office, Borabazar Precinct, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9349629,
+      "longitude": 72.8342435
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2336433561509677865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Ideal Corner",
+      "languageCode": "en"
+    }
+  },
+  "q:Grant House Heritage Tea Counter Fort / MRA Marg Mumbai India": {
+    "id": "ChIJAYtccdnR5zsRCfGvEPi1Mug",
+    "formattedAddress": "police station, next to Haj House, near m.r.a.marg, Chhatrapati Shivaji Terminus Area, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9456772,
+      "longitude": 72.8350954
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16731635642671296777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Hotel Grant House",
+      "languageCode": "en"
+    }
+  },
+  "q:Jimmy Boy Fort / Horniman Circle Mumbai India": {
+    "id": "ChIJUb10tMTR5zsRlpadVAgnTm8",
+    "formattedAddress": "Vikas Building, 11, G Vaidya Rd, near Horniman Circle, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.930769599999998,
+      "longitude": 72.8349996
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8020390903126267542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "displayName": {
+      "text": "Jimmy Boy",
+      "languageCode": "en"
+    }
+  },
+  "q:Idli House Filter Coffee & Steamed Bites Matunga East / King's Circle Mumbai India": {
+    "id": "ChIJzQhUFynP5zsRjKz9OJjw7rQ",
+    "formattedAddress": "Ram Nivas, 2/461-A, Kings Cir, opposite B. N. Maheshwari Udyan, Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.0275586,
+      "longitude": 72.8555942
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13037622507866008716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "A Rama Nayak & Sons, Udipi",
+      "languageCode": "en"
+    }
+  },
+  "q:Khadakwasla Student Tapri Cafe Kharghar / Sector 4 Navi Mumbai India": {
+    "id": "ChIJ7QBIUnLD5zsREEPB6kniQE4",
+    "formattedAddress": "Shop no 16, Bhoomi Tower, near ITM Business School, Sector 4, Kharghar, Panvel, Maharashtra 410210, India",
+    "location": {
+      "latitude": 19.0338058,
+      "longitude": 73.06372449999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5638755540566885136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Tadka",
+      "languageCode": "en"
+    }
+  },
+  "q:Koolar & Co. Matunga / King's Circle Mumbai India": {
+    "id": "ChIJE6l6eSjP5zsR9TEHXips91g",
+    "formattedAddress": "541, Dr Babasaheb Ambedkar Rd, Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.026073399999998,
+      "longitude": 72.8549846
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Koolar & Co",
+      "languageCode": "en"
+    }
+  },
+  "q:Koinonia Coffee Roasters Chuim Village, Khar West Mumbai India": {
+    "id": "ChIJ1RVMQHPJ5zsR05utgoYnhGk",
+    "formattedAddress": "6, Chuim Village Rd, Khar, Chuim Village, Danda, Khar West, Mumbai, Maharashtra 400052, India",
+    "location": {
+      "latitude": 19.073190699999998,
+      "longitude": 72.82637989999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7603245529579756499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+      "text": "KCROASTERS By Koinonia",
+      "languageCode": "en"
+    }
+  },
+  "q:Lucky Restaurant Streetfront Chai Adda Bandra West / Hill Road Junction Mumbai India": {
+    "id": "ChIJibi_T1W25zsR-dM1q3g3TK8",
+    "formattedAddress": "9, Hill Rd, S.V. Road, Santosh Nagar, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0538392,
+      "longitude": 72.8376784
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12631532046275433465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Lucky Restaurant",
+      "languageCode": "en"
+    }
+  },
+  "q:Koolar Annex Irani Wrestlers' Tea Matunga East / King's Circle Mumbai India": {
+    "id": "ChIJE6l6eSjP5zsR9TEHXips91g",
+    "formattedAddress": "541, Dr Babasaheb Ambedkar Rd, Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.026073399999998,
+      "longitude": 72.8549846
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Koolar & Co",
+      "languageCode": "en"
+    }
+  },
+  "q:Mani's Lunch Home Steaming Filter Kaapi Chembur / Post Office Lane Mumbai India": {
+    "id": "ChIJZSBRXtnO5zsR3Jj-qGxwt6A",
+    "formattedAddress": "Ground Floor, Garodia Market, DK Sandu Marg, near Sai Baba Mandir, opposite Savla Hospital, Chembur Gaothan, Chembur, Mumbai, Maharashtra 400071, India",
+    "location": {
+      "latitude": 19.061040100000003,
+      "longitude": 72.8984127
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11580848578800556252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Mani's Lunch Home chembur",
+      "languageCode": "en"
+    }
+  },
+  "q:Moti Halwai & Lalbaug Market Chai Adda Lalbaug / Market Gate Mumbai India": {
+    "id": "ChIJ84-HTPbO5zsR53pbXoce_fk",
+    "formattedAddress": "Harish nar, poonam park, A-2,/601, Dinshaw Petit Rd, near Laxmi Narayan Industry, Shree Ganesh Nagar, Lal Baug, Parel, Mumbai, Maharashtra 400012, India",
+    "location": {
+      "latitude": 18.9906073,
+      "longitude": 72.8384149
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=18013587651304323815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Lalbaug Market",
+      "languageCode": "en"
+    }
+  },
+  "q:Olympia Coffee House & Dawn Bakery Colaba Causeway / Rahim Mansion Mumbai India": {
+    "id": "ChIJFTs6ecTR5zsRg-bd3hVAuBk",
+    "formattedAddress": "1, Shahid Bhagat Singh Rd, Scindia Society, Police Colony, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.922886,
+      "longitude": 72.83138559999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1853301709340534403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Olympia Coffee House",
+      "languageCode": "en"
+    }
+  },
+  "q:Prithvi Open-Air Student Courtyard & Bakery Juhu / Janki Kutir Mumbai India": {
+    "id": "ChIJo49oV-rJ5zsRvNAzcQLkwO8",
+    "formattedAddress": "Apartment, Alongside, Prithvi Theatre, 20, Juhu Rd, Janki Kutir, Juhu, Mumbai, Maharashtra 400049, India",
+    "location": {
+      "latitude": 19.1063236,
+      "longitude": 72.8256785
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17276058869733511356&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Prithvi Cafe",
+      "languageCode": "en"
+    }
+  },
+  "q:A. Rama Nayak's Udipi Heritage Coffee Nook Matunga Central / Above Station Mumbai India": {
+    "id": "ChIJzQhUFynP5zsRjKz9OJjw7rQ",
+    "formattedAddress": "Ram Nivas, 2/461-A, Kings Cir, opposite B. N. Maheshwari Udyan, Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.0275586,
+      "longitude": 72.8555942
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13037622507866008716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "A Rama Nayak & Sons, Udipi",
+      "languageCode": "en"
+    }
+  },
+  "q:Sassanian Boulangerie Dhobi Talao / Marine Lines Mumbai India": {
+    "id": "ChIJMbYG5B_O5zsR3txPscXBur4",
+    "formattedAddress": "98, Marine View, 1st Marine St, Metro, Cross Road, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India",
+    "location": {
+      "latitude": 18.9427208,
+      "longitude": 72.826841
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13743510267702009054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sassanian Restaurant & Bakery",
+      "languageCode": "en"
+    }
+  },
+  "q:Shree Thaker Fanaswadi Tea & Fafda Nook Kalbadevi / Fanaswadi Mumbai India": {
+    "id": "ChIJ0zOKYyLO5zsRexRrg-qbCiA",
+    "formattedAddress": "Building No 31, Purshottam Niwas, Dadiseth Agiyari Ln, Charni Road East, Kalbadevi, Marine Lines, Mumbai, Maharashtra 400002, India",
+    "location": {
+      "latitude": 18.951136299999998,
+      "longitude": 72.8283189
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2308829190510285947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "displayName": {
+      "text": "Shree Thaker Bhojanalay (Since 1945)",
+      "languageCode": "en"
+    }
+  },
+  "q:Tea Post Student Chai Adda Powai Powai / Near IIT Main Gate Mumbai India": {
+    "id": "ChIJwf3MsGm55zsRGnuJJ86ktvE",
+    "formattedAddress": "Vihar Lake Rd, near The Residence Hotel, Aarey Milk Colony, Powai, Mumbai, Maharashtra 400087, India",
+    "location": {
+      "latitude": 19.1388743,
+      "longitude": 72.8988713
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17417289814235511578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Tea Post",
+      "languageCode": "en"
+    }
+  },
+  "q:Chemould Prescott Road Fort / Queens Mansion Mumbai India": {
+    "id": "ChIJY5n2QdzR5zsRddq0yXXL7xI",
+    "formattedAddress": "3rd floor, Queens Mansion, Ghanshyam Talwatkar Marg, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.935278399999998,
+      "longitude": 72.8323925
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1364532918872234613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Chemould Prescott Road",
+      "languageCode": "en"
+    }
+  },
+  "q:Jehangir Nicholson Art Foundation Kala Ghoda / Fort Mumbai India": {
+    "id": "ChIJ8ayBTBzR5zsRDF3h95p25EY",
+    "formattedAddress": "CSMVS 159-161, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+    "location": {
+      "latitude": 18.9263984,
+      "longitude": 72.8316645
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5108338285300768012&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Jehangir Nicholson Art Foundation",
+      "languageCode": "en"
+    }
+  },
+  "q:NCPA Seaside Sunken Lawns Nariman Point / Marine Drive Tip Mumbai India": {
+    "id": "ChIJrd35qIfR5zsRp7llAZUQN5w",
+    "formattedAddress": "WRG9+9MX, Dorabaji Tata Rd, Nariman Point, Mumbai, Maharashtra 400021, India",
+    "location": {
+      "latitude": 18.9259898,
+      "longitude": 72.8192427
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11256484025795459495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "NCPA Entry Gate, Nariman Point",
+      "languageCode": "en"
+    }
+  },
+  "q:Ranwar Village Square & St. Jude Bakery Bandra West / Ranwar Village Mumbai India": {
+    "id": "ChIJsQxcZqjJ5zsRdjwBfWZk72E",
+    "formattedAddress": "Firdous Building, Shop No, Z, Waroda Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0542668,
+      "longitude": 72.8264372
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7056969532459531382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sanji's",
+      "languageCode": "en"
+    }
+  },
+  "q:Project 88 Colaba / Apollo Bunder Mumbai India": {
+    "id": "ChIJcdqyw5XR5zsRRqSNZL_rSxM",
+    "formattedAddress": "Ground Floor, B.M.P. Building, WR7G+QGF, Narayan A Sawant Rd, Azad Nagar, Colaba, Mumbai, Maharashtra 400005, India",
+    "location": {
+      "latitude": 18.914447499999998,
+      "longitude": 72.8262927
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1390464117232215110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Project 88",
+      "languageCode": "en"
+    }
+  },
+  "q:Karmarkar Museum of Sculptures Sasawane Village Alibaug India": {
+    "id": "ChIJOVATbrjX5zsR1uq6wcV7jMg",
+    "formattedAddress": "Road, Sasawane, Maharashtra 402208, India",
+    "location": {
+      "latitude": 18.783718399999998,
+      "longitude": 72.8663365
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14451061393614105302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Karmarkar Museum of Sculpture",
+      "languageCode": "en"
+    }
+  },
+  "q:Space 118 Mazgaon / Byculla East Mumbai India": {
+    "id": "ChIJJR_LnTfO5zsR__s7rz-3kQA",
+    "formattedAddress": "Space 118, locally known as “Kirti warehouse, 118, J Rathod Marg, Central Railway Godown, Mazgaon, Mumbai, Maharashtra 400010, India",
+    "location": {
+      "latitude": 18.964393599999998,
+      "longitude": 72.8396415
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=41015355773811711&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Space 118",
+      "languageCode": "en"
+    }
+  },
+  "q:Atria The Millennium Mall Worli / Dr. Annie Besant Road Mumbai India": {
+    "id": "ChIJJ8-EQIbO5zsRNgaXWJD-3Xk",
+    "formattedAddress": "Atria-The Millennium Mall, Dr Annie Besant Rd, Lotus Colony, Worli, Mumbai, Maharashtra 400018, India",
+    "location": {
+      "latitude": 18.9911647,
+      "longitude": 72.81452809999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8781454744357373494&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "Atria-The Millennium Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Tao Art Gallery Worli Mumbai India": {
+    "id": "ChIJdfBkjofO5zsR-NpA2Lvtmkg",
+    "formattedAddress": "165, The View, Dr Annie Besant Rd, Lotus Colony, Worli, Mumbai, Maharashtra 400018, India",
+    "location": {
+      "latitude": 18.9876848,
+      "longitude": 72.81408019999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5231755308187048696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Tao Art Gallery",
+      "languageCode": "en"
+    }
+  },
+  "q:Belapur CBD Food Arcade Sector 11 CBD Belapur / Sector 11 Navi Mumbai India": {
+    "id": "ChIJg-jWL6rD5zsRNeLDUwqWFLY",
+    "formattedAddress": "Plot No.74, Food Plaza, L-12, Sector 11, CBD Belapur, Navi Mumbai, Maharashtra 400614, India",
+    "location": {
+      "latitude": 19.0190546,
+      "longitude": 73.0432549
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13120276585536283189&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Khau Galli belapur",
+      "languageCode": "en"
+    }
+  },
+  "q:Centurion Mall Nerul / DY Patil Hub Nerul East / Sector 19A Navi Mumbai India": {
+    "id": "ChIJq0vlr77D5zsRv8tG2aCDyeU",
+    "formattedAddress": "22FC+VVC, Nerul East, Sector 19A, Nerul, Navi Mumbai, Maharashtra 400706, India",
+    "location": {
+      "latitude": 19.0246894,
+      "longitude": 73.0221262
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16557910231867640767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Haware's Centurion Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Cine Wonder Mall Kapurbawdi, Thane Thane West / Kapurbawdi Thane India": {
+    "id": "ChIJrT5GNVu55zsRaYrExxhD4ew",
+    "formattedAddress": "Cinemax Wonder Mall, Ghodbunder Rd, Kapurbawdi, Thane West, Thane, Maharashtra 400601, India",
+    "location": {
+      "latitude": 19.2212396,
+      "longitude": 72.9772437
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17068997836420713065&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "Cinemax Wonder Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:CR2 Mall Nariman Point Nariman Point / Marine Drive Mumbai India": {
+    "id": "ChIJqXRAMOnR5zsR5WGLzClDb_4",
+    "formattedAddress": "7, Barrister Rajni Patel Marg, Nariman Point, Mumbai, Maharashtra 400021, India",
+    "location": {
+      "latitude": 18.926509799999998,
+      "longitude": 72.8225937
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=18333946454852985317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "CR2 Shopping Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Dattani Square Mall Vasai West Vasai West / Babhola Vasai-Virar India": {
+    "id": "ChIJDWESQLKv5zsRw6-UmOgZxic",
+    "formattedAddress": "Unity Mall, Papdi, Orbhat, Vasai West, Vasai-Virar, Maharashtra 401207, India",
+    "location": {
+      "latitude": 19.3593461,
+      "longitude": 72.8125505
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2866006699650887619&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "The Unity Mall (Formerly Dattani Square Mall)",
+      "languageCode": "en"
+    }
+  },
+  "q:Crystal Plaza Food Court Kharghar / Sector 20 Kharghar / Sector 20 Navi Mumbai India": {
+    "id": "ChIJjWWYg3HD5zsRzdUF2-5ucxU",
+    "formattedAddress": "Shop No. 03, Plot No, 51C, Sector 20, Kharghar, Panvel, Maharashtra 410210, India",
+    "location": {
+      "latitude": 19.050598600000004,
+      "longitude": 73.0748153
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1545701069274076621&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Red Chillies - Best Chinese restaurant in kharghar",
+      "languageCode": "en"
+    }
+  },
+  "q:Dynamix Mall & PVR Juhu Juhu / JVPD Scheme Mumbai India": {
+    "id": "ChIJe0R7B-jJ5zsRCMxU6VIXxDc",
+    "formattedAddress": "5th floor, Dynamix Mall, Parulekar Rd, above Shoppers stop, near Chandan Cinema, Sainath Nagar, MHADA Colony, Juhu, Mumbai, Maharashtra 400049, India",
+    "location": {
+      "latitude": 19.114743,
+      "longitude": 72.827403
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4018362412390730760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "PVR Dynamix Mall Juhu Mumbai",
+      "languageCode": "en"
+    }
+  },
+  "q:Dreams Mall & Carnival Cinema Bhandup West / LBS Marg Mumbai India": {
+    "id": "ChIJ0dMpejK55zsRRyEs6LCnBQM",
+    "formattedAddress": "Bhandup, Bhandup West, Mumbai, Maharashtra 400078, India",
+    "location": {
+      "latitude": 19.1455062,
+      "longitude": 72.935738
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=217764535248625991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "The Dreams mall Bhandup",
+      "languageCode": "en"
+    }
+  },
+  "q:Glomax Mall Kharghar / Sector 19 Kharghar / Sector 19 Navi Mumbai India": {
+    "id": "ChIJTYCfCw_C5zsR42rxSruH0vo",
+    "formattedAddress": "shop no-4, shreeji height, plot no-33, Sector 18, Kharghar, Panvel, Maharashtra 410210, India",
+    "location": {
+      "latitude": 19.046355000000002,
+      "longitude": 73.0799037
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=18073657493077191395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "GLOMAX INTERIOR DESIGNER STUDIO KHARGHAR.",
+      "languageCode": "en"
+    }
+  },
+  "q:Heera Panna Arcade Haji Ali Haji Ali / Mahalaxmi Mumbai India": {
+    "id": "ChIJB3ngRXHO5zsRf-Ji8YA6G2g",
+    "formattedAddress": "Dargah, Opposite, Bhulabhai Desai Rd, Haji Ali, Breach Candy, Tardeo, Mumbai, Maharashtra 400026, India",
+    "location": {
+      "latitude": 18.9776648,
+      "longitude": 72.8105094
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7501653929795707519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Heera Panna Shopping Centre",
+      "languageCode": "en"
+    }
+  },
+  "q:Growel's 101 Mall Kandivali East / Akurli Road Mumbai India": {
+    "id": "ChIJv1vLkSO35zsR2Ys8PIIcLPI",
+    "formattedAddress": "Akurli Rd, Kandivali, Akurli Industry Estate, Kandivali East, Mumbai, Maharashtra 400101, India",
+    "location": {
+      "latitude": 19.203251899999998,
+      "longitude": 72.85971479999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17450354001835756505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_PERMANENTLY",
+    "displayName": {
+      "text": "Growel's 101 Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:The Hub Mall Goregaon East Goregaon East / Western Express Highway Mumbai India": {
+    "id": "ChIJQ_sey7W35zsRJjnUpmAS6yc",
+    "formattedAddress": "The Hub Mall, Service Rd, Aarey Milk Colony, Goregaon East, Mumbai, Maharashtra 400063, India",
+    "location": {
+      "latitude": 19.1547995,
+      "longitude": 72.8562558
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2876412993331280166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "The Hub Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Inorbit Mall Malad West / Link Road Mumbai India": {
+    "id": "ChIJofvzH_a25zsR6wLG9D4uTME",
+    "formattedAddress": "Inorbit Mall-Malad West, Link Rd, Malad, Malad West, Mumbai, Maharashtra 400104, India",
+    "location": {
+      "latitude": 19.173327,
+      "longitude": 72.8349312
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13928558595479569131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "Inorbit Mall-Malad West",
+      "languageCode": "en"
+    }
+  },
+  "q:Infiniti Mall Andheri West Andheri West / Oshiwara Link Road Mumbai India": {
+    "id": "ChIJify3BTzI5zsRLg6a9kK1TzI",
+    "formattedAddress": "Link Rd, Phase D, Oshiwara, Andheri West, Mumbai, Maharashtra 400053, India",
+    "location": {
+      "latitude": 19.1412127,
+      "longitude": 72.8309064
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3625315524266298926&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Infiniti Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Infiniti Mall Malad West / Link Road Mumbai India": {
+    "id": "ChIJK63rBu625zsRfWUzxDWCKJw",
+    "formattedAddress": "Link Rd, Malad, Mindspace, Malad West, Mumbai, Maharashtra 400064, India",
+    "location": {
+      "latitude": 19.184753,
+      "longitude": 72.8341927
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11252386836421764477&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Infiniti Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Jio World Drive BKC Bandra East / BKC Mumbai India": {
+    "id": "ChIJ1U5ddubJ5zsRPdU7mZBv0Hs",
+    "formattedAddress": "MAKER MAXITY, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India",
+    "location": {
+      "latitude": 19.0533173,
+      "longitude": 72.85027149999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8921753528657761597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Jio World Drive",
+      "languageCode": "en"
+    }
+  },
+  "q:Inorbit Mall Vashi Vashi / Sector 30A Mumbai India": {
+    "id": "ChIJtxn_7U7B5zsRuGHZkUDHSNI",
+    "formattedAddress": "Palm Beach Rd, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+    "location": {
+      "latitude": 19.0657994,
+      "longitude": 73.0009493
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15152580026426810808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Inorbit Mall, Mumbai",
+      "languageCode": "en"
+    }
+  },
+  "q:Link Square Mall Bandra West Bandra West / Linking Road Mumbai India": {
+    "id": "ChIJJ809YBHJ5zsRwoudlteUW0M",
+    "formattedAddress": "33rd Linking Road, opposite KFC, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.065175999999997,
+      "longitude": 72.8338089
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4853636677087628226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "displayName": {
+      "text": "Link Square Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Korum Mall Thane West / Cadbury Junction Mumbai India": {
+    "id": "ChIJUzAXIhS55zsRFIucbhMhKc0",
+    "formattedAddress": "Eastern Express Hwy, Samata Nagar, Thane West, Thane, Maharashtra 400606, India",
+    "location": {
+      "latitude": 19.2028031,
+      "longitude": 72.9653798
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14783383619164211988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Korum Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Little World Mall Kharghar Kharghar / Sector 2 Navi Mumbai India": {
+    "id": "ChIJJ_-6UGrC5zsRHWkPFgMviAE",
+    "formattedAddress": "Mahavir Vihar, Pravesh Marg, Sector 2, Kharghar, Panvel, Maharashtra 410210, India",
+    "location": {
+      "latitude": 19.0307588,
+      "longitude": 73.0666095
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=110389881172093213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Little World Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Maxus Mall Bhayandar West Bhayandar West / 150 Feet Road Mira-Bhayandar India": {
+    "id": "ChIJGTsrVpyx5zsRlXndHLP4A2o",
+    "formattedAddress": "Near Flyover, 150 Road, opposite Salasar Bridge Bhoomi, Bhayandar, Padmavati Nagar, Bhayandar West, Mira Bhayandar, Maharashtra 401101, India",
+    "location": {
+      "latitude": 19.2960705,
+      "longitude": 72.84870579999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7639222841117604245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Maxus Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Metro Junction Mall Kalyan Kalyan East / Netivali Kalyan India": {
+    "id": "ChIJRdto-MWV5zsRmKNjGJjWkrA",
+    "formattedAddress": "Kalyan - Shilphata Rd, Netivali, Kalyan, Maharashtra 421306, India",
+    "location": {
+      "latitude": 19.2297264,
+      "longitude": 73.12346769999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12723467846007628696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Metro Junction Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Lodha Boulevard High Street Majiwada, Thane Thane West / Majiwada Thane India": {
+    "id": "ChIJFfBAH0m55zsR6VE11mwadbo",
+    "formattedAddress": "Majiwada Flyover, near Eastern Express Highway, Sainath Nagar, Majiwada, Thane, Maharashtra 400601, India",
+    "location": {
+      "latitude": 19.2118607,
+      "longitude": 72.9850594
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13435674118082351593&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Lodha Boulevard",
+      "languageCode": "en"
+    }
+  },
+  "q:Mindspace Boulevard & Food Walk Malad West / Mindspace Mumbai India": {
+    "id": "ChIJXZoH2vO25zsRUF_GV6k9PIs",
+    "formattedAddress": "Malad, Orlem, Malad West, Mumbai, Maharashtra 400064, India",
+    "location": {
+      "latitude": 19.178245,
+      "longitude": 72.8312512
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10032961867406008144&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Mindspace Malad",
+      "languageCode": "en"
+    }
+  },
+  "q:Nexus Seawoods Grand Central Seawoods / Navi Mumbai Mumbai India": {
+    "id": "ChIJCazNXHHD5zsRR2QafX0e364",
+    "formattedAddress": "Nerul East, Sector 28, Seawoods, Navi Mumbai, Maharashtra 400706, India",
+    "location": {
+      "latitude": 19.0221965,
+      "longitude": 73.0180416
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12600823806724564039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Seawoods Grand Central Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Nirlon Courtyard & Food Hub Goregaon East / WEH Mumbai India": {
+    "id": "ChIJ_5aE_bS35zsRKCyR5heuqSE",
+    "formattedAddress": "Pahadi Village, Off. The Western Express Highway, Cama Industrial Estate, Goregaon(E), Mumbai, Maharashtra 400063, India",
+    "location": {
+      "latitude": 19.153791599999998,
+      "longitude": 72.8543242
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2425661291991477288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Nirlon Knowledge Park",
+      "languageCode": "en"
+    }
+  },
+  "q:Oberoi Mall Goregaon East / WEH Mumbai India": {
+    "id": "ChIJNSXdN6i35zsRfswQdVlj1A8",
+    "formattedAddress": "Oberoi Mall, Western Urban Rd, Yashodham, Goregaon East, Mumbai, Maharashtra 400063, India",
+    "location": {
+      "latitude": 19.173807999999998,
+      "longitude": 72.8605943
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1140645841498852478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "Oberoi Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Orion Mall Panvel Panvel / Old Mumbai-Pune Highway Navi Mumbai India": {
+    "id": "ChIJff3WC4Pp5zsRKdAJdxKw6jI",
+    "formattedAddress": "2nd floor, Plot no :311, Orion Mall, near st bus Depo, Forest Colony, Panvel, Maharashtra 410206, India",
+    "location": {
+      "latitude": 18.993345599999998,
+      "longitude": 73.1155641
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3668938439799722025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "PVR Orion Mall, Panvel",
+      "languageCode": "en"
+    }
+  },
+  "q:Phoenix Marketcity Kurla West / LBS Marg Mumbai India": {
+    "id": "ChIJn4u374fI5zsRCkcZMZzJnZ8",
+    "formattedAddress": "Lal Bahadur Shastri Marg, Patelwadi.Kurla, Kurla West, Kurla, Mumbai, Maharashtra 400070, India",
+    "location": {
+      "latitude": 19.0863795,
+      "longitude": 72.8889774
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11501570696049936138&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Phoenix Marketcity",
+      "languageCode": "en"
+    }
+  },
+  "q:Phoenix Palladium & High Street Phoenix Lower Parel / Senapati Bapat Marg Mumbai India": {
+    "id": "ChIJG8VDYIzO5zsRqlIdGnKIkkY",
+    "formattedAddress": "462, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013, India",
+    "location": {
+      "latitude": 18.994459,
+      "longitude": 72.825031
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5085276952900489898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Phoenix Palladium",
+      "languageCode": "en"
+    }
+  },
+  "q:R City Mall Ghatkopar West / LBS Marg Mumbai India": {
+    "id": "ChIJS46gkcvH5zsRw4QTGGGMQBA",
+    "formattedAddress": "Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India",
+    "location": {
+      "latitude": 19.0997277,
+      "longitude": 72.9166199
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1171090251759977667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "R CITY",
+      "languageCode": "en"
+    }
+  },
+  "q:R-Mall Thane West / Ghodbunder Road Thane West / Manpada Thane India": {
+    "id": "ChIJq3om4Vi55zsRFtu2owYLPaY",
+    "formattedAddress": "Ghodbunder Service Rd, opp. Lokim Company, Dokali Pada, Dhokali, Thane West, Thane, Maharashtra 400607, India",
+    "location": {
+      "latitude": 19.230106499999998,
+      "longitude": 72.9773884
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=11978742707019766550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "R Mall Thane",
+      "languageCode": "en"
+    }
+  },
+  "q:Raghuleela Mall Vashi Station Vashi / Sector 30A Navi Mumbai India": {
+    "id": "ChIJXZoRbLbG5zsRZNfwe1fv_YM",
+    "formattedAddress": "35, 38 Plot, 34, Pranavanandji Marg, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+    "location": {
+      "latitude": 19.0638877,
+      "longitude": 72.99696229999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=9511021147096930148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "CLOSED_TEMPORARILY",
+    "displayName": {
+      "text": "Raghuleela Mall Vashi - The Wadhwa Group",
+      "languageCode": "en"
+    }
+  },
+  "q:R-Mall Mulund West / LBS Marg Mulund West / LBS Marg Mumbai India": {
+    "id": "ChIJXUjzAf645zsRajPzlSeipa0",
+    "formattedAddress": "Ghodbunder Rd, opp. Lokim Company, Dokali Pada, Dhokali, Thane West, Thane, Mumbai, Maharashtra 400604, India",
+    "location": {
+      "latitude": 19.1840208,
+      "longitude": 72.9513545
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12512585430621959018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "R Mall Mulund",
+      "languageCode": "en"
+    }
+  },
+  "q:Sarvoday Mall Kalyan West Kalyan West / Station Road Kalyan India": {
+    "id": "ChIJ-_M5x62V5zsR9q0dEAEoeTk",
+    "formattedAddress": "Sarvoday Mall, Bhanunagar Kalyan(West), Kalyan West, Kalyan, Maharashtra 421301, India",
+    "location": {
+      "latitude": 19.234704600000004,
+      "longitude": 73.1222817
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4141385317374340598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Sarvoday Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Sobo Central Tardeo Tardeo / Haji Ali Mumbai India": {
+    "id": "ChIJ8ZxlaXrO5zsR8LdArS_1c40",
+    "formattedAddress": "Ground Floor, Dev Chaaya CHS Ltd Opposite Sobo Central, Haji Ali, Arya Nagar, Captain Colony, Tardeo, South Mumbai, Mumbai, Maharashtra 400034, India",
+    "location": {
+      "latitude": 18.976839899999998,
+      "longitude": 72.81210109999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10192759966788532208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Cafe Coffee day - Dev Chaaya CHS Ltd",
+      "languageCode": "en"
+    }
+  },
+  "q:Raghuleela Mega Mall Kandivali West Kandivali West / Poisar Mumbai India": {
+    "id": "ChIJh9Nb6yq35zsR9EMNKSYqt08",
+    "formattedAddress": "Shop Number 49, 1stfloor Shop, Raghuleela Mall, Kandivali, Jai Bhim Sanjay Nagar, Kandivali West, Mumbai, Maharashtra 400067, India",
+    "location": {
+      "latitude": 19.213383699999998,
+      "longitude": 72.8491183
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5744106193120216052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Raghuleela Mega Mall Kandivali West",
+      "languageCode": "en"
+    }
+  },
+  "q:Thakur Mall Dahisar East / WEH Dahisar East / Western Express Highway Mumbai India": {
+    "id": "ChIJs4f6VfOw5zsRNczzc3xSEVU",
+    "formattedAddress": "Thakur Mall, KetkiPada Road, Ketkipada, Dahisar East, Mira Bhayandar, Maharashtra 401107, India",
+    "location": {
+      "latitude": 19.262871099999998,
+      "longitude": 72.874994
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=6129771262302735413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "displayName": {
+      "text": "Thakur Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:The Walk Hiranandani Estate, Thane Thane West / Hiranandani Estate Thane India": {
+    "id": "ChIJ9-4o0_K75zsRT1FyF_DjqSk",
+    "formattedAddress": "Hiranandani Estate Rd, Hiranandani Estate, Thane West, Mumbai, Thane, Maharashtra 400607, India",
+    "location": {
+      "latitude": 19.2559896,
+      "longitude": 72.9837361
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=3002181246944170319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "The Walk",
+      "languageCode": "en"
+    }
+  },
+  "q:Viva College Food Arcade Virar West Virar West / Bolinj Vasai-Virar India": {
+    "id": "ChIJ1wrp6oOr5zsRrRE7axVYDB0",
+    "formattedAddress": "Shop No.12, New Viva College Rd, Gokul Aura, near D Mart Road, Y K Nagar, Virar West, Vasai-Virar, Maharashtra 401303, India",
+    "location": {
+      "latitude": 19.4601407,
+      "longitude": 72.8010077
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=2093144775837028781&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Ajay's Café New Viva College, Virar (West)",
+      "languageCode": "en"
+    }
+  },
+  "q:Xperia Mall Palava City, Dombivli Dombivli East / Palava Dombivli India": {
+    "id": "ChIJM0mtXe-_5zsRrU53d-zr2Tg",
+    "formattedAddress": "Kalyan - Shilphata Rd, Palava City, Casa Bella Gold, Thane, Kalyan, Maharashtra 421204, India",
+    "location": {
+      "latitude": 19.165474800000002,
+      "longitude": 73.07506839999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4096564736919293613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "LODHA Xperia Mall",
+      "languageCode": "en"
+    }
+  },
+  "q:Dongri Fort Danda Bastion Dongri / Uttan Coast Mumbai Region India": {
+    "id": "ChIJm19z0_mt5zsReGpvaWZJLKc",
+    "formattedAddress": "8Q6V+254, Dongri, Uttan, Mira Bhayandar, Maharashtra 401106, India",
+    "location": {
+      "latitude": 19.3100052,
+      "longitude": 72.7929643
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12046083807513635448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Dongri Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Dronagiri Fort Ruins Dronagiri / Karanja Creek Navi Mumbai India": {
+    "id": "ChIJP95UNi_a5zsR6f6NP6rbELs",
+    "formattedAddress": "VW8P+Q9R, Uran, Chanje, Maharashtra 400702, India",
+    "location": {
+      "latitude": 18.8669861,
+      "longitude": 72.93589349999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13479515208977088233&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Dronagiri Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Bhiwandi Kamatghar Stone Watchtower Kamatghar / Creek Border Bhiwandi India": {
+    "id": "ChIJj34PAtC95zsREc_C4r9TqtY",
+    "formattedAddress": "73G4+366, Kamatghar, Bhiwandi, Maharashtra 421305, India",
+    "location": {
+      "latitude": 19.277498299999998,
+      "longitude": 73.0546785
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15468267953765666577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Kamatghar bhiwandi",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJbXylnw2w5zsR0M4OYytwC6k": {
+    "id": "ChIJbXylnw2w5zsR0M4OYytwC6k",
+    "formattedAddress": "Ghodbander Village, Ghodbunder, Mira Bhayandar, Maharashtra 401107, India",
+    "location": {
+      "latitude": 19.2961054,
+      "longitude": 72.8883326
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=12180952948801457872&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Ghodbunder Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Gorai Utan Irmao Coastal Bastion Gorai / Uttan Border Mumbai India": {
+    "id": "ChIJbRZ-EXCz5zsRFXI85M5RLsU",
+    "formattedAddress": "Gorai Beach Road, Gorai, Mumbai, Maharashtra 400091, India",
+    "location": {
+      "latitude": 19.245134699999998,
+      "longitude": 72.7816259
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14208383823434773013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Gorai Beach",
+      "languageCode": "en"
+    }
+  },
+  "q:Durgadi Fort & Creek Bastion Kalyan West / Ulhas River Kalyan India": {
+    "id": "ChIJqb6SmdiV5zsR390N-phoyVE",
+    "formattedAddress": "Eidgah Rd, Dudh Nakah, Kalyan, Maharashtra 421301, India",
+    "location": {
+      "latitude": 19.2453717,
+      "longitude": 73.1186096
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5893356593630535135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Durgadi Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Khanderi Island Fort & Lighthouse Thal Coast / Khanderi Island Alibaug India": {
+    "id": "ChIJDfUDHC956DsRt1YlkzowKrk",
+    "formattedAddress": "Maandwa, PR37+G9H, Trekking Path, Maandwa, Khanderi, Maharashtra, India",
+    "location": {
+      "latitude": 18.7038154,
+      "longitude": 72.81348419999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13342529874173449911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Khanderi Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Kelva Beach Fort & Casuarina Woods Kelva Beach Palghar India": {
+    "id": "ChIJWXMoTxMC5zsR0a21QnXZ7To",
+    "formattedAddress": "Kelwa Jangera, Kelwa, Maharashtra 401102, India",
+    "location": {
+      "latitude": 19.5988923,
+      "longitude": 72.7263859
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4246289121333849553&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Kelva Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Korlai Fort & Lighthouse Korlai Koliwada Alibaug India": {
+    "id": "ChIJ-S8IOYJv6DsRah6JxYiT9NI",
+    "formattedAddress": "Fort Lighthouse, Korlai, Maharashtra 402202, India",
+    "location": {
+      "latitude": 18.5363226,
+      "longitude": 72.9081367
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=15200936857921199722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Korlai fort Lighthouse",
+      "languageCode": "en"
+    }
+  },
+  "q:Revdanda Portuguese Beach Fort Revdanda / Chaul Alibaug India": {
+    "id": "ChIJu00n-KJv6DsRPKvf8E1Po7c",
+    "formattedAddress": "Agarkot, Maharashtra 402202, India",
+    "location": {
+      "latitude": 18.546776299999998,
+      "longitude": 72.92465109999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13232507326316915516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Revdanda Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Shirgaon Fort Shirgaon Village Palghar India": {
+    "id": "ChIJz-a92WMd5zsRQ7ZWH1SxCgI",
+    "formattedAddress": "MPW7+FCV, Shirgaon, Maharashtra 401405, India",
+    "location": {
+      "latitude": 19.6962419,
+      "longitude": 72.7135622
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=147124912704108099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Shirgaon Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Underi Island Fort Thal Coast / Underi Island Alibaug India": {
+    "id": "ChIJL4n4jAR56DsRG37U1iHGhsE",
+    "formattedAddress": "PR4R+RVF, Thal, Maharashtra, India",
+    "location": {
+      "latitude": 18.707064199999998,
+      "longitude": 72.8421652
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13945051144839790107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Underi Sea Fort",
+      "languageCode": "en"
+    }
+  },
+  "q:Jewel of Navi Mumbai Nerul Sector 26 / 28 Navi Mumbai India": {
+    "id": "ChIJ9yEDhpTD5zsRMIsex6fmjZY",
+    "formattedAddress": "22G6+GQ6, Sector 26, Nerul, Navi Mumbai, Maharashtra 400706, India",
+    "location": {
+      "latitude": 19.026286,
+      "longitude": 73.0118983
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10848580685679987504&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Jewel of Navi Mumbai (JNM)",
+      "languageCode": "en"
+    }
+  },
+  "q:Tata Garden Coastal Cliff Promenade Breach Candy / Warden Road Mumbai India": {
+    "id": "ChIJjeUpbN_N5zsR7TSbQfHRU_E",
+    "formattedAddress": "XR83+Q68, Bhulabhai Desai Rd, Breach Candy, Cumballa Hill, Mumbai, Maharashtra 400026, India",
+    "location": {
+      "latitude": 18.9669168,
+      "longitude": 72.8030794
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=17389473420325631213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Tata Garden Park",
+      "languageCode": "en"
+    }
+  },
+  "q:Vangani Countryside Botanical & Herbal Glades Vangani Rural Outskirts / Badlapur Foothills Vangani India": {
+    "id": "ChIJaf21ejXy5zsR00fx4nmldMY",
+    "formattedAddress": "Kalamb Road, near and, opposite Vanlaxmi Waterfall, Vangani, Khadyachapada, Maharashtra 410101, India",
+    "location": {
+      "latitude": 19.100320699999997,
+      "longitude": 73.33487149999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=14300236659725256659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Vanlaxmi Waterfall, khadyachapada",
+      "languageCode": "en"
+    }
+  },
+  "q:DP's The Legendary Ruia College Adda Matunga East / Opp. Ruia College Mumbai India": {
+    "id": "ChIJBYt_Q9jO5zsR2-g8lW4zJgA",
+    "formattedAddress": "153, Nanda Deep Building, Lakhamsi Napoo Rd, Central, opposite Ruia College, Matunga East, Mumbai, Maharashtra 400019, India",
+    "location": {
+      "latitude": 19.0232381,
+      "longitude": 72.849566
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=10752599158221019&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "DP's",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJ229EGhTR5zsRjB3OGFb4ybo": {
+    "id": "ChIJ229EGhTR5zsRjB3OGFb4ybo",
+    "formattedAddress": "Nariman Point, Mumbai, Maharashtra, India",
+    "location": {
+      "latitude": 18.9257027,
+      "longitude": 72.8186357
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13459562010040475020&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Nariman Point, Mumbai",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJM9wIeQC15zsRGRAyYNKap7U": {
+    "id": "ChIJM9wIeQC15zsRGRAyYNKap7U",
+    "formattedAddress": "22, Axa Bch Rd, Dharvali, Aksa Gaon, Malad West, Mumbai, Maharashtra 400095, India",
+    "location": {
+      "latitude": 19.1729005,
+      "longitude": 72.7943086
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=13089601070323339289&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Aksa",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJdZ1gmkDJ5zsRawlkRqg7MN8": {
+    "id": "ChIJdZ1gmkDJ5zsRawlkRqg7MN8",
+    "formattedAddress": "Ranwar Village Square, Ranwar, Bandra West, Mumbai, Maharashtra 400050",
+    "location": {
+      "latitude": 19.053501900000004,
+      "longitude": 72.8272684
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=16082419863261546859&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "displayName": {
+      "text": "Ranwar Village Square",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJnVPmO5TJ5zsR4WJp_7W_awo": {
+    "id": "ChIJnVPmO5TJ5zsR4WJp_7W_awo",
+    "formattedAddress": "Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0495707,
+      "longitude": 72.8207302
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=750904551282402017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "The Bandstand Promenade",
+      "languageCode": "en"
+    }
+  },
+  "id:EkNCYW5kc3RhbmQgUHJvbWVuYWRlLCBCYW5kcmEgV2VzdCwgTXVtYmFpLCBNYWhhcmFzaHRyYSA0MDAwNTAsIEluZGlhIi4qLAoUChIJe482BETJ5zsR2wdZcUG3wMQSFAoSCcHtRGYwxuc7EWmMZI2P7aRd": {
+    "id": "EkNCYW5kc3RhbmQgUHJvbWVuYWRlLCBCYW5kcmEgV2VzdCwgTXVtYmFpLCBNYWhhcmFzaHRyYSA0MDAwNTAsIEluZGlhIi4qLAoUChIJe482BETJ5zsR2wdZcUG3wMQSFAoSCcHtRGYwxuc7EWmMZI2P7aRd",
+    "formattedAddress": "Bandstand Promenade, Bandra West, Mumbai, Maharashtra 400050, India",
+    "location": {
+      "latitude": 19.0469576,
+      "longitude": 72.8196297
+    },
+    "googleMapsUri": "https://maps.google.com/?q=Bandstand+Promenade,+Bandra+West,+Mumbai,+Maharashtra+400050,+India&ftid=0x3be7c94404368f7b:0xc4c0b741715907db&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "displayName": {
+      "text": "Bandstand Promenade",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJZ8gTGfrN5zsR0KBy74Kv6D8": {
+    "id": "ChIJZ8gTGfrN5zsR0KBy74Kv6D8",
+    "formattedAddress": "Banganga Tank, Teen Batti, Malabar Hill, Mumbai, Maharashtra 400006",
+    "location": {
+      "latitude": 18.9454723,
+      "longitude": 72.79364319999999
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=4605123595884208336&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "displayName": {
+      "text": "Banganga Tank",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJu-39c8m15zsRTGU9vIP9NgM": {
+    "id": "ChIJu-39c8m15zsRTGU9vIP9NgM",
+    "formattedAddress": "5Q6M+GH5, Erangal Gaon, Madh, Mumbai, Maharashtra 400061, India",
+    "location": {
+      "latitude": 19.1612521,
+      "longitude": 72.7839943
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=231651173096842572&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Erangal Beach",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJ7eN3lL225zsRkuf7VF5QmGs": {
+    "id": "ChIJ7eN3lL225zsRkuf7VF5QmGs",
+    "formattedAddress": "26, Marve Rd, Malad, Rathodi, Malad West, Mumbai, Maharashtra 400095, India",
+    "location": {
+      "latitude": 19.1956311,
+      "longitude": 72.8203559
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=7753035124601251730&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Marve View Building",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJw3rpD-HN5zsRGYkrTonj-Rk": {
+    "id": "ChIJw3rpD-HN5zsRGYkrTonj-Rk",
+    "formattedAddress": "Nepean Sea Rd, Malabar Hill, Mumbai, Maharashtra 400006, India",
+    "location": {
+      "latitude": 18.957066599999997,
+      "longitude": 72.7989051
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=1871777299010652441&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Priyadarshini Park",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJK9I5-PvH5zsRZSoBRFQ6ck8": {
+    "id": "ChIJK9I5-PvH5zsRZSoBRFQ6ck8",
+    "formattedAddress": "4WG3+WW5, Lake, IIT Area, Powai, Mumbai, Maharashtra 400076, India",
+    "location": {
+      "latitude": 19.1272655,
+      "longitude": 72.9048498
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=5724702209933912677&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Powai Lake",
+      "languageCode": "en"
+    }
+  },
+  "id:ChIJIa8taiHP5zsRns6ueMKmrW8": {
+    "id": "ChIJIa8taiHP5zsRns6ueMKmrW8",
+    "formattedAddress": "B/76/6, Khan Abdul Gaffar Khan Road, Siddharth Nagar, Worli, Mumbai, Maharashtra 400018, India",
+    "location": {
+      "latitude": 19.0003614,
+      "longitude": 72.8112137
+    },
+    "googleMapsUri": "https://maps.google.com/?cid=8047271463359532702&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "businessStatus": "OPERATIONAL",
+    "displayName": {
+      "text": "Worli Sea Face",
+      "languageCode": "en"
+    }
   }
 }

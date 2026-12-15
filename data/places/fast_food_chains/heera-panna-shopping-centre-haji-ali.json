@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Haji Ali / Mahalaxmi",
-  "latitude": 18.9782,
-  "longitude": 72.8125,
+  "latitude": 18.977665,
+  "longitude": 72.810509,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Adjacent to Haji Ali Juice Centre with heavy pedestrian activity and private arcade security.",
@@ -51,5 +51,9 @@
       "floor": "Ground Floor",
       "timing": "10:30 AM – 11:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJB3ngRXHO5zsRf-Ji8YA6G2g",
+  "gmaps_address": "Dargah, Opposite, Bhulabhai Desai Rd, Haji Ali, Breach Candy, Tardeo, Mumbai, Maharashtra 400026, India",
+  "source_url": "https://maps.google.com/?cid=7501653929795707519&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

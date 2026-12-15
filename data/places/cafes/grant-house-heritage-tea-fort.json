@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Fort / MRA Marg",
-  "latitude": 18.9385,
-  "longitude": 72.8352,
+  "latitude": 18.945677,
+  "longitude": 72.835095,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Quiet heritage alleyway near CST. Safe and frequented by port & bank employees.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJAYtccdnR5zsRCfGvEPi1Mug",
+  "gmaps_address": "police station, next to Haj House, near m.r.a.marg, Chhatrapati Shivaji Terminus Area, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=16731635642671296777&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

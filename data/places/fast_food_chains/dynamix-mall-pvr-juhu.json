@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Juhu / JVPD Scheme",
-  "latitude": 19.1065,
-  "longitude": 72.8312,
+  "latitude": 19.114743,
+  "longitude": 72.827403,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Prestigious JVPD Scheme collegiate zone near Mithibai and NM College.",
@@ -64,5 +64,9 @@
       "floor": "Level 1 Food Court",
       "timing": "10:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJe0R7B-jJ5zsRCMxU6VIXxDc",
+  "gmaps_address": "5th floor, Dynamix Mall, Parulekar Rd, above Shoppers stop, near Chandan Cinema, Sainath Nagar, MHADA Colony, Juhu, Mumbai, Maharashtra 400049, India",
+  "source_url": "https://maps.google.com/?cid=4018362412390730760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

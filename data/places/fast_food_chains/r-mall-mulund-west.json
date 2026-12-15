@@ -66,5 +66,9 @@
     }
   ],
   "osm_verified": true,
-  "osm_name": "R Mall, Lal Bahadur Shastri Marg, Vaishali Nagar, Mulund West, T Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400080, India"
+  "osm_name": "R Mall, Lal Bahadur Shastri Marg, Vaishali Nagar, Mulund West, T Ward, Mumbai Zone 6, Mumbai, Mumbai Suburban District, Maharashtra, 400080, India",
+  "gmaps_place_id": "ChIJXUjzAf645zsRajPzlSeipa0",
+  "gmaps_address": "Ghodbunder Rd, opp. Lokim Company, Dokali Pada, Dhokali, Thane West, Thane, Mumbai, Maharashtra 400604, India",
+  "source_url": "https://maps.google.com/?cid=12512585430621959018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

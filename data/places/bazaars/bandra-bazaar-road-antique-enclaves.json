@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Old Town",
-  "latitude": 19.0524,
-  "longitude": 72.8335,
+  "latitude": 19.05393,
+  "longitude": 72.832703,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Narrow pedestrian market alleyways. Walk leisurely.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "Free entry / Budget shopping",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJBTTdkz7J5zsRnwF3jrllYlc",
+  "gmaps_address": "93, Bazar Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=6296707076650893727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Thane",
   "neighborhood": "Thane West / Majiwada",
-  "latitude": 19.2145,
-  "longitude": 72.9812,
+  "latitude": 19.211861,
+  "longitude": 72.985059,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Well-lit modern shopping boulevard with dedicated parking and security.",
@@ -71,5 +71,9 @@
       "floor": "Ground Plaza",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJFfBAH0m55zsR6VE11mwadbo",
+  "gmaps_address": "Majiwada Flyover, near Eastern Express Highway, Sainath Nagar, Majiwada, Thane, Maharashtra 400601, India",
+  "source_url": "https://maps.google.com/?cid=13435674118082351593&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

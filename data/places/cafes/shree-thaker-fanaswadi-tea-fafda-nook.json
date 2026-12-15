@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Kalbadevi / Fanaswadi",
-  "latitude": 18.9485,
-  "longitude": 72.8275,
+  "latitude": 18.951136,
+  "longitude": 72.828319,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Narrow heritage lane. Safe, vibrant, and bustling with merchants.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ0zOKYyLO5zsRexRrg-qbCiA",
+  "gmaps_address": "Building No 31, Purshottam Niwas, Dadiseth Agiyari Ln, Charni Road East, Kalbadevi, Marine Lines, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=2308829190510285947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

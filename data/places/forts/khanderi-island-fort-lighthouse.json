@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Alibaug / MMR",
   "neighborhood": "Thal Coast / Khanderi Island",
-  "latitude": 18.7058,
-  "longitude": 72.8142,
+  "latitude": 18.703815,
+  "longitude": 72.813484,
   "access_type": "trail_required",
   "safety_level": "medium",
   "safety_notes": "Requires local fishing boat transfer from Thal beach. Check tidal conditions.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJDfUDHC956DsRt1YlkzowKrk",
+  "gmaps_address": "Maandwa, PR37+G9H, Trekking Path, Maandwa, Khanderi, Maharashtra, India",
+  "source_url": "https://maps.google.com/?cid=13342529874173449911&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

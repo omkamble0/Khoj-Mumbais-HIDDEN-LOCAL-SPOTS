@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Dahisar East / Western Express Highway",
-  "latitude": 19.2552,
-  "longitude": 72.8645,
+  "latitude": 19.262871,
+  "longitude": 72.874994,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Well-guarded shopping complex near Dahisar check-naka.",
@@ -57,5 +57,9 @@
       "floor": "Level 2 Food Court",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJs4f6VfOw5zsRNczzc3xSEVU",
+  "gmaps_address": "Thakur Mall, KetkiPada Road, Ketkipada, Dahisar East, Mira Bhayandar, Maharashtra 401107, India",
+  "source_url": "https://maps.google.com/?cid=6129771262302735413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

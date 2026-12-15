@@ -93,5 +93,9 @@
     "metro_connected": true,
     "parking": true
   },
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJofvzH_a25zsR6wLG9D4uTME",
+  "gmaps_address": "Inorbit Mall-Malad West, Link Rd, Malad, Malad West, Mumbai, Maharashtra 400104, India",
+  "source_url": "https://maps.google.com/?cid=13928558595479569131&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

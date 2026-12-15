@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Kandivali West",
-  "latitude": 19.2079,
-  "longitude": 72.8365,
+  "latitude": 19.207397,
+  "longitude": 72.835883,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located in Bobby Shopping Centre, Dahanukar Wadi, M.G. Road.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJYw2becW25zsRrie9N6eninI",
+  "gmaps_address": "Shop No. 7, 8, Bobby Shopping Centre, MG Rd, Kandivali, Dahanukar Wadi, Kandivali West, Mumbai, Maharashtra 400067, India",
+  "source_url": "https://maps.google.com/?cid=8253593603746375598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Thane",
   "neighborhood": "Thane West / Hiranandani Estate",
-  "latitude": 19.2525,
-  "longitude": 72.9782,
+  "latitude": 19.25599,
+  "longitude": 72.983736,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Pedestrian-only neo-classical cobblestone boulevard with 24x7 estate security.",
@@ -71,5 +71,9 @@
       "floor": "Ground Boulevard",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ9-4o0_K75zsRT1FyF_DjqSk",
+  "gmaps_address": "Hiranandani Estate Rd, Hiranandani Estate, Thane West, Mumbai, Thane, Maharashtra 400607, India",
+  "source_url": "https://maps.google.com/?cid=3002181246944170319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

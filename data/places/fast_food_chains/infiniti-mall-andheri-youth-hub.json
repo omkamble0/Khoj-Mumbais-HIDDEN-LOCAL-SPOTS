@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Andheri West / Oshiwara Link Road",
-  "latitude": 19.1415,
-  "longitude": 72.8315,
+  "latitude": 19.141213,
+  "longitude": 72.830906,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Well-patrolled, near DN Nagar Metro and Lokhandwala.",
@@ -76,5 +76,9 @@
     "clean_washrooms": true,
     "parking": true
   },
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJify3BTzI5zsRLg6a9kK1TzI",
+  "gmaps_address": "Link Rd, Phase D, Oshiwara, Andheri West, Mumbai, Maharashtra 400053, India",
+  "source_url": "https://maps.google.com/?cid=3625315524266298926&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

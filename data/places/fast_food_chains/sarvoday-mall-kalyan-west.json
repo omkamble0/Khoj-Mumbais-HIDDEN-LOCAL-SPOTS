@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Kalyan",
   "neighborhood": "Kalyan West / Station Road",
-  "latitude": 19.2458,
-  "longitude": 73.1285,
+  "latitude": 19.234705,
+  "longitude": 73.122282,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Main Station Road shopping corridor.",
@@ -50,5 +50,9 @@
       "floor": "Level 1",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ-_M5x62V5zsR9q0dEAEoeTk",
+  "gmaps_address": "Sarvoday Mall, Bhanunagar Kalyan(West), Kalyan West, Kalyan, Maharashtra 421301, India",
+  "source_url": "https://maps.google.com/?cid=4141385317374340598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

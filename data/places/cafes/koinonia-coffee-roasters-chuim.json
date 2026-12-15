@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Chuim Village, Khar West",
-  "latitude": 19.0712,
-  "longitude": 72.8288,
+  "latitude": 19.073191,
+  "longitude": 72.82638,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Intimate garage roastery in pedestrian village lane. Friendly residents.",
@@ -31,5 +31,10 @@
   "source": "curated_underrated",
   "budget_tier": "splurge",
   "approx_cost": "₹800–1,500 for two",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJ1RVMQHPJ5zsR05utgoYnhGk",
+  "gmaps_address": "6, Chuim Village Rd, Khar, Chuim Village, Danda, Khar West, Mumbai, Maharashtra 400052, India",
+  "source_url": "https://maps.google.com/?cid=7603245529579756499&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

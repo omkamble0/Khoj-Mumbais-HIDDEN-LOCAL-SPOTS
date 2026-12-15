@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Colaba / Wodehouse Road",
-  "latitude": 18.9242,
-  "longitude": 72.8291,
+  "latitude": 18.924858,
+  "longitude": 72.831856,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Elegant heritage gastropub in South Mumbai. Warm and safe.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJ4wL3ZcHR5zsRN-L-yoYZkAU",
+  "gmaps_address": "Indian Mercantile Mansion, Wodehouse Road, Opposite Regal Cinema, Colaba Causeway, Colaba, Dr Ambedkar Statue Chowk Area, Colaba, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=400848433557987895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

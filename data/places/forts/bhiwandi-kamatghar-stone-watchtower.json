@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Bhiwandi / MMR",
   "neighborhood": "Kamatghar / Creek Border",
-  "latitude": 19.2885,
-  "longitude": 73.0425,
+  "latitude": 19.277498,
+  "longitude": 73.054678,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Historical stone masonry tower surrounded by rural village fields.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJj34PAtC95zsREc_C4r9TqtY",
+  "gmaps_address": "73G4+366, Kamatghar, Bhiwandi, Maharashtra 421305, India",
+  "source_url": "https://maps.google.com/?cid=15468267953765666577&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

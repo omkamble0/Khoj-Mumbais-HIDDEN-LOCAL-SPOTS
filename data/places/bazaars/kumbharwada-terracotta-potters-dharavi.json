@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Dharavi / Sion",
-  "latitude": 19.0412,
-  "longitude": 72.8548,
+  "latitude": 19.037519,
+  "longitude": 72.854754,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Active artisan potter settlement. Be respectful of working kilns and pottery wheels.",
@@ -29,5 +29,9 @@
   "photo_url": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?w=1000&auto=format&fit=crop&q=80",
   "budget_tier": "pocket_friendly",
   "approx_cost": "Free entry / Budget shopping",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJjTYR19TI5zsR8MfA7n-jL4E",
+  "gmaps_address": "Kumbhar Wada, Dharavi, Mumbai, Maharashtra 400017, India",
+  "source_url": "https://maps.google.com/?cid=9308838724659890160&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

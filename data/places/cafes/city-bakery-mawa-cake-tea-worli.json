@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Worli Naka / Dr. Annie Besant Road",
-  "latitude": 19.0042,
-  "longitude": 72.8185,
+  "latitude": 18.999858,
+  "longitude": 72.816972,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Neighborhood bakery with open counter. Friendly staff and fresh bakes.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJrZ8o4Y_O5zsRDilp54GzwWw",
+  "gmaps_address": "204, Dr Annie Besant Rd, Worli Naka, BDD Chawls Worli, Worli, Mumbai, Maharashtra 400018, India",
+  "source_url": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

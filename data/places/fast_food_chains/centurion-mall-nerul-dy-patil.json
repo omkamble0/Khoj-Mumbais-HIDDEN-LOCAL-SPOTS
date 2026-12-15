@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Navi Mumbai",
   "neighborhood": "Nerul East / Sector 19A",
-  "latitude": 19.0345,
-  "longitude": 73.0212,
+  "latitude": 19.024689,
+  "longitude": 73.022126,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Opposite Nerul railway station and DY Patil Stadium.",
@@ -64,5 +64,9 @@
       "floor": "Level 1 Food Court",
       "timing": "10:00 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJq0vlr77D5zsRv8tG2aCDyeU",
+  "gmaps_address": "22FC+VVC, Nerul East, Sector 19A, Nerul, Navi Mumbai, Maharashtra 400706, India",
+  "source_url": "https://maps.google.com/?cid=16557910231867640767&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

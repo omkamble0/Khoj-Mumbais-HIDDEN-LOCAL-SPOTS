@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Saki Naka / Marol",
-  "latitude": 19.1082,
-  "longitude": 72.8835,
+  "latitude": 19.105454,
+  "longitude": 72.884311,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Inside Times Square building near metro station. Secure corporate zone.",
@@ -33,5 +33,9 @@
   "source": "user_curated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJbXtFYQDJ5zsRspgcxmfy03M",
+  "gmaps_address": "Unit 14, Shivai Industrial Estate, Plot 89, Andheri - Kurla Rd, behind McDonald's, Saki Naka, Mumbai, Maharashtra 400072, India",
+  "source_url": "https://maps.google.com/?cid=8346281061966977202&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

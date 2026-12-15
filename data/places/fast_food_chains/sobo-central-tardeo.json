@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Tardeo / Haji Ali",
-  "latitude": 18.975839,
-  "longitude": 72.812094,
+  "latitude": 18.97684,
+  "longitude": 72.812101,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Main road frontage near Haji Ali dargah circle.",
@@ -52,5 +52,9 @@
     }
   ],
   "osm_verified": true,
-  "osm_name": "Brand Factory, SoBo Central, Pandit Madan Mohan Malviya Marg, Haji Ali, Tulsi Wadi, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400034, India"
+  "osm_name": "Brand Factory, SoBo Central, Pandit Madan Mohan Malviya Marg, Haji Ali, Tulsi Wadi, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400034, India",
+  "gmaps_place_id": "ChIJ8ZxlaXrO5zsR8LdArS_1c40",
+  "gmaps_address": "Ground Floor, Dev Chaaya CHS Ltd Opposite Sobo Central, Haji Ali, Arya Nagar, Captain Colony, Tardeo, South Mumbai, Mumbai, Maharashtra 400034, India",
+  "source_url": "https://maps.google.com/?cid=10192759966788532208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

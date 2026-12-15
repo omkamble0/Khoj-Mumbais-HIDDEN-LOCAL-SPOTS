@@ -33,5 +33,9 @@
   "approx_cost": "₹150–350 for two",
   "price_level": 1,
   "osm_verified": true,
-  "osm_name": "Cafe Excelsior, 192, Amit Keshav Nayak Marg, Bori Bunder, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India"
+  "osm_name": "Cafe Excelsior, 192, Amit Keshav Nayak Marg, Bori Bunder, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India",
+  "gmaps_place_id": "ChIJ--qErN7R5zsRlV8CdX_voes",
+  "gmaps_address": "Kitab Mahal, 23, AK Nayak Marg, opp. Excelsior Cinema, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=16979115400866455445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

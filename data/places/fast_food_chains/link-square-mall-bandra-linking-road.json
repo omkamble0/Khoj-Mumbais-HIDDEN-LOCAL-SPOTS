@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Bandra West / Linking Road",
-  "latitude": 19.0608,
-  "longitude": 72.8338,
+  "latitude": 19.065176,
+  "longitude": 72.833809,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Central Linking Road junction with constant police & private security.",
@@ -57,5 +57,9 @@
       "floor": "Level 1",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJJ809YBHJ5zsRwoudlteUW0M",
+  "gmaps_address": "33rd Linking Road, opposite KFC, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=4853636677087628226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -100,5 +100,9 @@
     "metro_connected": true,
     "parking": true
   },
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJn4u374fI5zsRCkcZMZzJnZ8",
+  "gmaps_address": "Lal Bahadur Shastri Marg, Patelwadi.Kurla, Kurla West, Kurla, Mumbai, Maharashtra 400070, India",
+  "source_url": "https://maps.google.com/?cid=11501570696049936138&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

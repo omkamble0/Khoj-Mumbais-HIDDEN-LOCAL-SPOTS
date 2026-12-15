@@ -59,5 +59,9 @@
     }
   ],
   "osm_verified": true,
-  "osm_name": "CR2 Mall, Barrister Rajni Patel Marg, Nariman Point, Colaba, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400021, India"
+  "osm_name": "CR2 Mall, Barrister Rajni Patel Marg, Nariman Point, Colaba, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400021, India",
+  "gmaps_place_id": "ChIJqXRAMOnR5zsR5WGLzClDb_4",
+  "gmaps_address": "7, Barrister Rajni Patel Marg, Nariman Point, Mumbai, Maharashtra 400021, India",
+  "source_url": "https://maps.google.com/?cid=18333946454852985317&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -72,5 +72,9 @@
     }
   ],
   "osm_verified": true,
-  "osm_name": "Orion Mall, New Panvel, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410206, India"
+  "osm_name": "Orion Mall, New Panvel, Navi Mumbai, Panvel Subdistrict, Raigad, Maharashtra, 410206, India",
+  "gmaps_place_id": "ChIJff3WC4Pp5zsRKdAJdxKw6jI",
+  "gmaps_address": "2nd floor, Plot no :311, Orion Mall, near st bus Depo, Forest Colony, Panvel, Maharashtra 410206, India",
+  "source_url": "https://maps.google.com/?cid=3668938439799722025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

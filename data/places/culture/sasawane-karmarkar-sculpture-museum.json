@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Alibaug / MMR",
   "neighborhood": "Sasawane Village",
-  "latitude": 18.7915,
-  "longitude": 72.8621,
+  "latitude": 18.783718,
+  "longitude": 72.866337,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Historic ancestral home. Nominal entry fee supporting sculpture conservation.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹20–100 ticket",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJOVATbrjX5zsR1uq6wcV7jMg",
+  "gmaps_address": "Road, Sasawane, Maharashtra 402208, India",
+  "source_url": "https://maps.google.com/?cid=14451061393614105302&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

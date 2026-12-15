@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai / Uttan",
   "neighborhood": "Gorai / Uttan Border",
-  "latitude": 19.2642,
-  "longitude": 72.7915,
+  "latitude": 19.245135,
+  "longitude": 72.781626,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Coastal cliff stone ruin. Wear comfortable footwear for rocky path.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJbRZ-EXCz5zsRFXI85M5RLsU",
+  "gmaps_address": "Gorai Beach Road, Gorai, Mumbai, Maharashtra 400091, India",
+  "source_url": "https://maps.google.com/?cid=14208383823434773013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

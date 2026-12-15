@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mira-Bhayandar",
   "neighborhood": "Bhayandar West / 150 Feet Road",
-  "latitude": 19.3012,
-  "longitude": 72.8445,
+  "latitude": 19.29607,
+  "longitude": 72.848706,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Main 150-feet arterial road with dedicated parking and security guards.",
@@ -64,5 +64,9 @@
       "floor": "Level 2 Food Court",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJGTsrVpyx5zsRlXndHLP4A2o",
+  "gmaps_address": "Near Flyover, 150 Road, opposite Salasar Bridge Bhoomi, Bhayandar, Padmavati Nagar, Bhayandar West, Mira Bhayandar, Maharashtra 401101, India",
+  "source_url": "https://maps.google.com/?cid=7639222841117604245&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

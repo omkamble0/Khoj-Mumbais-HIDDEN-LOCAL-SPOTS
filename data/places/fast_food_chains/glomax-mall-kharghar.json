@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Navi Mumbai",
   "neighborhood": "Kharghar / Sector 19",
-  "latitude": 19.0482,
-  "longitude": 73.0695,
+  "latitude": 19.046355,
+  "longitude": 73.079904,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Close to Central Park and ISKCON Kharghar with quiet surroundings.",
@@ -50,5 +50,9 @@
       "floor": "Level 1 Food Court",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJTYCfCw_C5zsR42rxSruH0vo",
+  "gmaps_address": "shop no-4, shreeji height, plot no-33, Sector 18, Kharghar, Panvel, Maharashtra 410210, India",
+  "source_url": "https://maps.google.com/?cid=18073657493077191395&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

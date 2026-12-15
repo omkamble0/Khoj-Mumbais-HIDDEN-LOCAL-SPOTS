@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Hill Road Junction",
-  "latitude": 19.0558,
-  "longitude": 72.8362,
+  "latitude": 19.053839,
+  "longitude": 72.837678,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Major bustling crossroads. Safe, fast-paced streetfront tea counter.",
@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJibi_T1W25zsR-dM1q3g3TK8",
+  "gmaps_address": "9, Hill Rd, S.V. Road, Santosh Nagar, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=12631532046275433465&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

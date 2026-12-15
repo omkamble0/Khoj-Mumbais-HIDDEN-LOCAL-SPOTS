@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Thane",
   "neighborhood": "Thane West / Manpada",
-  "latitude": 19.2315,
-  "longitude": 72.9752,
+  "latitude": 19.230106,
+  "longitude": 72.977388,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Prominent Ghodbunder Road junction with ample parking.",
@@ -57,5 +57,9 @@
       "floor": "Level 2 Food Court",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJq3om4Vi55zsRFtu2owYLPaY",
+  "gmaps_address": "Ghodbunder Service Rd, opp. Lokim Company, Dokali Pada, Dhokali, Thane West, Thane, Maharashtra 400607, India",
+  "source_url": "https://maps.google.com/?cid=11978742707019766550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

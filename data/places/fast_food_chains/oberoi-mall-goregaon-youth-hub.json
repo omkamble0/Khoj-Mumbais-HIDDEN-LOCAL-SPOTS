@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Goregaon East / WEH",
-  "latitude": 19.1735,
-  "longitude": 72.8601,
+  "latitude": 19.173808,
+  "longitude": 72.860594,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Right on Western Express Highway & Metro 7 Aarey Station.",
@@ -87,5 +87,9 @@
     "metro_connected": true,
     "parking": true
   },
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJNSXdN6i35zsRfswQdVlj1A8",
+  "gmaps_address": "Oberoi Mall, Western Urban Rd, Yashodham, Goregaon East, Mumbai, Maharashtra 400063, India",
+  "source_url": "https://maps.google.com/?cid=1140645841498852478&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

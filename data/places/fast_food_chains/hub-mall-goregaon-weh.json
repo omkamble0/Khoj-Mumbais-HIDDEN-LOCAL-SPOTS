@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Goregaon East / Western Express Highway",
-  "latitude": 19.1558,
-  "longitude": 72.8552,
+  "latitude": 19.154799,
+  "longitude": 72.856256,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Direct highway ramp access with security checks at all gates.",
@@ -64,5 +64,9 @@
       "floor": "Level 1",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJQ_sey7W35zsRJjnUpmAS6yc",
+  "gmaps_address": "The Hub Mall, Service Rd, Aarey Milk Colony, Goregaon East, Mumbai, Maharashtra 400063, India",
+  "source_url": "https://maps.google.com/?cid=2876412993331280166&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

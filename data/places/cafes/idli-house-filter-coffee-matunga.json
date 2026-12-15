@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJzQhUFynP5zsRjKz9OJjw7rQ",
+  "gmaps_address": "Ram Nivas, 2/461-A, Kings Cir, opposite B. N. Maheshwari Udyan, Matunga East, Mumbai, Maharashtra 400019, India",
+  "source_url": "https://maps.google.com/?cid=13037622507866008716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -113,6 +113,9 @@ def verify_single_file(fpath, api_key, cache):
     if lat is None or lng is None:
         return ('invalid', name, 'Missing coordinates')
 
+    if place.get('gmaps_verified') and (place.get('source_url') or '').startswith('https://maps.google'):
+        return ('verified', name, 'already verified')
+
     existing_gid = place.get('gmaps_place_id')
     clean_name = re.sub(r'[()]', ' ', name)
     clean_name = re.sub(r'\s+', ' ', clean_name).strip()
@@ -224,7 +227,7 @@ def main():
     counts = {'verified': 0, 'snapped': 0, 'closed': 0, 'not_found': 0, 'mismatch': 0, 'out_of_bounds': 0, 'error': 0, 'invalid': 0}
     highlights = []
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
         futures = [executor.submit(verify_single_file, fp, api_key, cache) for fp in files]
         for fut in concurrent.futures.as_completed(futures):
             status, name, detail = fut.result()

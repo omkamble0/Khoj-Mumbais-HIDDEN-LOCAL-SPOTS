@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Kandivali East / Akurli Road",
-  "latitude": 19.2064,
-  "longitude": 72.8598,
+  "latitude": 19.203252,
+  "longitude": 72.859715,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Near Western Express Highway & Metro 7.",
@@ -82,5 +82,10 @@
     "plug_points": true,
     "clean_washrooms": true,
     "parking": true
-  }
+  },
+  "gmaps_place_id": "ChIJv1vLkSO35zsR2Ys8PIIcLPI",
+  "gmaps_address": "Akurli Rd, Kandivali, Akurli Industry Estate, Kandivali East, Mumbai, Maharashtra 400101, India",
+  "source_url": "https://maps.google.com/?cid=17450354001835756505&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

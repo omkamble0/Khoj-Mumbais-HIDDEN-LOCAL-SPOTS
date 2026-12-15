@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Oshiwara / Andheri West",
-  "latitude": 19.1415,
-  "longitude": 72.8318,
+  "latitude": 19.14826,
+  "longitude": 72.831619,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Prominent media-hub gastropub. Upscale, safe, and heavily patronized.",
@@ -31,5 +31,10 @@
   "source": "curated_chaotic",
   "budget_tier": "splurge",
   "approx_cost": "₹₹₹ Bhaari Pockets",
-  "price_level": 3
+  "price_level": 3,
+  "gmaps_place_id": "ChIJtef4BD-25zsRKu4N3GtcrgE",
+  "gmaps_address": "Shop No.11 & 12, Link Plaza Commercial Complex, Bhau Tatoba Toraskar Marg, Mhada Colony, Oshiwara, Andheri West, Mumbai, Maharashtra 400102, India",
+  "source_url": "https://maps.google.com/?cid=121135858308738602&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

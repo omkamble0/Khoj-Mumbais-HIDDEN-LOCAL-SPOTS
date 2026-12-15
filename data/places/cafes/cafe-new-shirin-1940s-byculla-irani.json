@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Byculla East / Near Station",
-  "latitude": 18.9752,
-  "longitude": 72.8345,
+  "latitude": 18.97617,
+  "longitude": 72.833272,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Peaceful heritage cafe. Very safe, polite, and unhurried.",
@@ -31,5 +31,9 @@
   "source": "curated_student_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJJyFdXEPO5zsRWEJiy8i8OmU",
+  "gmaps_address": "XRGM+F86, Dr Babasaheb Ambedkar Rd, Near Jijamat Udyan, Byculla East, Byculla, Mumbai, Maharashtra 400027, India",
+  "source_url": "https://maps.google.com/?cid=7294350117071635032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

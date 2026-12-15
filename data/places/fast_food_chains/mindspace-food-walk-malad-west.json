@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Malad West / Mindspace",
-  "latitude": 19.1782,
-  "longitude": 72.8345,
+  "latitude": 19.178245,
+  "longitude": 72.831251,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "24x7 tech park security with wide pedestrian landscaped walks.",
@@ -71,5 +71,9 @@
       "floor": "Ground Promenade",
       "timing": "11:00 AM – 1:00 AM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJXZoH2vO25zsRUF_GV6k9PIs",
+  "gmaps_address": "Malad, Orlem, Malad West, Mumbai, Maharashtra 400064, India",
+  "source_url": "https://maps.google.com/?cid=10032961867406008144&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

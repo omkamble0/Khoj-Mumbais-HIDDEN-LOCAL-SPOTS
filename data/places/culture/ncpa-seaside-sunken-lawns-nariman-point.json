@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Nariman Point / Marine Drive Tip",
-  "latitude": 18.9255,
-  "longitude": 72.8202,
+  "latitude": 18.92599,
+  "longitude": 72.819243,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Gated cultural institution with public open lawns facing the Arabian Sea.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹50–150 entry",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJrd35qIfR5zsRp7llAZUQN5w",
+  "gmaps_address": "WRG9+9MX, Dorabaji Tata Rd, Nariman Point, Mumbai, Maharashtra 400021, India",
+  "source_url": "https://maps.google.com/?cid=11256484025795459495&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

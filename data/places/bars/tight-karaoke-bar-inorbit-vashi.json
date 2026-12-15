@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai / MMR",
   "neighborhood": "Vashi, Navi Mumbai",
-  "latitude": 19.0652,
-  "longitude": 72.9985,
+  "latitude": 19.065773,
+  "longitude": 73.000739,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Located inside Inorbit Mall complex with 24/7 security and parking.",
@@ -33,5 +33,9 @@
   "source": "curated_karaoke_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJL2MOaTHB5zsRfqH2mH6iHCQ",
+  "gmaps_address": "First Floor, Inorbit Mall, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+  "source_url": "https://maps.google.com/?cid=2602133349329183102&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

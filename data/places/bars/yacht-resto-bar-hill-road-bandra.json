@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Bandra West / Hill Road",
-  "latitude": 19.0552,
-  "longitude": 72.8302,
+  "latitude": 19.054897,
+  "longitude": 72.825516,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Situated right across Bandra Police Station. Extremely safe neighborhood spot.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJw66hUUDJ5zsRuawk1oUgKAU",
+  "gmaps_address": "29, Hill Rd, Bandra West, Mumbai, Maharashtra 400050, India",
+  "source_url": "https://maps.google.com/?cid=371582728453532857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

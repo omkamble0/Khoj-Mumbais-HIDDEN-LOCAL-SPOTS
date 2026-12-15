@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Matunga East / King's Circle",
-  "latitude": 19.0285,
-  "longitude": 72.8565,
+  "latitude": 19.026073,
+  "longitude": 72.854985,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Famous Parsi Irani establishment. Spotless, polite, and safe.",
@@ -31,5 +31,9 @@
   "source": "curated_super_local",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJE6l6eSjP5zsR9TEHXips91g",
+  "gmaps_address": "541, Dr Babasaheb Ambedkar Rd, Matunga East, Mumbai, Maharashtra 400019, India",
+  "source_url": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

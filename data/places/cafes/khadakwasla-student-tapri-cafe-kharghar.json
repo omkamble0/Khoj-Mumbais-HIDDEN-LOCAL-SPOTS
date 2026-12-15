@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Navi Mumbai / MMR",
   "neighborhood": "Kharghar / Sector 4",
-  "latitude": 19.0345,
-  "longitude": 73.0685,
+  "latitude": 19.033806,
+  "longitude": 73.063724,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Scenic open foothills location. Very safe, popular student crowd.",
@@ -31,5 +31,9 @@
   "source": "curated_student_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJ7QBIUnLD5zsREEPB6kniQE4",
+  "gmaps_address": "Shop no 16, Bhoomi Tower, near ITM Business School, Sector 4, Kharghar, Panvel, Maharashtra 410210, India",
+  "source_url": "https://maps.google.com/?cid=5638755540566885136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

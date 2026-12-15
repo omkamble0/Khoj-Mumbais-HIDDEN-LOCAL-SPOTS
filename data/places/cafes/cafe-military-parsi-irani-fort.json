@@ -33,5 +33,9 @@
   "approx_cost": "₹150–350 for two",
   "price_level": 1,
   "osm_verified": true,
-  "osm_name": "Cafe Military, Mupanna P Shetty Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400023, India"
+  "osm_name": "Cafe Military, Mupanna P Shetty Marg, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400023, India",
+  "gmaps_place_id": "ChIJG37VNsPR5zsR4hJRW-RYPuc",
+  "gmaps_address": "Alli Chambers, Nagindas Master Rd, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=16662853409125241570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

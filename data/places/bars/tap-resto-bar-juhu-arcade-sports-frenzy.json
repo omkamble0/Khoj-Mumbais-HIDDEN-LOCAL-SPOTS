@@ -8,8 +8,8 @@
   "spot_tier": "iconic",
   "city": "Mumbai",
   "neighborhood": "Juhu / Juhu Tara Road",
-  "latitude": 19.0985,
-  "longitude": 72.8268,
+  "latitude": 19.097794,
+  "longitude": 72.827004,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main road Juhu entertainment hub. Robust door security.",
@@ -31,5 +31,9 @@
   "source": "curated_chaotic",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJQ5EUnqHJ5zsRAQRLib3nc6Y",
+  "gmaps_address": "Juhu Tara Rd, opp. Juhu Beach, Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
+  "source_url": "https://maps.google.com/?cid=11994185033855992833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

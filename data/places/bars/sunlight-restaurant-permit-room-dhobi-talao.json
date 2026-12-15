@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Kalbadevi / Dhobi Talao",
-  "latitude": 18.9438,
-  "longitude": 72.8295,
+  "latitude": 18.944673,
+  "longitude": 72.829387,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Busy historic junction. Family-run vintage establishment.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJz3PX6yLO5zsRij_kOazvv30",
+  "gmaps_address": "537, Ravindra Apartments, Kalbadevi Rd, Dhobi Talao, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India",
+  "source_url": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

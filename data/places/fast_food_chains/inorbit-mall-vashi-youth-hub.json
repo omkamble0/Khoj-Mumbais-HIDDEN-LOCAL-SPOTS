@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Vashi / Sector 30A",
-  "latitude": 19.065435,
-  "longitude": 73.001248,
+  "latitude": 19.065799,
+  "longitude": 73.000949,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Right opposite Vashi railway station, very safe.",
@@ -84,5 +84,9 @@
     "parking": true
   },
   "osm_verified": true,
-  "osm_name": "Inorbit Mall, Vashi-Sanpada Link Road, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400705, India"
+  "osm_name": "Inorbit Mall, Vashi-Sanpada Link Road, Sanpada, Navi Mumbai, Thane Subdistrict, Thane, Maharashtra, 400705, India",
+  "gmaps_place_id": "ChIJtxn_7U7B5zsRuGHZkUDHSNI",
+  "gmaps_address": "Palm Beach Rd, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
+  "source_url": "https://maps.google.com/?cid=15152580026426810808&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

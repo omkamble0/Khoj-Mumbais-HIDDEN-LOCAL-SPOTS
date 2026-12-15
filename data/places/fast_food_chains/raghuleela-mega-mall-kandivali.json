@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Kandivali West / Poisar",
-  "latitude": 19.2078,
-  "longitude": 72.8365,
+  "latitude": 19.213384,
+  "longitude": 72.849118,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Adjacent to Kandivali railway station with heavy pedestrian footfall.",
@@ -63,5 +63,9 @@
       "floor": "Level 3 Food Court",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJh9Nb6yq35zsR9EMNKSYqt08",
+  "gmaps_address": "Shop Number 49, 1stfloor Shop, Raghuleela Mall, Kandivali, Jai Bhim Sanjay Nagar, Kandivali West, Mumbai, Maharashtra 400067, India",
+  "source_url": "https://maps.google.com/?cid=5744106193120216052&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

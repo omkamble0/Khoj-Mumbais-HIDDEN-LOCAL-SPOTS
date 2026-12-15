@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Alibaug / MMR",
   "neighborhood": "Thal Coast / Underi Island",
-  "latitude": 18.7182,
-  "longitude": 72.8275,
+  "latitude": 18.707064,
+  "longitude": 72.842165,
   "access_type": "trail_required",
   "safety_level": "medium",
   "safety_notes": "Rocky islet accessible only by local boat. Sturdy grip shoes needed.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJL4n4jAR56DsRG37U1iHGhsE",
+  "gmaps_address": "PR4R+RVF, Thal, Maharashtra, India",
+  "source_url": "https://maps.google.com/?cid=13945051144839790107&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

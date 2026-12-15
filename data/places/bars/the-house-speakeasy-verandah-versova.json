@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Versova / Aaram Nagar",
-  "latitude": 19.1365,
-  "longitude": 72.8142,
+  "latitude": 19.131977,
+  "longitude": 72.814535,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Enclosed leafy garden bungalow in artistic Aaram Nagar. Very peaceful.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJ8zaoRWS35zsRbBTalpFpSHQ",
+  "gmaps_address": "27/1, Harmehar Rd, Part 1, Aram Nagar Part 1, Aram Nagar, Versova, Andheri West, Mumbai, Maharashtra 400061, India",
+  "source_url": "https://maps.google.com/?cid=8379063180744856684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

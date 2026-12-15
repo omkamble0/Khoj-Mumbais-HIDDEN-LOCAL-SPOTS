@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Kalyan",
   "neighborhood": "Kalyan East / Netivali",
-  "latitude": 19.2255,
-  "longitude": 73.1362,
+  "latitude": 19.229726,
+  "longitude": 73.123468,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Kalyan-Shilphata arterial road with wide open grounds and multi-level parking.",
@@ -71,5 +71,9 @@
       "floor": "Level 2 Food Court",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJRdto-MWV5zsRmKNjGJjWkrA",
+  "gmaps_address": "Kalyan - Shilphata Rd, Netivali, Kalyan, Maharashtra 421306, India",
+  "source_url": "https://maps.google.com/?cid=12723467846007628696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

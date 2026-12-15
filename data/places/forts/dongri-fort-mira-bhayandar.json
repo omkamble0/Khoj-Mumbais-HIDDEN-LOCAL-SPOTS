@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai Region",
   "neighborhood": "Dongri / Uttan Coast",
-  "latitude": 19.2942,
-  "longitude": 72.7885,
+  "latitude": 19.310005,
+  "longitude": 72.792964,
   "access_type": "public",
   "safety_level": "medium",
   "safety_notes": "Gentle 15-minute stone stairway climb to the summit. Carry water.",
@@ -29,5 +29,9 @@
   "photo_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000&auto=format&fit=crop&q=80",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJm19z0_mt5zsReGpvaWZJLKc",
+  "gmaps_address": "8Q6V+254, Dongri, Uttan, Mira Bhayandar, Maharashtra 401106, India",
+  "source_url": "https://maps.google.com/?cid=12046083807513635448&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

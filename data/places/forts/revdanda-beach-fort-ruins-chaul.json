@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Alibaug / MMR",
   "neighborhood": "Revdanda / Chaul",
-  "latitude": 18.5524,
-  "longitude": 72.9238,
+  "latitude": 18.546776,
+  "longitude": 72.924651,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Coastal stone ramparts on open beach. Visit during daylight hours.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJu00n-KJv6DsRPKvf8E1Po7c",
+  "gmaps_address": "Agarkot, Maharashtra 402202, India",
+  "source_url": "https://maps.google.com/?cid=13232507326316915516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

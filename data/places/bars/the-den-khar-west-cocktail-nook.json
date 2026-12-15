@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Khar West / 14th Road",
-  "latitude": 19.0705,
-  "longitude": 72.8354,
+  "latitude": 19.066145,
+  "longitude": 72.833499,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Quiet residential bylane. Discreet entrance and mature clientele.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "moderate",
   "approx_cost": "₹₹ Paisa Vasool",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJU88zKBLJ5zsRjkxWjD3ZOKQ",
+  "gmaps_address": "Ground Floor, Prabhat Kunj, Rd Number 24, off Linking Road, Khar West, Mumbai, Maharashtra 400052, India",
+  "source_url": "https://maps.google.com/?cid=11833446879286676622&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

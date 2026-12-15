@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Goregaon East / WEH",
-  "latitude": 19.1605,
-  "longitude": 72.8558,
+  "latitude": 19.153792,
+  "longitude": 72.854324,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Landscaped corporate campus with pristine cleanliness and elite security.",
@@ -57,5 +57,9 @@
       "floor": "Central Courtyard",
       "timing": "10:30 AM – 10:30 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ_5aE_bS35zsRKCyR5heuqSE",
+  "gmaps_address": "Pahadi Village, Off. The Western Express Highway, Cama Industrial Estate, Goregaon(E), Mumbai, Maharashtra 400063, India",
+  "source_url": "https://maps.google.com/?cid=2425661291991477288&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

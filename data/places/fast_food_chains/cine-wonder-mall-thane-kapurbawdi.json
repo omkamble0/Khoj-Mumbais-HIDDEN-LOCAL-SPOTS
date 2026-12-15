@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Thane",
   "neighborhood": "Thane West / Kapurbawdi",
-  "latitude": 19.2185,
-  "longitude": 72.9845,
+  "latitude": 19.22124,
+  "longitude": 72.977244,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Busy junction near Majiwada bridge.",
@@ -50,5 +50,9 @@
       "floor": "Level 1",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJrT5GNVu55zsRaYrExxhD4ew",
+  "gmaps_address": "Cinemax Wonder Mall, Ghodbunder Rd, Kapurbawdi, Thane West, Thane, Maharashtra 400601, India",
+  "source_url": "https://maps.google.com/?cid=17068997836420713065&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

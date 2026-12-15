@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Jogeshwari West",
-  "latitude": 19.1412,
-  "longitude": 72.8398,
+  "latitude": 19.148698,
+  "longitude": 72.834039,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Main commercial street frontage along Near Behram Baug Road.",
@@ -31,5 +31,10 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJy3GrLKy35zsR1RnOrnoGvFk",
+  "gmaps_address": "1st Floor, near Om Heera Panna Mall, Anand Nagar, Oshiwara, Jogeshwari West, Mumbai, Maharashtra 400102, India",
+  "source_url": "https://maps.google.com/?cid=6466050288985709013&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true,
+  "verification_status": "closed_reported"
 }

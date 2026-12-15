@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Alibaug / MMR",
   "neighborhood": "Korlai Koliwada",
-  "latitude": 18.5367,
-  "longitude": 72.9031,
+  "latitude": 18.536323,
+  "longitude": 72.908137,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "380 stone steps climb to the headland. Wear sturdy walking shoes.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJ-S8IOYJv6DsRah6JxYiT9NI",
+  "gmaps_address": "Fort Lighthouse, Korlai, Maharashtra 402202, India",
+  "source_url": "https://maps.google.com/?cid=15200936857921199722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

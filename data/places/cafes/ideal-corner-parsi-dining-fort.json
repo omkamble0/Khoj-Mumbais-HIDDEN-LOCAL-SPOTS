@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Fort / Gunbow Street",
-  "latitude": 18.9348,
-  "longitude": 72.8351,
+  "latitude": 18.934963,
+  "longitude": 72.834243,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Well-lit culinary haven. Friendly Parsi hospitality.",
@@ -32,5 +32,9 @@
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
   "price_level": 1,
-  "osm_verified": true
+  "osm_verified": true,
+  "gmaps_place_id": "ChIJqWd7htvR5zsRKcsV-_GtbCA",
+  "gmaps_address": "Hornby View Building, 12/F/G, Rustom Sidhwa Marg, near Fort fire brigade, near post office, Borabazar Precinct, Fort, Mumbai, Maharashtra 400001, India",
+  "source_url": "https://maps.google.com/?cid=2336433561509677865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

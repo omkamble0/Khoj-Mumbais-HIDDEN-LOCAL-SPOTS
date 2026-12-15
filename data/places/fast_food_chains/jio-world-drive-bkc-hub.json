@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Bandra East / BKC",
-  "latitude": 19.0648,
-  "longitude": 72.8682,
+  "latitude": 19.053317,
+  "longitude": 72.850271,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Premier commercial district security, pedestrian boardwalk, and open pet-friendly courtyards.",
@@ -64,5 +64,9 @@
       "floor": "Ground Piazza",
       "timing": "8:00 AM – 12:00 AM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJ1U5ddubJ5zsRPdU7mZBv0Hs",
+  "gmaps_address": "MAKER MAXITY, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India",
+  "source_url": "https://maps.google.com/?cid=8921753528657761597&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

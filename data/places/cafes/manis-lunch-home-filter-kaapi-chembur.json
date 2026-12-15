@@ -31,5 +31,9 @@
   "source": "curated_budget_friendly",
   "budget_tier": "moderate",
   "approx_cost": "₹450–800 for two",
-  "price_level": 2
+  "price_level": 2,
+  "gmaps_place_id": "ChIJZSBRXtnO5zsR3Jj-qGxwt6A",
+  "gmaps_address": "Ground Floor, Garodia Market, DK Sandu Marg, near Sai Baba Mandir, opposite Savla Hospital, Chembur Gaothan, Chembur, Mumbai, Maharashtra 400071, India",
+  "source_url": "https://maps.google.com/?cid=11580848578800556252&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

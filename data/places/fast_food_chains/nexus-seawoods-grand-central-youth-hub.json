@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Seawoods / Navi Mumbai",
-  "latitude": 19.0204,
-  "longitude": 73.0187,
+  "latitude": 19.022196,
+  "longitude": 73.018042,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Direct escalator into Seawoods-Darave Harbour Line railway station.",
@@ -87,5 +87,9 @@
     "clean_washrooms": true,
     "metro_connected": true,
     "parking": true
-  }
+  },
+  "gmaps_place_id": "ChIJCazNXHHD5zsRR2QafX0e364",
+  "gmaps_address": "Nerul East, Sector 28, Seawoods, Navi Mumbai, Maharashtra 400706, India",
+  "source_url": "https://maps.google.com/?cid=12600823806724564039&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

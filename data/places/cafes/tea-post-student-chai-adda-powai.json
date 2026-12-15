@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
   "neighborhood": "Powai / Near IIT Main Gate",
-  "latitude": 19.1245,
-  "longitude": 72.9085,
+  "latitude": 19.138874,
+  "longitude": 72.898871,
   "access_type": "commercial",
   "safety_level": "high",
   "safety_notes": "Peaceful leafy campus neighborhood. Safe, well-lit, and relaxing.",
@@ -31,5 +31,9 @@
   "source": "curated_student_friendly",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹150–350 for two",
-  "price_level": 1
+  "price_level": 1,
+  "gmaps_place_id": "ChIJwf3MsGm55zsRGnuJJ86ktvE",
+  "gmaps_address": "Vihar Lake Rd, near The Residence Hotel, Aarey Milk Colony, Powai, Mumbai, Maharashtra 400087, India",
+  "source_url": "https://maps.google.com/?cid=17417289814235511578&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

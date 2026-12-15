@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Powai",
-  "latitude": 19.1278,
-  "longitude": 72.9056,
+  "latitude": 19.127266,
+  "longitude": 72.90485,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Lit lakeside jogging track. Observe crocs from safe walking deck.",
@@ -34,5 +34,6 @@
   "price_level": 0,
   "gmaps_verified": true,
   "gmaps_place_id": "ChIJK9I5-PvH5zsRZSoBRFQ6ck8",
-  "gmaps_address": "4WG3+WW5, Lake, IIT Area, Powai, Mumbai, Maharashtra 400076, India"
+  "gmaps_address": "4WG3+WW5, Lake, IIT Area, Powai, Mumbai, Maharashtra 400076, India",
+  "source_url": "https://maps.google.com/?cid=5724702209933912677&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
 }

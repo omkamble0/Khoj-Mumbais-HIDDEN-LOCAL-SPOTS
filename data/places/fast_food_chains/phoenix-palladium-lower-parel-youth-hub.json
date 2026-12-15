@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Lower Parel / Senapati Bapat Marg",
-  "latitude": 18.9954,
-  "longitude": 72.8242,
+  "latitude": 18.994459,
+  "longitude": 72.825031,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Heavy security, clean washrooms, expansive courtyard seating.",
@@ -99,5 +99,9 @@
     "clean_washrooms": true,
     "metro_connected": true,
     "parking": true
-  }
+  },
+  "gmaps_place_id": "ChIJG8VDYIzO5zsRqlIdGnKIkkY",
+  "gmaps_address": "462, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013, India",
+  "source_url": "https://maps.google.com/?cid=5085276952900489898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Palghar / MMR",
   "neighborhood": "Shirgaon Village",
-  "latitude": 19.7042,
-  "longitude": 72.7095,
+  "latitude": 19.696242,
+  "longitude": 72.713562,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Quiet historical fort surrounded by coconut orchards. Safe for exploring.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJz-a92WMd5zsRQ7ZWH1SxCgI",
+  "gmaps_address": "MPW7+FCV, Shirgaon, Maharashtra 401405, India",
+  "source_url": "https://maps.google.com/?cid=147124912704108099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

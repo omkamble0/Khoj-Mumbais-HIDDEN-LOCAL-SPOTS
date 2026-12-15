@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Mumbai",
   "neighborhood": "Thane West / Cadbury Junction",
-  "latitude": 19.1994,
-  "longitude": 72.9648,
+  "latitude": 19.202803,
+  "longitude": 72.96538,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Right off Cadbury Junction, easy auto access.",
@@ -76,5 +76,9 @@
     "plug_points": true,
     "clean_washrooms": true,
     "parking": true
-  }
+  },
+  "gmaps_place_id": "ChIJUzAXIhS55zsRFIucbhMhKc0",
+  "gmaps_address": "Eastern Express Hwy, Samata Nagar, Thane West, Thane, Maharashtra 400606, India",
+  "source_url": "https://maps.google.com/?cid=14783383619164211988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

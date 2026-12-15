@@ -8,8 +8,8 @@
   "spot_tier": "hidden_gem",
   "city": "Kalyan / MMR",
   "neighborhood": "Kalyan West / Ulhas River",
-  "latitude": 19.2435,
-  "longitude": 73.1238,
+  "latitude": 19.245372,
+  "longitude": 73.11861,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Historical stone ramparts overlooking Ulhas river. Safe family visit.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJqb6SmdiV5zsR390N-phoyVE",
+  "gmaps_address": "Eidgah Rd, Dudh Nakah, Kalyan, Maharashtra 421301, India",
+  "source_url": "https://maps.google.com/?cid=5893356593630535135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

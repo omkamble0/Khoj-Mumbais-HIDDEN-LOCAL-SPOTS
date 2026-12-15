@@ -11,8 +11,8 @@
   "price_level": 1,
   "city": "Navi Mumbai",
   "neighborhood": "CBD Belapur / Sector 11",
-  "latitude": 19.0182,
-  "longitude": 73.0415,
+  "latitude": 19.019055,
+  "longitude": 73.043255,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Central government & banking corporate park with active surveillance.",
@@ -64,5 +64,9 @@
       "floor": "Ground Floor Plaza",
       "timing": "11:00 AM – 11:00 PM"
     }
-  ]
+  ],
+  "gmaps_place_id": "ChIJg-jWL6rD5zsRNeLDUwqWFLY",
+  "gmaps_address": "Plot No.74, Food Plaza, L-12, Sector 11, CBD Belapur, Navi Mumbai, Maharashtra 400614, India",
+  "source_url": "https://maps.google.com/?cid=13120276585536283189&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }

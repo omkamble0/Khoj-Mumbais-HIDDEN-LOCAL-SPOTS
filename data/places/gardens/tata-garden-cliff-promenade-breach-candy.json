@@ -8,8 +8,8 @@
   "spot_tier": "underrated",
   "city": "Mumbai",
   "neighborhood": "Breach Candy / Warden Road",
-  "latitude": 18.9685,
-  "longitude": 72.8048,
+  "latitude": 18.966917,
+  "longitude": 72.803079,
   "access_type": "public",
   "safety_level": "high",
   "safety_notes": "Paved cliffside garden overlooking the rocky coast. Safe and well-maintained.",
@@ -31,5 +31,9 @@
   "source": "curated_underrated",
   "budget_tier": "free",
   "approx_cost": "Free",
-  "price_level": 0
+  "price_level": 0,
+  "gmaps_place_id": "ChIJjeUpbN_N5zsR7TSbQfHRU_E",
+  "gmaps_address": "XR83+Q68, Bhulabhai Desai Rd, Breach Candy, Cumballa Hill, Mumbai, Maharashtra 400026, India",
+  "source_url": "https://maps.google.com/?cid=17389473420325631213&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "gmaps_verified": true
 }
