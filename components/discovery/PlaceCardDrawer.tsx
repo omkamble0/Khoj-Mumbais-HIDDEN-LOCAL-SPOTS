@@ -140,7 +140,15 @@ export default function PlaceCardDrawer({
   const handleShare = async () => {
     if (!place) return;
     const cleanCity = place.city ? place.city.replace(/\s*\/\s*MMR(\s*Coast)?/i, '').trim() : 'Mumbai';
-    const mapsLink = `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
+    const mapsLink = place.google_maps_url
+      ? place.google_maps_url
+      : place.source_url &&
+        (place.source_url.startsWith('https://maps.google.com/') ||
+          place.source_url.startsWith('https://www.google.com/maps/'))
+      ? place.source_url
+      : place.gmaps_place_id
+      ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.name)}&query_place_id=${encodeURIComponent(place.gmaps_place_id)}`
+      : `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
     const shareData = {
       title: `${place.name} · KHOJ`,
       text: `Discover ${place.name} (${place.neighborhood ? place.neighborhood + ', ' : ''}${cleanCity}) on KHOJ: ${place.description}\n📍 Maps: ${mapsLink}`,

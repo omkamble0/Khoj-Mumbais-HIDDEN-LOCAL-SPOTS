@@ -63,6 +63,21 @@ def token_overlap(a_name, b_name):
     return len(wa & wb)
 
 
+def _urlopen_with_retry(req, max_retries=4):
+    delay = 1.0
+    for attempt in range(max_retries):
+        try:
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                time.sleep(0.25)
+                return json.loads(resp.read().decode('utf-8'))
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < max_retries - 1:
+                time.sleep(delay)
+                delay *= 2
+                continue
+            raise
+
+
 def fetch_place_by_id(place_id, api_key):
     url = f'https://places.googleapis.com/v1/places/{urllib.parse.quote(place_id)}'
     req = urllib.request.Request(
@@ -73,8 +88,7 @@ def fetch_place_by_id(place_id, api_key):
         },
         method='GET',
     )
-    with urllib.request.urlopen(req, timeout=10) as resp:
-        return json.loads(resp.read().decode('utf-8'))
+    return _urlopen_with_retry(req)
 
 
 def search_place_text(query_text, lat, lng, api_key):
@@ -97,10 +111,9 @@ def search_place_text(query_text, lat, lng, api_key):
         },
         method='POST',
     )
-    with urllib.request.urlopen(req, timeout=10) as resp:
-        data = json.loads(resp.read().decode('utf-8'))
-        places = data.get('places', [])
-        return places[0] if places else None
+    data = _urlopen_with_retry(req)
+    places = data.get('places', [])
+    return places[0] if places else None
 
 
 def verify_single_file(fpath, api_key, cache):
@@ -231,12 +244,12 @@ def main():
     counts = {'verified': 0, 'snapped': 0, 'closed': 0, 'not_found': 0, 'mismatch': 0, 'out_of_bounds': 0, 'error': 0, 'invalid': 0}
     highlights = []
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as executor:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=1) as executor:
         futures = [executor.submit(verify_single_file, fp, api_key, cache) for fp in files]
         for fut in concurrent.futures.as_completed(futures):
             status, name, detail = fut.result()
             counts[status] = counts.get(status, 0) + 1
-            if status in ('snapped', 'closed', 'mismatch', 'out_of_bounds', 'error'):
+            if status in ('snapped', 'closed', 'mismatch', 'out_of_bounds', 'error', 'not_found'):
                 highlights.append(f'[{status.upper()}] {name}: {detail}')
 
     with open(CACHE_FILE, 'w', encoding='utf-8') as f:
