@@ -110,6 +110,8 @@ export type TransitFilterMode =
   | 'metro_3'
   | 'metro_navi';
 
+export type IntentMode = 'all' | 'date' | 'solo' | 'friends' | 'sunset' | 'free' | 'ac_wifi';
+
 export interface FilterState {
   category: PlaceCategory;
   spotTier: SpotTier;
@@ -120,6 +122,7 @@ export interface FilterState {
   transitAccess?: TransitAccessFilter;
   transitLine?: TransitFilterMode;
   sortBy?: 'recommended' | 'nearest' | 'hidden';
+  intent?: IntentMode;
 }
 
 export interface PlaceReportPayload {

@@ -10,6 +10,7 @@ import ReportModal from '@/components/discovery/ReportModal';
 import SavedPlacesDrawer from '@/components/discovery/SavedPlacesDrawer';
 import RastaRouletteModal from '@/components/discovery/RastaRouletteModal';
 import SmartCommuteModal from '@/components/transit/SmartCommuteModal';
+import MiniTrailsModal from '@/components/discovery/MiniTrailsModal';
 import { Place, FilterState } from '@/lib/types';
 import { calculateDistanceMeters, computeCompositeScore } from '@/lib/scoring';
 import {
@@ -87,6 +88,7 @@ export default function HomePage() {
   const [isSmartCommuteModalOpen, setIsSmartCommuteModalOpen] = useState(false);
   const [isSavedDrawerOpen, setIsSavedDrawerOpen] = useState(false);
   const [isRouletteOpen, setIsRouletteOpen] = useState(false);
+  const [isTrailsOpen, setIsTrailsOpen] = useState(false);
   const [savedPlaceIds, setSavedPlaceIds] = useState<string[]>([]);
 
   const [filters, setFilters] = useState<FilterState>({
@@ -99,6 +101,7 @@ export default function HomePage() {
     transitAccess: 'all',
     transitLine: 'all',
     sortBy: 'recommended',
+    intent: 'all',
   });
 
   // Load master places dataset & saved favorites once on mount
@@ -241,6 +244,39 @@ export default function HomePage() {
           return false;
         }
 
+        // 1-Tap Intent / Mood Mode filter
+        if (filters.intent && filters.intent !== 'all') {
+          const tags = place.vibe_tags || [];
+          if (filters.intent === 'date') {
+            const isDate =
+              tags.some((t) => ['date-spot', 'romantic', 'candlelit', 'rooftop', 'courtyard'].includes(t)) ||
+              (place.category === 'cafes' && place.vibe_score >= 0.85 && place.crowd_level <= 3);
+            if (!isDate) return false;
+          } else if (filters.intent === 'solo') {
+            const isSolo =
+              tags.some((t) => ['solo-friendly', 'peaceful', 'quiet-corner', 'reading', 'quiet-walk'].includes(t)) ||
+              (['books', 'gardens', 'nature_trails'].includes(place.category) && place.crowd_level <= 2);
+            if (!isSolo) return false;
+          } else if (filters.intent === 'friends') {
+            const isFriends =
+              tags.some((t) => ['friends-hangout', 'retro-dive', 'craft-beer', 'street-culture', 'chilling'].includes(t)) ||
+              ['bars', 'local_fast_food', 'fast_food_chains'].includes(place.category);
+            if (!isFriends) return false;
+          } else if (filters.intent === 'sunset') {
+            const isSunset =
+              tags.some((t) => ['sunset', 'sea-breeze', 'viewpoint', 'sea-link'].includes(t)) ||
+              ['viewpoints', 'waterfront'].includes(place.category);
+            if (!isSunset) return false;
+          } else if (filters.intent === 'free') {
+            if (place.budget_tier !== 'free') return false;
+          } else if (filters.intent === 'ac_wifi') {
+            const hasComfort =
+              Boolean(place.amenities?.heavy_ac || place.amenities?.free_wifi) ||
+              tags.some((t) => ['ac-sanctuary', 'wifi', 'bookstore'].includes(t));
+            if (!hasComfort) return false;
+          }
+        }
+
         // Instant text & brand query search (supports 'mcd', 'bk', 'kfc', 'subway', 'dominos', 'mall')
         if (query) {
           const mName = place.name.toLowerCase().includes(query);
@@ -347,6 +383,7 @@ export default function HomePage() {
           setIsSavedDrawerOpen(true);
         }}
         onOpenRoulette={() => setIsRouletteOpen(true)}
+        onOpenTrails={() => setIsTrailsOpen(true)}
         filters={filters}
         onFilterChange={handleFilterChange}
         showPlacesOverlay={showPlacesOverlay}
@@ -484,6 +521,17 @@ export default function HomePage() {
           setSelectedPlace(plan.destinationPlace);
           setSelectedTransitStation(plan.destinationStation);
           setShowTransitOverlay(true);
+          setViewMode('map');
+        }}
+      />
+
+      {/* 8. Curated 2-Hour Mini Trails Modal */}
+      <MiniTrailsModal
+        isOpen={isTrailsOpen}
+        onClose={() => setIsTrailsOpen(false)}
+        allPlaces={allPlaces}
+        onSelectPlace={(p) => {
+          setSelectedPlace(p);
           setViewMode('map');
         }}
       />

@@ -1,0 +1,42 @@
+{
+  "id": "osm-way-352942174",
+  "slug": "hitika-s-cafe-mumbai-352942174",
+  "name": "hitika's cafe",
+  "short_name": "hitika's cafe",
+  "category": "cafes",
+  "subcategory": "cafe",
+  "spot_tier": "underrated",
+  "city": "Mumbai",
+  "neighborhood": "Mumbai",
+  "latitude": 19.161831,
+  "longitude": 72.847543,
+  "access_type": "commercial",
+  "safety_level": "high",
+  "safety_notes": "OpenStreetMap community POI. Verify local timings and surroundings before late-night visits.",
+  "hiddenness_score": 0.72,
+  "vibe_score": 0.82,
+  "safety_score": 0.88,
+  "accessibility_score": 0.85,
+  "crowd_level": 2,
+  "best_time_to_visit": "Morning coffee or quiet afternoon hangouts (Hours: 24/7)",
+  "description": "hitika's cafe in Mumbai. Known for burger. Community-mapped Mumbai/MMR spot via OpenStreetMap.",
+  "vibe_tags": [
+    "solo-friendly",
+    "coffee",
+    "chilling",
+    "date-spot",
+    "wifi"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1000&auto=format&fit=crop&q=80",
+  "source": "openstreetmap",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹300–700 for two",
+  "price_level": 1,
+  "osm_id": 352942174,
+  "osm_type": "way",
+  "source_url": "https://www.openstreetmap.org/way/352942174",
+  "verification_status": "candidate_unverified",
+  "amenities": {
+    "free_wifi": true
+  }
+}

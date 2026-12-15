@@ -9,6 +9,7 @@ import {
   BudgetTier,
   TransitAccessFilter,
   TransitFilterMode,
+  IntentMode,
 } from '@/lib/types';
 import {
   Compass,
@@ -63,6 +64,15 @@ interface CategoryConfig {
   border: string;
   vibe: string;
 }
+
+const INTENT_CHIPS: { id: IntentMode; label: string; emoji: string; activeClass: string }[] = [
+  { id: 'date', label: 'Date Spot', emoji: '💘', activeClass: 'bg-rose-600 text-white border-sumi' },
+  { id: 'solo', label: 'Solo Peace', emoji: '🧘', activeClass: 'bg-teal-700 text-white border-sumi' },
+  { id: 'friends', label: 'Friends', emoji: '🍻', activeClass: 'bg-amber-400 text-sumi border-sumi' },
+  { id: 'sunset', label: 'Sunset', emoji: '🌅', activeClass: 'bg-orange-600 text-white border-sumi' },
+  { id: 'free', label: '₹0 Free', emoji: '🌿', activeClass: 'bg-emerald-600 text-white border-sumi' },
+  { id: 'ac_wifi', label: 'AC / Wi-Fi', emoji: '❄️', activeClass: 'bg-sky-600 text-white border-sumi' },
+];
 
 const CATEGORIES: CategoryConfig[] = [
   {
@@ -461,9 +471,10 @@ export default function FilterBar({
     (filters.radiusKm !== 120 ? 1 : 0) +
     (filters.sortBy && filters.sortBy !== 'recommended' ? 1 : 0);
   const queryActiveCount = filters.searchQuery ? 1 : 0;
+  const intentActiveCount = filters.intent && filters.intent !== 'all' ? 1 : 0;
 
-  // Active secondary filters configured via the Filter Studio (transit, budget, tier, radius, brand/query)
-  const activeSecondaryCount = transitActiveCount + budgetActiveCount + radiusActiveCount + queryActiveCount;
+  // Active secondary filters configured via the Filter Studio (transit, budget, tier, radius, brand/query, intent)
+  const activeSecondaryCount = transitActiveCount + budgetActiveCount + radiusActiveCount + queryActiveCount + intentActiveCount;
 
   // Monitor scroll position for edge fade indicators & arrows
   const checkScroll = useCallback(() => {
@@ -518,6 +529,7 @@ export default function FilterBar({
       transitLine: 'all',
       searchQuery: '',
       sortBy: 'recommended',
+      intent: 'all',
     });
   };
 
@@ -671,6 +683,33 @@ export default function FilterBar({
             </span>
           )}
         </button>
+      </div>
+
+      {/* ─────────────────────────────────────────────────────────────
+          1a. 1-TAP INTENT MODES (Who + Mood: Date, Solo, Friends, Sunset)
+          ───────────────────────────────────────────────────────────── */}
+      <div className="flex items-center gap-1.5 overflow-x-auto sliding-bar pt-1 pb-0.5 px-0.5 select-none">
+        <span className="text-[9px] font-mono font-black uppercase text-sumi/60 flex-shrink-0 pr-1 border-r border-sumi/20">
+          MOOD:
+        </span>
+        {INTENT_CHIPS.map((chip) => {
+          const isActive = filters.intent === chip.id;
+          return (
+            <button
+              key={chip.id}
+              type="button"
+              onClick={() => onChange({ intent: isActive ? 'all' : chip.id })}
+              className={`flex items-center gap-1 px-2.5 py-0.5 rounded-lg border text-[11px] font-mono font-bold whitespace-nowrap transition-all flex-shrink-0 active:scale-95 ${
+                isActive
+                  ? `${chip.activeClass} shadow-xs font-black`
+                  : 'bg-white/85 hover:bg-white text-sumi border-sumi/25 hover:border-sumi'
+              }`}
+            >
+              <span>{chip.emoji}</span>
+              <span>{chip.label}</span>
+            </button>
+          );
+        })}
       </div>
 
       {/* ─────────────────────────────────────────────────────────────
@@ -837,6 +876,24 @@ export default function FilterBar({
                   onClick={() => onChange({ sortBy: 'recommended' })}
                   className="w-4 h-4 rounded-full bg-sky-200 hover:bg-vermilion hover:text-white text-sky-900 flex items-center justify-center transition-colors ml-0.5"
                   title="Reset sort order"
+                >
+                  <X className="w-2.5 h-2.5" />
+                </button>
+              </span>
+            )}
+
+            {/* Active Intent Mood */}
+            {filters.intent && filters.intent !== 'all' && (
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-rose-100 border-2 border-rose-500/70 text-rose-950 text-xs font-mono font-bold flex-shrink-0 shadow-2xs">
+                <span>
+                  {INTENT_CHIPS.find((c) => c.id === filters.intent)?.emoji}{' '}
+                  {INTENT_CHIPS.find((c) => c.id === filters.intent)?.label}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => onChange({ intent: 'all' })}
+                  className="w-4 h-4 rounded-full bg-rose-200 hover:bg-vermilion hover:text-white text-rose-900 flex items-center justify-center transition-colors ml-0.5"
+                  title="Clear mood filter"
                 >
                   <X className="w-2.5 h-2.5" />
                 </button>

@@ -21,6 +21,7 @@ interface HeaderProps {
   savedCount: number;
   onOpenSaved: () => void;
   onOpenRoulette: () => void;
+  onOpenTrails?: () => void;
   filters?: FilterState;
   onFilterChange?: (updated: Partial<FilterState>) => void;
   showPlacesOverlay?: boolean;
@@ -42,6 +43,7 @@ export default function Header({
   savedCount,
   onOpenSaved,
   onOpenRoulette,
+  onOpenTrails,
   filters,
   onFilterChange,
   showPlacesOverlay,
@@ -128,7 +130,7 @@ export default function Header({
                   type="text"
                   value={localQuery}
                   onChange={(e) => setLocalQuery(e.target.value)}
-                  placeholder="Search 464 spots, ruins, cafes..."
+                  placeholder="Search 2,075+ spots, moods, cafes..."
                   className="w-full pl-8 pr-8 py-1 text-sm sm:text-xs font-sans font-medium bg-white hover:bg-white focus:bg-white rounded-xl border-2 border-sumi focus:outline-none shadow-2xs focus:shadow-riso-red text-sumi placeholder-slate-400 transition-all truncate"
                 />
                 {localQuery && (
@@ -258,6 +260,19 @@ export default function Header({
               <span className="sm:hidden">TRANSIT</span>
             </button>
           </div>
+
+          {/* Curated 2-Hour Mini Trails Button */}
+          {onOpenTrails && (
+            <button
+              type="button"
+              onClick={onOpenTrails}
+              className="flex items-center gap-1 px-2.5 py-1 rounded-xl border-2 border-sumi bg-amber-100 hover:bg-amber-200 text-sumi text-xs font-mono font-black shadow-2xs flex-shrink-0 active:scale-95 transition-all"
+              title="Open 2-Hour Mumbai Mini Trails"
+            >
+              <Compass className="w-3.5 h-3.5 text-vermilion" />
+              <span>TRAILS</span>
+            </button>
+          )}
 
           {/* Vertical Divider */}
           {filters && onFilterChange && (

@@ -1,0 +1,42 @@
+{
+  "id": "osm-node-11587668954",
+  "slug": "my-little-tea-pot-mumbai-11587668954",
+  "name": "My Little Tea Pot",
+  "short_name": "My Little Tea Pot",
+  "category": "cafes",
+  "subcategory": "cafe",
+  "spot_tier": "underrated",
+  "city": "Mumbai",
+  "neighborhood": "Mumbai",
+  "latitude": 19.078116,
+  "longitude": 72.867165,
+  "access_type": "commercial",
+  "safety_level": "high",
+  "safety_notes": "OpenStreetMap community POI. Verify local timings and surroundings before late-night visits.",
+  "hiddenness_score": 0.72,
+  "vibe_score": 0.82,
+  "safety_score": 0.88,
+  "accessibility_score": 0.85,
+  "crowd_level": 2,
+  "best_time_to_visit": "Morning coffee or quiet afternoon hangouts (Hours: Mo-Su 09:00-21:00)",
+  "description": "My Little Tea Pot in Mumbai. Known for coffee_shop. Community-mapped Mumbai/MMR spot via OpenStreetMap.",
+  "vibe_tags": [
+    "solo-friendly",
+    "coffee",
+    "chilling",
+    "date-spot",
+    "wifi"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1000&auto=format&fit=crop&q=80",
+  "source": "openstreetmap",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹300–700 for two",
+  "price_level": 1,
+  "osm_id": 11587668954,
+  "osm_type": "node",
+  "source_url": "https://www.openstreetmap.org/node/11587668954",
+  "verification_status": "candidate_unverified",
+  "amenities": {
+    "free_wifi": true
+  }
+}

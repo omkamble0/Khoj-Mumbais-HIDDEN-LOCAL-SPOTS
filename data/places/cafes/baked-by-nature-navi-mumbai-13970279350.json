@@ -1,0 +1,42 @@
+{
+  "id": "osm-node-13970279350",
+  "slug": "baked-by-nature-navi-mumbai-13970279350",
+  "name": "Baked by Nature",
+  "short_name": "Baked by Nature",
+  "category": "cafes",
+  "subcategory": "cafe",
+  "spot_tier": "underrated",
+  "city": "Navi Mumbai",
+  "neighborhood": "Navi Mumbai",
+  "latitude": 19.007609,
+  "longitude": 73.03554,
+  "access_type": "commercial",
+  "safety_level": "high",
+  "safety_notes": "OpenStreetMap community POI. Verify local timings and surroundings before late-night visits.",
+  "hiddenness_score": 0.72,
+  "vibe_score": 0.82,
+  "safety_score": 0.88,
+  "accessibility_score": 0.85,
+  "crowd_level": 2,
+  "best_time_to_visit": "Morning coffee or quiet afternoon hangouts (Hours: 24/7)",
+  "description": "Baked by Nature in Navi Mumbai. Community-mapped Mumbai/MMR spot via OpenStreetMap.",
+  "vibe_tags": [
+    "solo-friendly",
+    "coffee",
+    "chilling",
+    "date-spot",
+    "outdoor-seating"
+  ],
+  "photo_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1000&auto=format&fit=crop&q=80",
+  "source": "openstreetmap",
+  "budget_tier": "pocket_friendly",
+  "approx_cost": "₹300–700 for two",
+  "price_level": 1,
+  "osm_id": 13970279350,
+  "osm_type": "node",
+  "source_url": "https://www.openstreetmap.org/node/13970279350",
+  "verification_status": "candidate_unverified",
+  "amenities": {
+    "heavy_ac": true
+  }
+}

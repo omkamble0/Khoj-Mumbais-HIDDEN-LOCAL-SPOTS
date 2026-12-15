@@ -478,6 +478,40 @@ export default function PlaceCardDrawer({
             </div>
           )}
 
+          {/* Street Truth Chips (Honest sitting, vibe & comfort signals) */}
+          <div className="flex flex-wrap gap-1.5">
+            {place.budget_tier === 'free' && (
+              <span className="px-2.5 py-1 rounded-lg bg-emerald-100 text-emerald-900 border border-emerald-300 text-[11px] font-mono font-bold">
+                🌿 Free Public Sit · No Order Pressure
+              </span>
+            )}
+            {place.crowd_level <= 2 && (
+              <span className="px-2.5 py-1 rounded-lg bg-teal-100 text-teal-900 border border-teal-300 text-[11px] font-mono font-bold">
+                🧘 Quiet Solo-Friendly
+              </span>
+            )}
+            {place.vibe_tags?.some((t) => ['date-spot', 'romantic', 'candlelit'].includes(t)) && (
+              <span className="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-900 border border-rose-300 text-[11px] font-mono font-bold">
+                💘 Date-Friendly
+              </span>
+            )}
+            {place.vibe_tags?.some((t) => ['friends-hangout', 'retro-dive', 'craft-beer'].includes(t)) && (
+              <span className="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 border border-amber-300 text-[11px] font-mono font-bold">
+                🍻 Group / Friends Vibe
+              </span>
+            )}
+            {(place.amenities?.heavy_ac || place.vibe_tags?.includes('ac-sanctuary')) && (
+              <span className="px-2.5 py-1 rounded-lg bg-sky-100 text-sky-900 border border-sky-300 text-[11px] font-mono font-bold">
+                ❄️ Air-Conditioned
+              </span>
+            )}
+            {(place.amenities?.free_wifi || place.vibe_tags?.includes('wifi')) && (
+              <span className="px-2.5 py-1 rounded-lg bg-indigo-100 text-indigo-900 border border-indigo-300 text-[11px] font-mono font-bold">
+                📶 Free Wi-Fi
+              </span>
+            )}
+          </div>
+
           {/* Live Vibe Radar Active Window Callout */}
           {peakInfo.isPeaking && (
             <div className="bg-emerald-50 border-2 border-emerald-500/50 rounded-2xl p-3.5 flex items-center gap-3 text-emerald-950 shadow-riso-sm">
