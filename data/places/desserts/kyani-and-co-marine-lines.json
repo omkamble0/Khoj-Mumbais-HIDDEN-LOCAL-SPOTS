@@ -3,7 +3,7 @@
   "slug": "kyani-and-co-marine-lines",
   "name": "Kyani & Co.",
   "short_name": "Kyani & Co.",
-  "category": "cafes",
+  "category": "desserts",
   "subcategory": "1904 Historic Irani Tea House",
   "spot_tier": "iconic",
   "city": "Mumbai",
@@ -21,11 +21,13 @@
   "best_time_to_visit": "Early morning (7:00 AM - 9:00 AM) with newspapers",
   "description": "Mumbai's oldest surviving Irani café founded in 1904, complete with checkered tablecloths, bentwood chairs, glass biscuit jars, and soothing bun maska with Irani chai.",
   "vibe_tags": [
-    "vintage-cafe",
-    "irani-chai",
     "bun-maska",
+    "cosy",
+    "desserts",
     "heritage",
-    "nostalgia"
+    "irani-chai",
+    "nostalgia",
+    "vintage-cafe"
   ],
   "photo_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1000&auto=format&fit=crop&q=80",
   "source": "curated_cafes",

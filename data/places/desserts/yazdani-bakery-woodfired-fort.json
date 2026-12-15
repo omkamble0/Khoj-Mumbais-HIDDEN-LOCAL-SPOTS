@@ -3,7 +3,7 @@
   "slug": "yazdani-bakery-woodfired-fort",
   "name": "Yazdani Bakery",
   "short_name": "Yazdani Bakery",
-  "category": "cafes",
+  "category": "desserts",
   "subcategory": "1953 Wood-Fired Oven Heritage Bakery",
   "spot_tier": "hidden_gem",
   "city": "Mumbai",
@@ -21,11 +21,13 @@
   "best_time_to_visit": "Early morning (7:30 AM - 9:30 AM) when oven loaves emerge hot",
   "description": "Operating since 1953 in the banking heart of Fort, this Iranian wood-fired bakery serves steaming chai with crisp, crunchy brun maska and apple pie amidst vintage wall posters.",
   "vibe_tags": [
-    "woodfired-bakery",
     "brun-maska",
+    "cosy",
+    "desserts",
     "fort-lanes",
     "heritage",
-    "vintage"
+    "vintage",
+    "woodfired-bakery"
   ],
   "photo_url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&auto=format&fit=crop&q=80",
   "source": "curated_cafes",

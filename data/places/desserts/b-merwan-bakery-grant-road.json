@@ -3,7 +3,7 @@
   "slug": "b-merwan-bakery-grant-road",
   "name": "B. Merwan & Co.",
   "short_name": "B. Merwan Bakery",
-  "category": "cafes",
+  "category": "desserts",
   "subcategory": "1914 Legendary Mawa Cake & Tea Room",
   "spot_tier": "underrated",
   "city": "Mumbai",
@@ -22,10 +22,12 @@
   "description": "Operating since 1914 with bentwood chairs, marble table tops, and vintage mirrors, this Irani tea room is revered for its mawa cakes and chai steeped in century-old nostalgia.",
   "vibe_tags": [
     "1914-bakery",
-    "mawa-cakes",
+    "cosy",
+    "desserts",
+    "grant-road",
     "irani-chai",
-    "vintage-nostalgia",
-    "grant-road"
+    "mawa-cakes",
+    "vintage-nostalgia"
   ],
   "photo_url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&auto=format&fit=crop&q=80",
   "source": "curated_underrated",

@@ -3,7 +3,7 @@
   "slug": "zubby-cake-and-cafe-shop-mumbai-1454369846",
   "name": "Zubby Cake and Cafe Shop",
   "short_name": "Zubby Cake and Cafe Shop",
-  "category": "cafes",
+  "category": "desserts",
   "subcategory": "cafe",
   "spot_tier": "underrated",
   "city": "mumbai",
@@ -21,12 +21,14 @@
   "best_time_to_visit": "Morning coffee or quiet afternoon hangouts (Hours: Mo-Su 08:00-22:00)",
   "description": "Zubby Cake and Cafe Shop in mumbai. Known for burger, sandwich, ice_cream, coffee_shop, tea, cake. Community-mapped Mumbai/MMR spot via OpenStreetMap.",
   "vibe_tags": [
-    "solo-friendly",
-    "coffee",
     "chilling",
+    "coffee",
+    "cosy",
     "date-spot",
-    "wifi",
-    "outdoor-seating"
+    "desserts",
+    "outdoor-seating",
+    "solo-friendly",
+    "wifi"
   ],
   "photo_url": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1000&auto=format&fit=crop&q=80",
   "source": "openstreetmap",
