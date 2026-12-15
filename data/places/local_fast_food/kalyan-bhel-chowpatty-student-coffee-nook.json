@@ -31,5 +31,6 @@
   "source": "curated_student_friendly",
   "budget_tier": "moderate",
   "approx_cost": "₹450–800 for two",
-  "price_level": 2
+  "price_level": 2,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.9542,72.8155"
 }

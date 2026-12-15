@@ -33,5 +33,6 @@
   "osm_id": 12578145964,
   "osm_type": "node",
   "source_url": "https://www.openstreetmap.org/node/12578145964",
-  "verification_status": "candidate_unverified"
+  "verification_status": "candidate_unverified",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.470387,72.798691"
 }

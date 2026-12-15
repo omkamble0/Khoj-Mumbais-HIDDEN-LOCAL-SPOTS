@@ -170,17 +170,19 @@ export default function PlaceCardDrawer({
     ? `https://www.google.com/maps/dir/?api=1&destination=${place.latitude},${place.longitude}&destination_place_id=${encodeURIComponent(place.gmaps_place_id)}`
     : `https://www.google.com/maps/dir/?api=1&destination=${place.latitude},${place.longitude}`;
 
-  // Landmark card link prefers official verified googleMapsUri, then Place ID, then clean name+neighborhood search
+  // Landmark card link prefers stored google_maps_url, then official googleMapsUri, then Place ID, then exact GPS pin
   const hasOfficialGmapsUrl = Boolean(
     place.source_url &&
       (place.source_url.startsWith('https://maps.google.com/') ||
         place.source_url.startsWith('https://www.google.com/maps/'))
   );
-  const googleMapsPlaceUrl = hasOfficialGmapsUrl
+  const googleMapsPlaceUrl = place.google_maps_url
+    ? place.google_maps_url
+    : hasOfficialGmapsUrl
     ? place.source_url!
     : place.gmaps_place_id
     ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleanSearchTarget)}&query_place_id=${encodeURIComponent(place.gmaps_place_id)}`
-    : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(cleanSearchTarget)}`;
+    : `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
 
   const { window: currentVibeWindow } = getCurrentVibeWindow();
   const peakInfo = checkIsPlacePeakingNow(place, currentVibeWindow);

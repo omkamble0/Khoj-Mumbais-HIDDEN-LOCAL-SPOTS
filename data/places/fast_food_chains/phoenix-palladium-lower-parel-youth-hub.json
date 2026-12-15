@@ -103,5 +103,6 @@
   "gmaps_place_id": "ChIJG8VDYIzO5zsRqlIdGnKIkkY",
   "gmaps_address": "462, Senapati Bapat Marg, Lower Parel, Mumbai, Maharashtra 400013, India",
   "source_url": "https://maps.google.com/?cid=5085276952900489898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-  "gmaps_verified": true
+  "gmaps_verified": true,
+  "google_maps_url": "https://maps.google.com/?cid=5085276952900489898&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 }

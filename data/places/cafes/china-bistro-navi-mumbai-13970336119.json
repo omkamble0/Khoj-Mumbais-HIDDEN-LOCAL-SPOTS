@@ -37,5 +37,6 @@
   "verification_status": "candidate_unverified",
   "amenities": {
     "heavy_ac": true
-  }
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.010074,73.037088"
 }

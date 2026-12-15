@@ -34,5 +34,6 @@
   "price_level": 2,
   "osm_id": 5780857254,
   "osm_type": "node",
-  "source_url": "https://www.openstreetmap.org/node/5780857254"
+  "source_url": "https://www.openstreetmap.org/node/5780857254",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.05525,72.824863"
 }

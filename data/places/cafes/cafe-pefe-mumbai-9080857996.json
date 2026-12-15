@@ -40,5 +40,6 @@
   "amenities": {
     "heavy_ac": true,
     "free_wifi": true
-  }
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.14119,72.82735"
 }

@@ -39,5 +39,6 @@
   "verification_status": "candidate_unverified",
   "amenities": {
     "free_wifi": true
-  }
+  },
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.96367,72.807923"
 }

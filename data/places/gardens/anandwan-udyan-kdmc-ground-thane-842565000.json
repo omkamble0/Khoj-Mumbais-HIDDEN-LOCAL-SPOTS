@@ -35,5 +35,6 @@
   "osm_id": 842565000,
   "osm_type": "way",
   "source_url": "https://www.openstreetmap.org/way/842565000",
-  "verification_status": "candidate_unverified"
+  "verification_status": "candidate_unverified",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.245821,73.137929"
 }

@@ -31,5 +31,6 @@
   "source": "curated_desserts",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹250–450 for two",
-  "price_level": 1
+  "price_level": 1,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=18.9541,72.8152"
 }

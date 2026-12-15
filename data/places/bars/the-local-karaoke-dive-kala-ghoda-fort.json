@@ -38,5 +38,6 @@
   "gmaps_address": "111/A, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
   "source_url": "https://maps.google.com/?cid=2170489927052448016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "gmaps_verified": true,
-  "verification_status": "closed_reported"
+  "verification_status": "closed_reported",
+  "google_maps_url": "https://maps.google.com/?cid=2170489927052448016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 }

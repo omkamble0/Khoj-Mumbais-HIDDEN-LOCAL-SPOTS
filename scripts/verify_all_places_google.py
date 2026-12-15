@@ -181,6 +181,10 @@ def verify_single_file(fpath, api_key, cache):
         changed = True
     if g_uri and place.get('source_url') != g_uri:
         place['source_url'] = g_uri
+        place['google_maps_url'] = g_uri
+        changed = True
+    elif g_uri and place.get('google_maps_url') != g_uri:
+        place['google_maps_url'] = g_uri
         changed = True
     if not place.get('gmaps_verified'):
         place['gmaps_verified'] = True

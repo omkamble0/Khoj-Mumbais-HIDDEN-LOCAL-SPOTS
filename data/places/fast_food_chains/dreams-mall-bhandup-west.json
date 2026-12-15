@@ -53,5 +53,6 @@
   "gmaps_place_id": "ChIJ0dMpejK55zsRRyEs6LCnBQM",
   "gmaps_address": "Bhandup, Bhandup West, Mumbai, Maharashtra 400078, India",
   "source_url": "https://maps.google.com/?cid=217764535248625991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-  "gmaps_verified": true
+  "gmaps_verified": true,
+  "google_maps_url": "https://maps.google.com/?cid=217764535248625991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
 }

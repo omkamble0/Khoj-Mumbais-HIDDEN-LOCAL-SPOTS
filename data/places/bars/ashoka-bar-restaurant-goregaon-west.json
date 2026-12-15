@@ -31,5 +31,6 @@
   "source": "curated_budget_bars",
   "budget_tier": "pocket_friendly",
   "approx_cost": "₹ Pocket Friendly",
-  "price_level": 1
+  "price_level": 1,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=19.1625,72.8428"
 }

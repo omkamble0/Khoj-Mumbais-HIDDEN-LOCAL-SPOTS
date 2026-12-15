@@ -95,6 +95,7 @@ export interface Place {
   gmaps_verified?: boolean;
   gmaps_place_id?: string;
   gmaps_address?: string;
+  google_maps_url?: string;
 }
 
 export type TransitAccessFilter = 'all' | 'near_metro' | 'near_railway' | 'walkable_transit';
