@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react';
 import { Place, FilterState } from '@/lib/types';
-import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
+import { formatDistance, getPlacePhotoUrl } from '@/lib/scoring';
+import { getCategoryFallbackPhoto } from '@/lib/categoryPhotos';
 import { ArrowUpRight, ChevronLeft, ChevronRight, Zap, List, LayoutGrid, MapPin } from 'lucide-react';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow } from '@/lib/vibeRadar';
 
@@ -199,10 +200,10 @@ export default function ZineLookbook({
                 {/* Left Thumbnail */}
                 <div className="w-18 h-18 sm:w-20 sm:h-20 rounded-xl overflow-hidden border-2 border-sumi flex-shrink-0 bg-sumi-900 relative">
                   <img
-                    src={getOptimizedImageUrl(place.photo_url, 240)}
+                    src={getPlacePhotoUrl(place, 240)}
                     alt={place.name}
                     loading="lazy"
-                    onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}
+                    onError={(e) => { (e.target as HTMLImageElement).src = getCategoryFallbackPhoto(place.category, 240); }}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform"
                   />
                   <span className="absolute bottom-1 left-1 px-1 py-0.2 rounded text-[8px] font-mono font-bold bg-sumi/90 text-wabi uppercase">
@@ -265,10 +266,10 @@ export default function ZineLookbook({
                 {/* Photo Header */}
                 <div className="relative h-28 sm:h-36 w-full bg-sumi-900 overflow-hidden border-b-2 border-sumi flex-shrink-0">
                   <img
-                    src={getOptimizedImageUrl(place.photo_url, 600)}
+                    src={getPlacePhotoUrl(place, 600)}
                     alt={place.name}
                     loading="lazy"
-                    onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}
+                    onError={(e) => { (e.target as HTMLImageElement).src = getCategoryFallbackPhoto(place.category, 600); }}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-1.5 left-1.5 flex flex-wrap gap-1 z-10">

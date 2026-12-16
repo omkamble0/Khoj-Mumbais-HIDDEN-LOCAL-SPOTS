@@ -1,4 +1,5 @@
 import { Place } from './types';
+import { getCategoryFallbackPhoto } from './categoryPhotos';
 
 // Haversine formula to compute distance between two coordinates in meters
 export function calculateDistanceMeters(
@@ -64,5 +65,18 @@ export function getOptimizedImageUrl(url?: string, width: number = 800): string 
     return `${base}?w=${width}&auto=format&fit=crop&q=75`;
   }
   return url;
+}
+
+export function getPlacePhotoUrl(
+  place: Pick<Place, 'id' | 'photo_url' | 'gmaps_place_id' | 'category'>,
+  width: number = 800
+): string {
+  if (place.photo_url && place.photo_url.trim()) {
+    return getOptimizedImageUrl(place.photo_url, width);
+  }
+  if (place.gmaps_place_id) {
+    return `/api/places/${encodeURIComponent(place.id)}/photo?w=${width}`;
+  }
+  return getCategoryFallbackPhoto(place.category, width);
 }
 

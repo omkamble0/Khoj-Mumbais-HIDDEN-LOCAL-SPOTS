@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Place } from '@/lib/types';
-import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
+import { formatDistance, getPlacePhotoUrl } from '@/lib/scoring';
+import { getCategoryFallbackPhoto } from '@/lib/categoryPhotos';
 import { getCurrentVibeWindow, checkIsPlacePeakingNow } from '@/lib/vibeRadar';
 import {
   getSanctuaryTransitProfile,
@@ -263,10 +264,10 @@ export default function PlaceCardDrawer({
             className="flex items-center gap-3 cursor-pointer"
           >
             <img
-              src={getOptimizedImageUrl(place.photo_url, 200)}
+              src={getPlacePhotoUrl(place, 200)}
               alt={place.name}
               loading="lazy"
-              onError={(e) => { (e.target as HTMLImageElement).src = FALLBACK_IMAGE; }}
+              onError={(e) => { (e.target as HTMLImageElement).src = getCategoryFallbackPhoto(place.category, 200); }}
               className="w-14 h-14 rounded-xl object-cover border-2 border-sumi shadow-xs flex-shrink-0"
             />
             <div className="min-w-0 flex-1">
@@ -345,10 +346,10 @@ export default function PlaceCardDrawer({
             className="relative h-44 sm:h-60 md:h-72 w-full bg-sumi-900 border-b-2 border-sumi overflow-hidden"
           >
           <img
-            src={getOptimizedImageUrl(place.photo_url, 900)}
+            src={getPlacePhotoUrl(place, 900)}
             alt={place.name}
             onError={(e) => {
-              (e.target as HTMLImageElement).src = FALLBACK_IMAGE;
+              (e.target as HTMLImageElement).src = getCategoryFallbackPhoto(place.category, 900);
             }}
             className="w-full h-full object-cover hover:scale-105 transition-transform duration-700 contrast-105"
           />

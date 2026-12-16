@@ -33,7 +33,7 @@ import {
   LayoutGrid,
 } from 'lucide-react';
 import TactileSliderBar from './TactileSliderBar';
-import { getOptimizedImageUrl } from '@/lib/scoring';
+import { getPlacePhotoUrl } from '@/lib/scoring';
 
 interface TransitNavigatorViewProps {
   places: Place[];
@@ -1271,9 +1271,9 @@ export default function TransitNavigatorView({
                   >
                     {/* Left Thumbnail or Themed Stamp */}
                     <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-lg overflow-hidden border-2 border-[#141518] flex items-center justify-center bg-[#141518] text-white flex-shrink-0 relative">
-                      {place.photo_url ? (
+                      {(place.photo_url || place.gmaps_place_id) ? (
                         <img
-                          src={getOptimizedImageUrl(place.photo_url, 200)}
+                          src={getPlacePhotoUrl(place, 200)}
                           alt={place.name}
                           loading="lazy"
                           className="w-full h-full object-cover"

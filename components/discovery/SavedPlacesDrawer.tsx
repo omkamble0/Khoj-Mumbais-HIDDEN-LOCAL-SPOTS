@@ -3,7 +3,8 @@
 import React from 'react';
 import { Place } from '@/lib/types';
 import { X, Heart, Navigation, ArrowUpRight, Trash2 } from 'lucide-react';
-import { formatDistance, getOptimizedImageUrl } from '@/lib/scoring';
+import { formatDistance, getPlacePhotoUrl } from '@/lib/scoring';
+import { getCategoryFallbackPhoto } from '@/lib/categoryPhotos';
 
 interface SavedPlacesDrawerProps {
   isOpen: boolean;
@@ -88,10 +89,10 @@ export default function SavedPlacesDrawer({
                 {/* Thumbnail */}
                 <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden flex-shrink-0 border border-sumi bg-sumi-800">
                   <img
-                    src={getOptimizedImageUrl(place.photo_url, 200)}
+                    src={getPlacePhotoUrl(place, 200)}
                     alt={place.name}
                     onError={(e) => {
-                      (e.target as HTMLImageElement).src = FALLBACK_IMAGE;
+                      (e.target as HTMLImageElement).src = getCategoryFallbackPhoto(place.category, 200);
                     }}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform"
                   />
