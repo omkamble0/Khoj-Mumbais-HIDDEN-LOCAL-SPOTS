@@ -200,6 +200,8 @@ export default function DiscoveryMap({
     const pool = markerPoolRef.current;
     const currentSelectedId = selectedPlaceRef.current?.id;
     const currentZoom = map.getZoom();
+    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
+    const visibleMarkers: L.Marker[] = [];
 
     pool.forEach((marker, placeId) => {
       // 🎯 ISOLATED DESTINATION MODE:
@@ -208,6 +210,7 @@ export default function DiscoveryMap({
       if (currentSelectedId) {
         if (placeId === currentSelectedId) {
           if (!layer.hasLayer(marker)) layer.addLayer(marker);
+          marker.getElement()?.classList.remove('pin-compact');
         } else {
           if (layer.hasLayer(marker)) layer.removeLayer(marker);
         }
@@ -224,17 +227,6 @@ export default function DiscoveryMap({
       }
 
       // Dynamic Level-of-Detail (LOD):
-      // On mobile screens (< 768px), Mumbai's narrow peninsula packs pins very tightly.
-      // - zoom < 12.8: Show ONLY top 28 city-wide flagship anchors (priority >= 4, zero malls, spacious breathing room)
-      // - zoom 12.8-14.0: Show iconic sanctuaries (priority >= 3)
-      // - zoom 14.0-15.0: Show hidden gems & underrated spots (priority >= 2)
-      // - zoom >= 15.0: Show full density (all places, mall hubs & secret nooks)
-      // On desktop:
-      // - zoom < 12: priority >= 4
-      // - zoom 12-13.5: priority >= 3
-      // - zoom 13.5-14.5: priority >= 2
-      // - zoom >= 14.5: all places
-      const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
       const priority = (marker as any)._priority || 1;
       let shouldShow = true;
       if (isMobile) {
@@ -265,7 +257,52 @@ export default function DiscoveryMap({
       } else if (!shouldShow && isAttached) {
         layer.removeLayer(marker);
       }
+
+      if (shouldShow) {
+        visibleMarkers.push(marker);
+      }
     });
+
+    // Screen-space label collision culling when zoomed in (>= 14):
+    // Keeps highest-priority spots labeled without overlap; turns colliding pins into sleek hoverable dots.
+    if (!currentSelectedId && currentZoom >= 14 && visibleMarkers.length > 0) {
+      visibleMarkers.sort((a, b) => ((b as any)._priority || 1) - ((a as any)._priority || 1));
+      const placedBoxes: Array<{ left: number; right: number; top: number; bottom: number }> = [];
+      const maxLabels = isMobile
+        ? currentZoom < 15.5 ? 14 : 26
+        : currentZoom < 15.5 ? 24 : 45;
+      const pad = 8;
+
+      for (const marker of visibleMarkers) {
+        const el = marker.getElement();
+        if (!el) continue;
+
+        const priority = (marker as any)._priority || 1;
+        const labelLen = (marker as any)._labelLength || 14;
+        const pt = map.latLngToContainerPoint(marker.getLatLng());
+        const width = Math.min(170, 44 + labelLen * 6.5);
+        const height = 34;
+        const box = {
+          left: pt.x - width / 2 - pad,
+          right: pt.x + width / 2 + pad,
+          top: pt.y - height - pad,
+          bottom: pt.y + pad,
+        };
+
+        const overlaps = placedBoxes.some(
+          (b) => !(box.right < b.left || box.left > b.right || box.bottom < b.top || box.top > b.bottom)
+        );
+
+        if (placedBoxes.length < maxLabels && !overlaps) {
+          placedBoxes.push(box);
+          el.classList.remove('pin-compact');
+          marker.setZIndexOffset(priority * 10 + 100);
+        } else {
+          el.classList.add('pin-compact');
+          marker.setZIndexOffset(priority * 10);
+        }
+      }
+    }
   };
 
   const scheduleSyncVisibleMarkers = () => {
@@ -807,7 +844,7 @@ export default function DiscoveryMap({
                         ${isPeaking ? `<span class="absolute w-3.5 h-3.5 rounded-full border border-emerald-500 bg-emerald-500/25"></span>` : ''}
                       </span>`
                 }
-                <span class="pin-label text-xs font-bold tracking-normal">${safeDisplayName}</span>
+                <span class="pin-label text-xs font-bold tracking-normal max-w-[145px] truncate inline-block">${safeDisplayName}</span>
                 <span class="pin-tier text-xs font-mono font-bold opacity-80">${tierBadge}</span>
                 ${isPeaking ? `<span class="pin-tier text-[10px] text-emerald-600 font-bold" title="Peaking Now">⚡</span>` : ''}
               </div>
@@ -831,6 +868,7 @@ export default function DiscoveryMap({
           zIndexOffset: isSelected ? 500 : priorityTier * 10,
         });
         (marker as any)._priority = priorityTier;
+        (marker as any)._labelLength = Math.min(displayName.length, 24);
 
         marker.on('mouseover', () => {
           marker.setZIndexOffset(1000);

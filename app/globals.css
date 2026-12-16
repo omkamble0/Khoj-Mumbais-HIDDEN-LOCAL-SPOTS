@@ -146,33 +146,43 @@ body {
   will-change: transform;
 }
 
-/* In Overview & Neighborhoods (zoom < 14), non-selected pins condense into sleek tactile dots to avoid 60-pin text collisions in dense areas */
-.map-zoom-city .pin-pill:not(.pin-selected) {
+/* In Overview & Neighborhoods (zoom < 14) OR when a zoomed pin's label collides with a higher-priority label (.pin-compact),
+   non-selected pins condense into sleek tactile dots to avoid overlapping text pills */
+.map-zoom-city .pin-pill:not(.pin-selected),
+.pin-compact .pin-pill:not(.pin-selected) {
   padding: 4px;
   border-radius: 9999px;
   box-shadow: 2px 2px 0px #141518;
 }
 .map-zoom-city .pin-pill:not(.pin-selected) .pin-label,
-.map-zoom-city .pin-pill:not(.pin-selected) .pin-tier {
+.map-zoom-city .pin-pill:not(.pin-selected) .pin-tier,
+.pin-compact .pin-pill:not(.pin-selected) .pin-label,
+.pin-compact .pin-pill:not(.pin-selected) .pin-tier {
   display: none;
 }
-.map-zoom-city .custom-pin:not(:hover) .pin-tail:not(.tail-selected) {
+.map-zoom-city .custom-pin:not(:hover) .pin-tail:not(.tail-selected),
+.pin-compact .custom-pin:not(:hover) .pin-tail:not(.tail-selected) {
   display: none;
 }
 
-/* Hovering any pin at overview zoom smoothly pops up the full place name pill */
-.map-zoom-city .custom-pin:hover {
+/* Hovering any compact dot smoothly pops up the full place name pill */
+.map-zoom-city .custom-pin:hover,
+.pin-compact:hover {
   z-index: 1000 !important;
 }
-.map-zoom-city .custom-pin:hover .pin-pill:not(.pin-selected) {
+.map-zoom-city .custom-pin:hover .pin-pill:not(.pin-selected),
+.pin-compact .custom-pin:hover .pin-pill:not(.pin-selected) {
   padding: 6px 12px;
   border-radius: 12px;
 }
 .map-zoom-city .custom-pin:hover .pin-pill:not(.pin-selected) .pin-label,
-.map-zoom-city .custom-pin:hover .pin-pill:not(.pin-selected) .pin-tier {
-  display: inline;
+.map-zoom-city .custom-pin:hover .pin-pill:not(.pin-selected) .pin-tier,
+.pin-compact .custom-pin:hover .pin-pill:not(.pin-selected) .pin-label,
+.pin-compact .custom-pin:hover .pin-pill:not(.pin-selected) .pin-tier {
+  display: inline-block;
 }
-.map-zoom-city .custom-pin:hover .pin-tail {
+.map-zoom-city .custom-pin:hover .pin-tail,
+.pin-compact .custom-pin:hover .pin-tail {
   display: block;
 }
 
