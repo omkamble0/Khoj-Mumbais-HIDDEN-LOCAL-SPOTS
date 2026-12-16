@@ -238,8 +238,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJVUOesI_O5zsR3dYGhd70xzc",
     "gmaps_address": "34th Floor, 1/136, Dr Elijah Moses Rd, Gandhi Nagar, Upper Worli, Worli, Mumbai, Maharashtra 400018, India",
-    "source_url": "https://maps.google.com/?cid=4019450429003192029&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=4019450429003192029&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=4019450429003192029&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=4019450429003192029&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-aishwarya-resto-bar-t-2o2a",
@@ -402,46 +402,6 @@
     "google_maps_url": "https://maps.google.com/?cid=18204404293715929292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-ambience-retro-bar-vashi",
-    "slug": "ambience-bar-retro-watering-hole-vashi",
-    "name": "Ambience Bar & Retro Watering Hole",
-    "short_name": "Ambience Vashi",
-    "category": "bars",
-    "subcategory": "Cult Navi Mumbai Dive Bar with Dim Lighting & Classic Rock Playlists",
-    "spot_tier": "underrated",
-    "city": "Navi Mumbai / MMR",
-    "neighborhood": "Vashi / Sector 17",
-    "latitude": 19.073133,
-    "longitude": 72.998256,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Longstanding commercial hub bar with disciplined service and regulars.",
-    "hiddenness_score": 0.61,
-    "vibe_score": 0.93,
-    "safety_score": 0.97,
-    "accessibility_score": 0.96,
-    "crowd_level": 2,
-    "best_time_to_visit": "Early evening (6:00 PM - 8:30 PM) for legendary butter chicken and cold brews",
-    "description": "Dim lights and nostalgic Navi Mumbai drinking — old-school Vashi staple.",
-    "vibe_tags": [
-      "vashi-legend",
-      "retro-dive",
-      "leatherette-booths",
-      "classic-rock-ballads",
-      "honest-pours"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJPzMYCUrB5zsRmk3QuCXVUYc",
-    "gmaps_address": "Plot no. 10, next to Hotel Navaratna, Sector 17, Vashi, Navi Mumbai, Maharashtra 400703, India",
-    "source_url": "https://maps.google.com/?cid=9750809026224999834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=9750809026224999834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-amoeba-sports-bar-kurla",
     "slug": "amoeba-sports-bar-bowling-phoenix-kurla",
     "name": "Amoeba Sports Bar & Bowling",
@@ -602,46 +562,6 @@
     "google_maps_url": "https://maps.google.com/?cid=8766728790389829459&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-asiatic-restaurant-bar-churchgate",
-    "slug": "asiatic-restaurant-bar-churchgate-station",
-    "name": "Asiatic Restaurant & Bar",
-    "short_name": "Asiatic Bar",
-    "category": "bars",
-    "subcategory": "High-Speed Commuter Dive & Station Landmark",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Churchgate, South Mumbai",
-    "latitude": 18.932819,
-    "longitude": 72.82692,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Steps away from the police chowki and Churchgate terminus.",
-    "hiddenness_score": 0.51,
-    "vibe_score": 0.88,
-    "safety_score": 0.95,
-    "accessibility_score": 0.99,
-    "crowd_level": 4,
-    "best_time_to_visit": "Evening rush hour 6:00 PM – 9:00 PM for the quintessential Mumbai commuter pulse",
-    "description": "Fast-paced platform rush and quick pegs — tired commuter's solace.",
-    "vibe_tags": [
-      "churchgate-station",
-      "commuter-bar",
-      "quick-pint",
-      "south-mumbai",
-      "dive-bar"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1574096079513-d8259312b785?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJzYBEwb3R5zsRgPUFVIPHULY",
-    "gmaps_address": "Rehmat Manzil, Bldg, Ground Floor, Backside of the Bldg, 75, Veer Nariman Rd, Churchgate, Mumbai, Maharashtra 400020, India",
-    "source_url": "https://maps.google.com/?cid=13137219479904056704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=13137219479904056704&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-bandra-born-disco-rebellion",
     "slug": "bandra-born-disco-culinary-rebellion",
     "name": "Bandra Born Funky Disco Gastro-Den",
@@ -677,9 +597,9 @@
     "price_level": 3,
     "gmaps_place_id": "ChIJY6aU-TrJ5zsREHwCKiV8NSU",
     "gmaps_address": "Rose Minar, 87, Chapel Rd, Annexe, Reclamation, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=2681185652229438480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=2681185652229438480&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=2681185652229438480&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=2681185652229438480&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-banter-house-ywmo7g",
@@ -877,9 +797,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJc1cDbb_R5zsRaO0QnDd1ohQ",
     "gmaps_address": "25, PJ Ramchandani Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=1486879708687691112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=1486879708687691112&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=1486879708687691112&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=1486879708687691112&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-bayview-bar-marine-plaza",
@@ -1638,9 +1558,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJsUJvtv7R5zsR1hLQPW4B5Hc",
     "gmaps_address": "Metro House, Colaba Causeway, near Regal Cinema, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=8639031558198530774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=8639031558198530774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=8639031558198530774&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=8639031558198530774&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-cafe-oval-churchgate",
@@ -2079,9 +1999,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJv7l06sDR5zsRjH-prbHVwUE",
     "gmaps_address": "Shop 24, Ground Floor, B K Boman Behram Marg, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=4738303242069966732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=4738303242069966732&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=4738303242069966732&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=4738303242069966732&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-corkage-co-i6gjms",
@@ -2244,48 +2164,6 @@
     "google_maps_url": "https://maps.google.com/?cid=10892692290230632754&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-deepa-bar-restaurant-bandra-west",
-    "slug": "deepa-bar-restaurant-bandra-west",
-    "name": "Deepa Bar & Restaurant",
-    "short_name": "Deepa Bar",
-    "category": "bars",
-    "subcategory": "Budget Neighborhood Bar & Permit Room",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Bandra West",
-    "latitude": 19.055322,
-    "longitude": 72.836463,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Standard commercial street frontage along Swami Vivekananda Road.",
-    "hiddenness_score": 0.66,
-    "vibe_score": 0.78,
-    "safety_score": 0.91,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evenings post 6:30 PM for lively neighborhood crowd",
-    "description": "Standard quarter-system chillin' — zero-pretension Bandra drinking.",
-    "vibe_tags": [
-      "bandra-west",
-      "dive-bar",
-      "coastal-thali",
-      "budget-beer",
-      "local-hideout"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "osm_verified": true,
-    "osm_name": "Deepa Bar and Restaurant, Jarimari Road, Bandra Reclamation, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
-    "gmaps_place_id": "ChIJcxCqrD3J5zsRgY6NYaavx9g",
-    "gmaps_address": "Central Hindu Hotel, National Library Naka, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=15620646961693953665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=15620646961693953665&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-dome-lg49n4",
     "slug": "dome-colaba",
     "name": "Dome",
@@ -2401,9 +2279,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJCS4eWAXJ5zsRBzLp5YM870w",
     "gmaps_address": "Multilink House, 601, Rd No. 3, next to Khar Station, Khar, Ram Krishna Nagar, Khar West, Mumbai, Maharashtra 400052, India",
-    "source_url": "https://maps.google.com/?cid=5543716203512017415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=5543716203512017415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=5543716203512017415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=5543716203512017415&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-east-asia-all-day-dining-shqnfu",
@@ -3122,9 +3000,9 @@
     "price_level": 3,
     "gmaps_place_id": "ChIJ-wP2SSO25zsR7dcDfbAO_Lw",
     "gmaps_address": "Ground Floor, B-57, Link Rd, Veera Desai Industrial Estate, Andheri West, Mumbai, Maharashtra 400053, India",
-    "source_url": "https://maps.google.com/?cid=13617775524435974125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=13617775524435974125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=13617775524435974125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=13617775524435974125&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-goa-portuguesa-restobar-7uqk90",
@@ -3247,46 +3125,6 @@
     "google_maps_url": "https://maps.google.com/?cid=2121745620948409663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-golden-crown-bar-malad-west",
-    "slug": "golden-crown-bar-malad-west",
-    "name": "Golden Crown Bar",
-    "short_name": "Golden Crown Bar",
-    "category": "bars",
-    "subcategory": "Budget Suburban Permit Room & Dive Bar",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Malad West",
-    "latitude": 19.175034,
-    "longitude": 72.837646,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Main commercial street frontage along Marve Road.",
-    "hiddenness_score": 0.64,
-    "vibe_score": 0.74,
-    "safety_score": 0.91,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Post 7:00 PM for lively local vibe and chilled drinks",
-    "description": "Classic dark-lit permit room — for serious, no-nonsense drinkers.",
-    "vibe_tags": [
-      "marve-road",
-      "mith-chowki",
-      "malad-west",
-      "beach-pregame",
-      "budget-liquor"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJYSCohQG35zsRt39e13hHbR0",
-    "gmaps_address": "New Link Road, Chincholi Bunder Rd, next to Mahanagar Gas Pump, opp. Vinay Industrial Estate, Malad, Sunder Nagar, Malad West, Mumbai, Maharashtra 400064, India",
-    "source_url": "https://maps.google.com/?cid=2120429583896313783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=2120429583896313783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-golden-wheel-restaurant-and-bar-otauwc",
     "slug": "golden-wheel-restaurant-and-bar-marine-lines",
     "name": "Golden Wheel Restaurant and Bar",
@@ -3365,46 +3203,6 @@
     "source_url": "https://maps.google.com/?cid=14453357842886459663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "gmaps_verified": true,
     "google_maps_url": "https://maps.google.com/?cid=14453357842886459663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "mumbai-gossip-permit-room-malad",
-    "slug": "gossip-fine-dine-permit-room-malad",
-    "name": "Gossip Raucous Suburban Coastal Permit Room",
-    "short_name": "Gossip Malad",
-    "category": "bars",
-    "subcategory": "Loud Marathi & Bollywood Hits, Tawa Surmai & Clattering Steins",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Malad West / Link Road",
-    "latitude": 19.172002,
-    "longitude": 72.835688,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Extremely popular suburban dining and drinking venue. Safe and boisterous.",
-    "hiddenness_score": 0.8,
-    "vibe_score": 0.94,
-    "safety_score": 0.97,
-    "accessibility_score": 0.96,
-    "crowd_level": 4,
-    "best_time_to_visit": "Weekend dinner (8:00 PM - 11:00 PM) for smoking tawa surmai and high decibels",
-    "description": "Packed tables and loud suburban energy — legendary coastal bar-bites.",
-    "vibe_tags": [
-      "tawa-surmai",
-      "malwani-flavors",
-      "90s-bollywood-boom",
-      "malad-suburban-buzz",
-      "clattering-steins"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_chaotic",
-    "budget_tier": "moderate",
-    "approx_cost": "₹₹ Paisa Vasool",
-    "price_level": 2,
-    "gmaps_place_id": "ChIJl9S0c6a35zsRakIKeajt16k",
-    "gmaps_address": "Shop 17/B, Inorbit Mall, Inorbit Rd, near Mindspace, Malad, Malad West, Mumbai, Maharashtra 400104, India",
-    "source_url": "https://maps.google.com/?cid=12238511820243616362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=12238511820243616362&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-grand-pride-bar-ghatkopar",
@@ -4047,46 +3845,6 @@
     "google_maps_url": "https://maps.google.com/?cid=11400750514687670772&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-hotel-gomantak-lalbaug-bar",
-    "slug": "hotel-gomantak-lalbaug-coastal-permit-room",
-    "name": "Lalbaug Chawl Coastal Bar & Gomantak",
-    "short_name": "Lalbaug Gomantak",
-    "category": "bars",
-    "subcategory": "Mill-Worker Chawl Permit Room with Spicy Crab Thali & Old Monk",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Lalbaug / Chinchpokli",
-    "latitude": 18.991674,
-    "longitude": 72.835765,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Deep inside historic Lalbaug mill district. Safe, honest, and respectful.",
-    "hiddenness_score": 0.88,
-    "vibe_score": 0.95,
-    "safety_score": 0.97,
-    "accessibility_score": 0.95,
-    "crowd_level": 3,
-    "best_time_to_visit": "Sunday lunch or weekday dusk for spicy Malwani crab curry and cold lager",
-    "description": "Chawl-surrounded permit room with spicy bombil fry and chilled lager — raw working-class Lalbaug vibes.",
-    "vibe_tags": [
-      "lalbaug-chawls",
-      "mill-retiree-dive",
-      "crab-thali",
-      "mandeli-fry",
-      "unvarnished-bombay"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1527529482837-4698179dc6ce?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJ0exmWJjP5zsRJXV2Xv_JZkw",
-    "gmaps_address": "Mohamadi building, shop number 9/9A, Dr Babasaheb Ambedkar Rd, Chinchpokli East, Parel, Mumbai, Maharashtra 400012, India",
-    "source_url": "https://maps.google.com/?cid=5505309693145675045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=5505309693145675045&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "thane-hotel-malvan-nxub2u",
     "slug": "hotel-malvan-thane-west",
     "name": "Hotel Malvan",
@@ -4362,9 +4120,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJx3L2QBDJ5zsRRiIKSIqXi9c",
     "gmaps_address": "Rohan Plaza, 5th Rd, Khar, Ram Krishna Nagar, Khar West, Mumbai, Maharashtra 400052, India",
-    "source_url": "https://maps.google.com/?cid=15531674360087192134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=15531674360087192134&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=15531674360087192134&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=15531674360087192134&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-kinara-family-restaurant-and-bar-uthsso",
@@ -4442,9 +4200,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJM5GBAyDO5zsRZwy5BQUIIYs",
     "gmaps_address": "WRVH+792, Anandilal Podar Marg, Opposite Metro Adlabs, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India",
-    "source_url": "https://maps.google.com/?cid=10025303063167306855&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=10025303063167306855&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=10025303063167306855&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=10025303063167306855&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-kmc-bar-bistro-fort-notgra",
@@ -4522,9 +4280,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJGdA-1hbP5zsRaAW_w-z5sjI",
     "gmaps_address": "First Floor Besides, Hiranandani bus depot 19, MHADA Colony, Jalvayu Vihar, Powai, Mumbai, Maharashtra 400076, India",
-    "source_url": "https://maps.google.com/?cid=3653257043042567528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=3653257043042567528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=3653257043042567528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=3653257043042567528&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-kyma-mjgd34",
@@ -4567,46 +4325,6 @@
     "google_maps_url": "https://maps.google.com/?cid=9083585362735986243&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-laxmi-lunch-home-goregaon",
-    "slug": "laxmi-lunch-home-suburban-coastal-bar-goregaon",
-    "name": "Laxmi Lunch Home & Suburban Coastal Bar",
-    "short_name": "Laxmi Goregaon",
-    "category": "bars",
-    "subcategory": "Suburban Mangalorean Ghee Roast & Cheap Draught Mugs in Bangur Nagar",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Goregaon West / Bangur Nagar",
-    "latitude": 19.163376,
-    "longitude": 72.837056,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Neighborhood commercial complex. Safe, polite, and unhurried.",
-    "hiddenness_score": 0.59,
-    "vibe_score": 0.94,
-    "safety_score": 0.97,
-    "accessibility_score": 0.96,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evening (6:30 PM - 9:00 PM) for spicy chicken sukka and cold lager",
-    "description": "Spicy Surmai fry and chilled pints — serious Goregaon coastal cravings.",
-    "vibe_tags": [
-      "suburban-mangalorean",
-      "bangur-nagar-local",
-      "surmai-ghee-roast",
-      "hot-appams",
-      "honest-rates"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJl6jT5lq25zsR71rOQyAldi0",
-    "gmaps_address": "Shop No 4, Unnat Nagar Shoping Centre, Bus Stop, Mahatma Gandhi Rd, opp. Mitha Nagar, Unnat Nagar No. 4, Motilal Nagar III, Goregaon West, Mumbai, Maharashtra 400104, India",
-    "source_url": "https://maps.google.com/?cid=3275846599465392879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=3275846599465392879&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-leopold-secret-mezzanine-bar",
     "slug": "leopold-secret-mezzanine-bar-colaba",
     "name": "Leopold Cafe Secret Mezzanine Tavern",
@@ -4642,9 +4360,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJqSNr-8DR5zsRosXwmBExzRw",
     "gmaps_address": "Shahid Bhagat Singh Road, Police Station, Colaba Causeway, near Colaba, Apollo Bandar, Colaba, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=2075368954937787810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=2075368954937787810&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=2075368954937787810&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=2075368954937787810&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-lime-spice-dahisar-fvyswi",
@@ -4802,9 +4520,9 @@
     "price_level": 3,
     "gmaps_place_id": "ChIJ2WBQ5FDP5zsRL5SuiNdbKxI",
     "gmaps_address": "Utopia City, 3rd Floor Trade View Building, gate 4, Pandurang Budhkar Marg, Lower Parel, Mumbai, Maharashtra 400013, India",
-    "source_url": "https://maps.google.com/?cid=1309241097950499887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=1309241097950499887&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=1309241097950499887&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=1309241097950499887&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-luft-the-air-mc33h8",
@@ -5127,46 +4845,6 @@
     "google_maps_url": "https://maps.google.com/?cid=12011493246757361832&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-manmeet-bar-restaurant-goregaon-east",
-    "slug": "manmeet-bar-restaurant-goregaon-east",
-    "name": "Manmeet Bar & Restaurant",
-    "short_name": "Manmeet Bar",
-    "category": "bars",
-    "subcategory": "Budget Suburban Permit Room & Dive Bar",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Goregaon East",
-    "latitude": 19.163487,
-    "longitude": 72.837055,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Main commercial street frontage along Near Goregaon Station.",
-    "hiddenness_score": 0.64,
-    "vibe_score": 0.72,
-    "safety_score": 0.91,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Post 7:00 PM for lively local vibe and chilled drinks",
-    "description": "Crispy masala papad and daily grind relief — Goregaon suburban unwind.",
-    "vibe_tags": [
-      "goregaon-east",
-      "ak-vaidya-marg",
-      "dark-rum",
-      "cold-beers",
-      "transit-dive"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1543007630-9710e4a00a20?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJtyFD4Vq25zsRxritxODCqVk",
-    "gmaps_address": "Shop No.10, Unnat Nagar Shoping Centre, 2326, Mahatma Gandhi Rd, Unnat Nagar No. 4, Motilal Nagar II, Goregaon West, Mumbai, Maharashtra 400104, India",
-    "source_url": "https://maps.google.com/?cid=6460909411067869382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=6460909411067869382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "navi-mumbai-manoj-wines-rzov74",
     "slug": "manoj-wines-kharghar",
     "name": "Manoj wines",
@@ -5205,46 +4883,6 @@
     "gmaps_reviews": 167,
     "source_url": "https://maps.google.com/?cid=13715517736904579861&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=13715517736904579861&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-manpreet-bar-mahim",
-    "slug": "manpreet-bar-restaurant-mahim-west",
-    "name": "Manpreet Bar & Restaurant",
-    "short_name": "Manpreet Bar",
-    "category": "bars",
-    "subcategory": "Coastal Fisherman Haven & Crispy Bombil Fry",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Mahim West",
-    "latitude": 19.036978,
-    "longitude": 72.841402,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Safe and vibrant market road off LJ Road near Mahim station.",
-    "hiddenness_score": 0.65,
-    "vibe_score": 0.87,
-    "safety_score": 0.92,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Late afternoon or evening for fresh catch of the day",
-    "description": "Standard quarters and neighborhood peace — quiet Mahim corner.",
-    "vibe_tags": [
-      "mahim",
-      "malvani-food",
-      "bombil-fry",
-      "coastal-dive",
-      "budget-friendly"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1508253578933-20b529302151?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJARMtaC3J5zsRxrXopQQBon0",
-    "gmaps_address": "2RPQ+RXF, Kapad Bazar Rd, beside Royal Guest House, Mahim Bazar, Mahim West, Mahim, Mumbai, Maharashtra 400016, India",
-    "source_url": "https://maps.google.com/?cid=9052799320443106758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=9052799320443106758&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-mantra-dining-bar-gmvx8g",
@@ -5725,9 +5363,9 @@
     "osm_name": "Old Street Cafe & Bar, Hill Road, Chimbai Village, Khar, H/W Ward, Mumbai Zone 3, Mumbai, Mumbai Suburban District, Maharashtra, 400050, India",
     "gmaps_place_id": "ChIJ8_igYNXJ5zsRq_o3nvWP1Hg",
     "gmaps_address": "Fernande's Villa, 95, Hill Rd, opposite St Andrews Chruch, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=8706742264698239659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=8706742264698239659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=8706742264698239659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=8706742264698239659&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-olive-bar-and-kitchen-qudpkk",
@@ -5928,46 +5566,6 @@
     "gmaps_reviews": 1951,
     "source_url": "https://maps.google.com/?cid=18196392110372952731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=18196392110372952731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-pancham-resto-bar-mazgaon",
-    "slug": "pancham-resto-bar-mazgaon-docklands",
-    "name": "Pancham Resto-Bar Docklands Dive",
-    "short_name": "Pancham Mazgaon",
-    "category": "bars",
-    "subcategory": "Dockside Maritime Permit Room with Fried Calamari & Customs Chatter",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Mazgaon / Near Dockyard Road",
-    "latitude": 18.965339,
-    "longitude": 72.84419,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Port trust and dockland avenue. Safe, gritty, and full of character.",
-    "hiddenness_score": 0.86,
-    "vibe_score": 0.94,
-    "safety_score": 0.96,
-    "accessibility_score": 0.96,
-    "crowd_level": 2,
-    "best_time_to_visit": "Late afternoon (4:30 PM - 7:30 PM) as container ships dock across the road",
-    "description": "Dockworker heritage and raw Mazgaon energy — serious budget drinking.",
-    "vibe_tags": [
-      "docklands-dive",
-      "maritime-regulars",
-      "fried-squid",
-      "dockyard-road",
-      "port-city-soul"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJu_dXajbO5zsRYBC8PfLC1H0",
-    "gmaps_address": "321, Nasser Palace, Nawab Tank Bridge Rd, Dockyard, Wadi Bandar, Mazgaon, Mumbai, Maharashtra 400010, India",
-    "source_url": "https://maps.google.com/?cid=9067086295477260384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=9067086295477260384&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-pavilion-bar-ghatkopar-east",
@@ -6410,46 +6008,6 @@
     "google_maps_url": "https://maps.google.com/?cid=3660605000011660295&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-pravasi-permit-room-fort",
-    "slug": "pravasi-permit-room-fort-chaotic-dive",
-    "name": "Pravasi Bar & Financial District Shouting Den",
-    "short_name": "Pravasi Fort",
-    "category": "bars",
-    "subcategory": "Raw Post-Work Permit Room with Roaring Debates & Rum Quarters",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Fort / Near Horniman Circle",
-    "latitude": 18.930306,
-    "longitude": 72.831584,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Fast-paced downtown permit room. Honest, noisy, and very safe for groups.",
-    "hiddenness_score": 0.73,
-    "vibe_score": 0.94,
-    "safety_score": 0.97,
-    "accessibility_score": 0.96,
-    "crowd_level": 5,
-    "best_time_to_visit": "Post-office rush (6:30 PM - 9:00 PM) for peak stockbroker & lawyer banter",
-    "description": "Loud stockbrokers and rapid-fire pegs — post-market Fort madness.",
-    "vibe_tags": [
-      "dalal-street-energy",
-      "screaming-waiters",
-      "old-monk-quarters",
-      "fort-clatter",
-      "post-work-chaos"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_chaotic",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJhSdXI8PR5zsRlMmMa1IZfPY",
-    "gmaps_address": "95, Mahatma Gandhi Road, off Ash Lane, near Fountain circle, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=17761098872224795028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=17761098872224795028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-pritam-restaurant-bar-tavern--dadar-west",
     "slug": "pritam-restaurant-bar-tavern-dadar-west",
     "name": "Pritam Restaurant & Bar (Tavern)",
@@ -6612,46 +6170,6 @@
     "gmaps_reviews": 172,
     "source_url": "https://maps.google.com/?cid=5430986026069203215&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=5430986026069203215&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-quarter-speakeasy-fort",
-    "slug": "quarter-speakeasy-vinyl-fort-kala-ghoda",
-    "name": "Quarter & Co. Hidden Vinyl Speakeasy",
-    "short_name": "Quarter & Co.",
-    "category": "bars",
-    "subcategory": "Colonial Arcade Speakeasy with Exposed Brick & Vinyl Turntables",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Fort / Kala Ghoda",
-    "latitude": 18.928277,
-    "longitude": 72.831861,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Located in historic art district. Sophisticated and safe.",
-    "hiddenness_score": 0.9,
-    "vibe_score": 0.98,
-    "safety_score": 0.99,
-    "accessibility_score": 0.96,
-    "crowd_level": 1,
-    "best_time_to_visit": "Evening (7:00 PM - 10:30 PM) for analog vinyl jazz spinning on the turntable",
-    "description": "Jazz vinyls and bespoke cocktails — hidden Kala Ghoda sophistication.",
-    "vibe_tags": [
-      "analog-vinyl",
-      "exposed-brick",
-      "kala-ghoda-speakeasy",
-      "botanical-gin",
-      "candlelit-nook"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "splurge",
-    "approx_cost": "₹₹₹ Bhaari Pockets",
-    "price_level": 3,
-    "gmaps_place_id": "ChIJ3Yaqp8PR5zsRAB_124Hf8lg",
-    "gmaps_address": "1st, Temple Bar Building, 145, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=6409430968535686912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=6409430968535686912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-r-adda-edub18",
@@ -7011,9 +6529,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJgyGiYye25zsRighbIU0bsKQ",
     "gmaps_address": "Shopno 1, Tokyo house building, Ground, JP Rd, Azad Nagar, Andheri West, Mumbai, Maharashtra 400053, India",
-    "source_url": "https://maps.google.com/?cid=11867015036207302794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=11867015036207302794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=11867015036207302794&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=11867015036207302794&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-roar-12lrbm",
@@ -7456,46 +6974,6 @@
     "google_maps_url": "https://maps.google.com/?cid=15890517119163792183&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-sheela-bar-restaurant-jogeshwari-west",
-    "slug": "sheela-bar-restaurant-jogeshwari-west",
-    "name": "Sheela Bar & Restaurant",
-    "short_name": "Sheela Bar",
-    "category": "bars",
-    "subcategory": "Budget Neighborhood Bar & Permit Room",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Jogeshwari West",
-    "latitude": 19.144829,
-    "longitude": 72.836877,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Standard commercial street frontage along SV Road.",
-    "hiddenness_score": 0.57,
-    "vibe_score": 0.7,
-    "safety_score": 0.91,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evenings post 6:30 PM for lively neighborhood crowd",
-    "description": "Classic Jogeshwari permit room and dark aesthetics — fultoo tight scenes.",
-    "vibe_tags": [
-      "jogeshwari",
-      "sv-road",
-      "auto-hub",
-      "egg-fried-rice",
-      "pocket-friendly"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJzXyFgTm25zsRewLYVollh9E",
-    "gmaps_address": "Shah Compound, Link Rd, Patliputra, Behram Baug, Jogeshwari West, Mumbai, Maharashtra 400102, India",
-    "source_url": "https://maps.google.com/?cid=15098147916324799099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=15098147916324799099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-sher-e-punjab-bar-fort",
     "slug": "sher-e-punjab-bar-fort",
     "name": "Sher-E-Punjab Bar",
@@ -7813,8 +7291,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJX_bwQbvO5zsRftFFk31MtC8",
     "gmaps_address": "Thadani House 329/A Opposite Indian Coast Guard Worli Village, Koliwada, Worli, Mumbai, Maharashtra 400030, India",
-    "source_url": "https://maps.google.com/?cid=3437456517815980414&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=3437456517815980414&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=3437456517815980414&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=3437456517815980414&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-smaaash-utopia-city-nvidia",
@@ -7977,86 +7455,6 @@
     "source_url": "https://maps.google.com/?cid=59134582888027049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "gmaps_verified": true,
     "google_maps_url": "https://maps.google.com/?cid=59134582888027049&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "mumbai-srikant-bar-matunga",
-    "slug": "srikant-bar-coastal-quarter-den-matunga",
-    "name": "Srikant Bar & Coastal Quarter Den",
-    "short_name": "Srikant Bar",
-    "category": "bars",
-    "subcategory": "Working-Class Permit Room with Quarters of Rum & Spicy Koliwada Bites",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Matunga East / Station Road",
-    "latitude": 19.030613,
-    "longitude": 72.846931,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Traditional neighborhood bar with loyal local regulars. Safe and peaceful.",
-    "hiddenness_score": 0.85,
-    "vibe_score": 0.93,
-    "safety_score": 0.96,
-    "accessibility_score": 0.98,
-    "crowd_level": 2,
-    "best_time_to_visit": "Early twilight (5:30 PM - 7:30 PM) for budget quarters and roasted papad",
-    "description": "Spicy coastal bites and hardcore locals — rare Matunga drinking hole.",
-    "vibe_tags": [
-      "rum-quarters",
-      "fish-koliwada",
-      "matunga-dive",
-      "honest-pricing",
-      "retro-permit-room"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_friendly",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJfdv_HtTO5zsR0OomuMrvl6A",
-    "gmaps_address": "Ground Floor, 2RJW+6RH Ratan Terrace, Takandas Kataria Marg, Matunga West, Mahim United Industrial Estate, Mahim, Mumbai, Maharashtra 400016, India",
-    "source_url": "https://maps.google.com/?cid=11571981421503769296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=11571981421503769296&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "mumbai-standard-restaurant-bar-dadar",
-    "slug": "standard-restaurant-bar-dadar-east",
-    "name": "Standard Restaurant & Bar",
-    "short_name": "Standard Bar",
-    "category": "bars",
-    "subcategory": "Dadar Junction Rail Dive & Chana Koliwada",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Dadar East",
-    "latitude": 19.017348,
-    "longitude": 72.843469,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Directly facing Dadar Central station with constant crowds.",
-    "hiddenness_score": 0.52,
-    "vibe_score": 0.87,
-    "safety_score": 0.92,
-    "accessibility_score": 0.99,
-    "crowd_level": 4,
-    "best_time_to_visit": "Evenings for quick transit drinks in heart of Mumbai",
-    "description": "Spicy chakna and the daily commuter's pitstop — no-frills Dadar drinking.",
-    "vibe_tags": [
-      "dadar-east",
-      "station-dive",
-      "chana-koliwada",
-      "transit-bar",
-      "budget-friendly"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_bars",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹ Pocket Friendly",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJw6gcdADP5zsRhYog9LkzHMc",
-    "gmaps_address": "Dadar East, Dadar, Mumbai, Maharashtra 400014, India",
-    "source_url": "https://maps.google.com/?cid=14347399386653297285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=14347399386653297285&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-status-restaurant-bar-goregaon-west",
@@ -8334,9 +7732,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJz3PX6yLO5zsRij_kOazvv30",
     "gmaps_address": "537, Ravindra Apartments, Kalbadevi Rd, Dhobi Talao, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India",
-    "source_url": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=9061224498277400458&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-sunraj-restaurant-bar-khar-west",
@@ -8537,46 +7935,6 @@
     "gmaps_reviews": 5373,
     "source_url": "https://maps.google.com/?cid=14964079244214272640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=14964079244214272640&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-tap-resto-bar-juhu-arcade",
-    "slug": "tap-resto-bar-juhu-arcade-sports-frenzy",
-    "name": "Tap Resto-Bar Juhu Sports Arcade & Dancefloor",
-    "short_name": "Tap Juhu",
-    "category": "bars",
-    "subcategory": "Multi-Screen Sports Chaos, Arcade Games & Late-Night Bollywood",
-    "spot_tier": "iconic",
-    "city": "Mumbai",
-    "neighborhood": "Juhu / Juhu Tara Road",
-    "latitude": 19.097794,
-    "longitude": 72.827004,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Main road Juhu entertainment hub. Robust door security.",
-    "hiddenness_score": 0.28,
-    "vibe_score": 0.94,
-    "safety_score": 0.98,
-    "accessibility_score": 0.98,
-    "crowd_level": 5,
-    "best_time_to_visit": "Match nights or Friday late night for arcade games and high-energy dancefloor",
-    "description": "Live match screenings and commercial Bollywood beats — Juhu party energy.",
-    "vibe_tags": [
-      "arcade-tournaments",
-      "multi-screen-sports",
-      "juhu-strip",
-      "cocktail-pitchers",
-      "dancefloor-eruption"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_chaotic",
-    "budget_tier": "moderate",
-    "approx_cost": "₹₹ Paisa Vasool",
-    "price_level": 2,
-    "gmaps_place_id": "ChIJQ5EUnqHJ5zsRAQRLib3nc6Y",
-    "gmaps_address": "Juhu Tara Rd, opp. Juhu Beach, Airport Area, Juhu, Mumbai, Maharashtra 400049, India",
-    "source_url": "https://maps.google.com/?cid=11994185033855992833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=11994185033855992833&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-tap-resto-bar-sakinaka-ejmagi",
@@ -9219,46 +8577,6 @@
     "google_maps_url": "https://maps.google.com/?cid=17574862290496802814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-the-house-speakeasy-versova",
-    "slug": "the-house-speakeasy-verandah-versova",
-    "name": "The House Bohemian Verandah & Speakeasy",
-    "short_name": "The House Versova",
-    "category": "bars",
-    "subcategory": "Fairy-Lit Portuguese Bungalow Courtyard with Artisanal Cocktails",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Versova / Aaram Nagar",
-    "latitude": 19.131977,
-    "longitude": 72.814535,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Enclosed leafy garden bungalow in artistic Aaram Nagar. Very peaceful.",
-    "hiddenness_score": 0.92,
-    "vibe_score": 0.97,
-    "safety_score": 0.98,
-    "accessibility_score": 0.93,
-    "crowd_level": 1,
-    "best_time_to_visit": "Evening (7:30 PM - 10:30 PM) for fairy-lit courtyard drinks and live indie tunes",
-    "description": "Fairy lights and bohemian writers — artsy Versova speakeasy vibes.",
-    "vibe_tags": [
-      "fairy-lit-courtyard",
-      "bungalow-speakeasy",
-      "aaram-nagar",
-      "bohemian-verandah",
-      "craft-gin"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "moderate",
-    "approx_cost": "₹₹ Paisa Vasool",
-    "price_level": 2,
-    "gmaps_place_id": "ChIJ8zaoRWS35zsRbBTalpFpSHQ",
-    "gmaps_address": "27/1, Harmehar Rd, Part 1, Aram Nagar Part 1, Aram Nagar, Versova, Andheri West, Mumbai, Maharashtra 400061, India",
-    "source_url": "https://maps.google.com/?cid=8379063180744856684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=8379063180744856684&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-the-irish-house-bkc-mumbai-zqgyv0",
     "slug": "the-irish-house-bkc-mumbai-bandra-kurla-complex",
     "name": "The Irish House, BKC, Mumbai",
@@ -9858,8 +9176,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJrThZlxTJ5zsRLNcq3lL8AEM",
     "gmaps_address": "7/8, Lourdes Haven, Pali, Junction, 30th Rd, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=4828136233386039084&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=4828136233386039084&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=4828136233386039084&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=4828136233386039084&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-trident-bandra-kurla-mumbai-ktvrhq",
@@ -10139,9 +9457,9 @@
     "osm_name": "Cafe Universal, 299, Shahid Bhagat Singh Road, Kala Ghoda, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400039, India",
     "gmaps_place_id": "ChIJrbQpQdrR5zsRmeZifdGntCs",
     "gmaps_address": "299, Shahid Bhagat Singh Rd, opp. Geo Chem Laboratories, Ballard Estate, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=3149326557632456345&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-uttam-punjab-fxkvom",
@@ -10259,9 +9577,9 @@
     "price_level": 2,
     "gmaps_place_id": "ChIJk1HUUqvB5zsR_MzB9-fZl5k",
     "gmaps_address": "F31 Plot No. 39, Inorbit Mall, 1, Palm Beach Rd, opposite Vashi, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
-    "source_url": "https://maps.google.com/?cid=11067554199603629308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=11067554199603629308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=11067554199603629308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=11067554199603629308&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-versova-social-x-a5vy",
@@ -10463,8 +9781,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJ4wL3ZcHR5zsRN-L-yoYZkAU",
     "gmaps_address": "Indian Mercantile Mansion, Wodehouse Road, Opposite Regal Cinema, Colaba Causeway, Colaba, Dr Ambedkar Statue Chowk Area, Colaba, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=400848433557987895&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=400848433557987895&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=400848433557987895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=400848433557987895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-yacht-resto-bar-bandra",
@@ -10502,9 +9820,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJw66hUUDJ5zsRuawk1oUgKAU",
     "gmaps_address": "29, Hill Rd, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=371582728453532857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=371582728453532857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=371582728453532857&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=371582728453532857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-yeda-republic-en13ce",
@@ -10625,46 +9943,6 @@
     "gmaps_reviews": 5200,
     "source_url": "https://maps.google.com/?cid=14398794432628882184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=14398794432628882184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-bandra-bazaar-road-antiques",
-    "slug": "bandra-bazaar-road-antique-enclaves",
-    "name": "Bandra Bazaar Road Vintage Antique Enclaves",
-    "short_name": "Bazaar Road Antiques",
-    "category": "bazaars",
-    "subcategory": "Centuries-Old East Indian Market & Curio Alleys",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Bandra West / Old Town",
-    "latitude": 19.05393,
-    "longitude": 72.832703,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Narrow pedestrian market alleyways. Walk leisurely.",
-    "hiddenness_score": 0.94,
-    "vibe_score": 0.93,
-    "safety_score": 0.97,
-    "accessibility_score": 0.95,
-    "crowd_level": 2,
-    "best_time_to_visit": "Late afternoon (3:30 PM - 6:00 PM) when shop fronts are calm",
-    "description": "Threading through the historic East Indian quarter of Bandra, this winding 150-year-old lane houses unassuming workshops restoring vintage Portuguese wooden chairs, antique brass locks, and stained-glass fixtures.",
-    "vibe_tags": [
-      "vintage-curios",
-      "portuguese-woodwork",
-      "bazaar-road",
-      "old-bandra",
-      "hidden-antiques"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "Free entry / Budget shopping",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJBTTdkz7J5zsRnwF3jrllYlc",
-    "gmaps_address": "93, Bazar Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=6296707076650893727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=6296707076650893727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-chor-bazaar-antiques",
@@ -10943,44 +10221,6 @@
     "gmaps_address": "Mangaldas Market, 103/A2, Sheikh Memon St, Lohar Chawl, Kalbadevi, Mumbai, Maharashtra 400002, India",
     "source_url": "https://maps.google.com/?cid=702760837456167075&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
     "google_maps_url": "https://maps.google.com/?cid=702760837456167075&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
-  },
-  {
-    "id": "mumbai-matunga-flower-spice-market",
-    "slug": "matunga-flower-spice-lanes",
-    "name": "Matunga Heritage Spice & Flower Lane",
-    "short_name": "Matunga Spice Lane",
-    "category": "bazaars",
-    "subcategory": "Fragrant Filter Coffee & Jasmine Arcade",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Matunga Central",
-    "latitude": 19.027927,
-    "longitude": 72.851789,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Safe, bustling traditional family neighborhood.",
-    "hiddenness_score": 0.61,
-    "vibe_score": 0.95,
-    "safety_score": 0.98,
-    "accessibility_score": 0.96,
-    "crowd_level": 2,
-    "best_time_to_visit": "Early morning (7:30 AM - 9:30 AM) when fresh filter coffee beans are ground",
-    "description": "A sensory walking arcade alive with the scent of fresh Mogra jasmine garlands, freshly roasted Chicory-infused coffee beans, banana chips, and vintage South Indian dispensaries.",
-    "vibe_tags": [
-      "jasmine-market",
-      "matunga",
-      "fresh-filter-coffee",
-      "sensory-bazaar"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000&auto=format&fit=crop&q=80",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "Free entry / Budget shopping",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJdahVo3jP5zsRdERw8zLUJs8",
-    "gmaps_address": "Shop 3-6 ground floor, Jamnadas Mansion, bazar, Laxmi Narayan Ln, Matunga (C.R.), Matunga East, Mumbai, Maharashtra 400019, India",
-    "source_url": "https://maps.google.com/?cid=14926851330263762036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=14926851330263762036&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-null-bazaar-copper-galli",
@@ -12457,8 +11697,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJpaKJ2LnJ5zsRWKXbf5qsQlM",
     "gmaps_address": "H M House, Plot No 30/A, Juhu Tara Rd, near Maneckji Cooper School, Chandrabai Nagar, Santacruz (West), Mumbai, Maharashtra 400049, India",
-    "source_url": "https://maps.google.com/?cid=5999547433180964184&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5999547433180964184&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=5999547433180964184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=5999547433180964184&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "thane-gurukrupa-book-stores-v9lmyk",
@@ -14936,8 +14176,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJrwYgNBTJ5zsR0o3P9sBG0QE",
     "gmaps_address": "St Paul Media Complex, Rd Number 24, opp. Duruelo Convent School, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=130963658758917586&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=130963658758917586&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=130963658758917586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=130963658758917586&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-trilogy-library-bandra",
@@ -14974,8 +14214,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJg-khxYvO5zsR8CqisIHBX6A",
     "gmaps_address": "1 Carter Road, Chimbai, behind BMC Pump House, near Joggers Park, Koliwada, W, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=11556167931614341872&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=11556167931614341872&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=11556167931614341872&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=11556167931614341872&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-union-book-stall-mc1iem",
@@ -15176,47 +14416,6 @@
     "gmaps_reviews": 216,
     "source_url": "https://maps.google.com/?cid=8353050656933023576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=8353050656933023576&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-white-crow-books-bkc",
-    "slug": "white-crow-books-coffee-bkc",
-    "name": "The White Crow Books & Coffee",
-    "short_name": "White Crow Books",
-    "category": "books",
-    "subcategory": "Curated Bookshop & Artisanal Espresso Bar",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Bandra Kurla Complex (BKC)",
-    "latitude": 19.053409,
-    "longitude": 72.850439,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Quiet, air-conditioned refuge inside BKC.",
-    "hiddenness_score": 0.71,
-    "vibe_score": 0.91,
-    "safety_score": 0.99,
-    "accessibility_score": 0.98,
-    "crowd_level": 1,
-    "best_time_to_visit": "Afternoon heat escape for reading with an iced pour-over",
-    "description": "Designed like an architectural reading library with arched bookshelves and specialty coffee—a serene spot to unplug alone or browse titles on a quiet date.",
-    "vibe_tags": [
-      "solo-friendly",
-      "date-spot",
-      "bookstore",
-      "coffee",
-      "peaceful",
-      "ac-sanctuary"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_gmaps_vibes",
-    "budget_tier": "free",
-    "approx_cost": "Free browsing / Coffee ₹250",
-    "price_level": 1,
-    "gmaps_verified": true,
-    "gmaps_place_id": "ChIJn1n_SyfJ5zsR2HEwY3Fu6kU",
-    "gmaps_address": "Jio World Drive, MAKER MAXITY, G-13/14, Mall, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India",
-    "source_url": "https://maps.google.com/?cid=5037960566441800152&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5037960566441800152&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   {
     "id": "mumbai-winner-book-centre-1dsxte",
@@ -15817,46 +15016,6 @@
     "gmaps_reviews": 2762,
     "source_url": "https://maps.google.com/?cid=3634810449518745578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=3634810449518745578&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-tardeo-khau-galli-chai-stall",
-    "slug": "babu-bhai-cutting-chai-pav-tardeo",
-    "name": "Babu Bhai Cutting Chai & Pav Stall",
-    "short_name": "Babu Bhai Tardeo",
-    "category": "cafes",
-    "subcategory": "Local Taxi Cabbie Chai Adda with Ginger-Clove Brew & Warm Butter Pav",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Tardeo / AC Market Lane",
-    "latitude": 18.958185,
-    "longitude": 72.819709,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Well-lit street food lane. Safe, prompt, and friendly.",
-    "hiddenness_score": 0.84,
-    "vibe_score": 0.94,
-    "safety_score": 0.97,
-    "accessibility_score": 0.97,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evening or late afternoon for steaming ginger-clove cutting tea",
-    "description": "The quintessential Mumbai street tea stall where black-and-yellow taxi drivers pause their shifts. Boiling milk infused with crushed ginger and cloves poured from high kettles into glass glasses for ₹15, with soft crusty butter pav.",
-    "vibe_tags": [
-      "taxi-cabbie-adda",
-      "ginger-clove-chai-15rs",
-      "butter-pav",
-      "tardeo-lane",
-      "street-tea-culture"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJNxwrTxHO5zsRfW5xgvPVgi0",
-    "gmaps_address": "Prarthana Samaj, opp. H.N. Hospital, Charni Road East, Shapur Baug, Girgaon, Mumbai, Maharashtra 400004, India",
-    "source_url": "https://maps.google.com/?cid=3279418720521383549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=3279418720521383549&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-bambaiya-coffee-co",
@@ -17096,9 +16255,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJDzVFqy3J5zsRrleWdoPHrc4",
     "gmaps_address": "Rosary Building, Mia Mohd Chhotani Rd, Geeta Nagar, Mahim West, Mahim, Mumbai, Maharashtra 400016, India",
-    "source_url": "https://maps.google.com/?cid=14892778910228305838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=14892778910228305838&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=14892778910228305838&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=14892778910228305838&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-cafe-kokomo-kkc8ls",
@@ -17223,46 +16382,6 @@
     "google_maps_url": "https://maps.google.com/?cid=16662853409125241570&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-cafe-modern-kurla-village",
-    "slug": "cafe-modern-east-indian-village-nook-kurla",
-    "name": "Café Modern East Indian Village Nook",
-    "short_name": "Café Modern Kurla",
-    "category": "cafes",
-    "subcategory": "Ancestral East Indian Village Tea Room with Sweet Milk Loaf & Pattice",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Kurla West / Christian Village",
-    "latitude": 19.068288,
-    "longitude": 72.878984,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Peaceful heritage village enclave. Safe and friendly.",
-    "hiddenness_score": 0.85,
-    "vibe_score": 0.94,
-    "safety_score": 0.98,
-    "accessibility_score": 0.94,
-    "crowd_level": 2,
-    "best_time_to_visit": "Late afternoon (4:00 PM - 6:30 PM) for sweet milk bread and hot cutting chai",
-    "description": "Tucked in the quiet, narrow village lanes of Kurla’s ancient Christian gaothan, this vintage tea room serves freshly baked East Indian sweet milk loaf, spicy egg pattice, and hot tea to neighborhood residents away from the highway rumble.",
-    "vibe_tags": [
-      "christian-village-kurla",
-      "east-indian-milk-loaf",
-      "egg-pattice",
-      "gaothan-tea-room",
-      "quiet-suburb"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "moderate",
-    "approx_cost": "₹450–800 for two",
-    "price_level": 2,
-    "gmaps_place_id": "ChIJp6m_lFXJ5zsR8J8DUFXfHLY",
-    "gmaps_address": "Shop No, Ground Floor, Highrise Heights, 7/8, SG Barve Marg, near Orchid school, Brahmanwadi, W, Kurla, Mumbai, Maharashtra 400070, India",
-    "source_url": "https://maps.google.com/?cid=13122608971758411760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=13122608971758411760&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "navi-mumbai-cafe-monza-i_3y6e",
     "slug": "cafe-monza-kharghar",
     "name": "Cafe Monza",
@@ -17301,46 +16420,6 @@
     "gmaps_reviews": 4616,
     "source_url": "https://maps.google.com/?cid=11629410447899244696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=11629410447899244696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-cafe-new-shirin-byculla",
-    "slug": "cafe-new-shirin-1940s-byculla-irani",
-    "name": "Café New Shirin 1940s Byculla Irani",
-    "short_name": "Café New Shirin",
-    "category": "cafes",
-    "subcategory": "1940s Quiet Medical Student Tea Nook with ₹20 Cutting Chai & Mawa Samosas",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Byculla East / Near Station",
-    "latitude": 18.97617,
-    "longitude": 72.833272,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Peaceful heritage cafe. Very safe, polite, and unhurried.",
-    "hiddenness_score": 0.91,
-    "vibe_score": 0.95,
-    "safety_score": 0.98,
-    "accessibility_score": 0.97,
-    "crowd_level": 2,
-    "best_time_to_visit": "Early afternoon (1:00 PM - 4:00 PM) for deep silence and hot cutting chai",
-    "description": "A tranquil haven for medical students from nearby JJ Hospital, Café New Shirin retains its 1940s colonial marble tables, dark wood cabinets, and tranquil pace, pouring ₹20 cutting chai paired with warm sweet mawa samosas.",
-    "vibe_tags": [
-      "medical-student-haven",
-      "1940s-irani",
-      "cutting-chai-20rs",
-      "mawa-samosas",
-      "byculla-tranquility"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_student_friendly",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJJyFdXEPO5zsRWEJiy8i8OmU",
-    "gmaps_address": "XRGM+F86, Dr Babasaheb Ambedkar Rd, Near Jijamat Udyan, Byculla East, Byculla, Mumbai, Maharashtra 400027, India",
-    "source_url": "https://maps.google.com/?cid=7294350117071635032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=7294350117071635032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-cafe-nur-j4c9we",
@@ -17539,8 +16618,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJi1NRO2vJ5zsR_sA0_utO260",
     "gmaps_address": "5AA, Pali Hill, next to Learners Academy School, Bandra (W, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=12527693563950317822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=12527693563950317822&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=12527693563950317822&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=12527693563950317822&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-caramel-bakery-patisserie-onyjf0",
@@ -17860,8 +16939,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJC9Kw_F_J5zsROzglmkjxRYM",
     "gmaps_address": "Janki Kutir, Juhu Tara, Juhu, Mumbai, Maharashtra 400049, India",
-    "source_url": "https://maps.google.com/?cid=9459231886487664699&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=9459231886487664699&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=9459231886487664699&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=9459231886487664699&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-earth-cafe-waterfield-0ec-wk",
@@ -18341,8 +17420,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJie0hm97O5zsRPAIA9MW_j1U",
     "gmaps_address": "20 & 21, Dr Babasaheb Ambedkar Rd, Dadar East, Dadar, Mumbai, Maharashtra 400014, India",
-    "source_url": "https://maps.google.com/?cid=6165357271816602172&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=6165357271816602172&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=6165357271816602172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=6165357271816602172&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-grant-house-heritage-tea-fort",
@@ -18666,46 +17745,6 @@
     "google_maps_url": "https://maps.google.com/?cid=2336433561509677865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-idli-house-filter-coffee-matunga",
-    "slug": "idli-house-filter-coffee-matunga",
-    "name": "Idli House Filter Coffee & Steamed Bites",
-    "short_name": "Idli House",
-    "category": "cafes",
-    "subcategory": "Traditional South Indian Brass Dabara Kaapi (₹35) & 15+ Steamed Idlis",
-    "spot_tier": "iconic",
-    "city": "Mumbai",
-    "neighborhood": "Matunga East / King's Circle",
-    "latitude": 19.0275,
-    "longitude": 72.8552,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Spotless vegetarian heritage eatery. Family-friendly and ultra safe.",
-    "hiddenness_score": 0.34,
-    "vibe_score": 0.97,
-    "safety_score": 0.99,
-    "accessibility_score": 0.97,
-    "crowd_level": 3,
-    "best_time_to_visit": "Morning breakfast (7:30 AM - 10:30 AM) for piping hot filter coffee and pepper idli",
-    "description": "A haven of warmth in Matunga, serving 15+ variations of freshly steamed idlis (kanchipuram, jackfruit, pepper) and authentic frothy filter coffee in brass dabara sets for under ₹40, far cheaper and fresher than modern chains.",
-    "vibe_tags": [
-      "filter-kaapi-35rs",
-      "steamed-idlis",
-      "matunga-tamizh-soul",
-      "brass-dabara",
-      "budget-breakfast"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_budget_friendly",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJzQhUFynP5zsRjKz9OJjw7rQ",
-    "gmaps_address": "Ram Nivas, 2/461-A, Kings Cir, opposite B. N. Maheshwari Udyan, Matunga East, Mumbai, Maharashtra 400019, India",
-    "source_url": "https://maps.google.com/?cid=13037622507866008716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=13037622507866008716&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-ifbe-jf56gq",
     "slug": "ifbe-marine-lines",
     "name": "IFBE",
@@ -18826,47 +17865,6 @@
     "google_maps_url": "https://maps.google.com/?cid=6238392042042108966&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-jimmy-boy-parsi-cafe",
-    "slug": "jimmy-boy-parsi-heritage-fort",
-    "name": "Jimmy Boy",
-    "short_name": "Jimmy Boy",
-    "category": "cafes",
-    "subcategory": "Vintage 1925 Parsi Culinary Sanctuary",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Fort / Horniman Circle",
-    "latitude": 18.93077,
-    "longitude": 72.835,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Well-lit heritage dining hall. Warm hospitality and traditional Parsi sodas.",
-    "hiddenness_score": 0.62,
-    "vibe_score": 0.93,
-    "safety_score": 0.98,
-    "accessibility_score": 0.96,
-    "crowd_level": 2,
-    "best_time_to_visit": "Late lunch or afternoon tea (2:30 PM - 5:30 PM)",
-    "description": "Originally founded as Cafe India in 1925, this nostalgic heritage cafe serves authentic Lagan Nu Bhonu, Sali Boti, and chilled raspberry sodas under high wooden beams and vintage sepia photographs.",
-    "vibe_tags": [
-      "1925-heritage",
-      "parsi-cuisine",
-      "lagan-nu-bhonu",
-      "fort-dining",
-      "vintage-sepia"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "moderate",
-    "approx_cost": "₹450–800 for two",
-    "price_level": 2,
-    "osm_verified": true,
-    "gmaps_place_id": "ChIJUb10tMTR5zsRlpadVAgnTm8",
-    "gmaps_address": "Vikas Building, 11, G Vaidya Rd, near Horniman Circle, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=8020390903126267542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=8020390903126267542&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "mumbai-kadak-brewpub-neighborhood-craft-beer-taproom-kitchen-rzky00",
     "slug": "kadak-brewpub-neighborhood-craft-beer-taproom-kitchen-chembur",
     "name": "Kadak Brewpub | Neighborhood Craft Beer Taproom & Kitchen",
@@ -18982,48 +17980,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJuSeZCsPR5zsRI0vnqPEX-JM",
     "gmaps_address": "10, Rope Walk Ln, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=10662298444487936803&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=10662298444487936803&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
-  },
-  {
-    "id": "mmr-khadakwasla-tapri-kharghar",
-    "slug": "khadakwasla-student-tapri-cafe-kharghar",
-    "name": "Khadakwasla Student Tapri Cafe",
-    "short_name": "Khadakwasla Kharghar",
-    "category": "cafes",
-    "subcategory": "Open-Air NIFT & Engineering Student Tea Adda with Kulhad Chai & Maggi",
-    "spot_tier": "hidden_gem",
-    "city": "Navi Mumbai / MMR",
-    "neighborhood": "Kharghar / Sector 4",
-    "latitude": 19.033806,
-    "longitude": 73.063724,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Scenic open foothills location. Very safe, popular student crowd.",
-    "hiddenness_score": 0.83,
-    "vibe_score": 0.96,
-    "safety_score": 0.98,
-    "accessibility_score": 0.95,
-    "crowd_level": 3,
-    "best_time_to_visit": "Twilight (5:00 PM - 8:00 PM) for mountain breezes, kulhad chai, and egg maggi",
-    "description": "Framed by the green Kharghar hills, this rustic open-air student cafe is a cult destination for NIFT and Bharati Vidyapeeth students who gather on plastic stools for smoky kulhad chai, spicy cheese maggi, and butter bun omelettes.",
-    "vibe_tags": [
-      "nift-student-adda",
-      "kulhad-chai",
-      "cheese-maggi",
-      "kharghar-foothills",
-      "open-air-breezes"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_student_friendly",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJ7QBIUnLD5zsREEPB6kniQE4",
-    "gmaps_address": "Shop no 16, Bhoomi Tower, near ITM Business School, Sector 4, Kharghar, Panvel, Maharashtra 410210, India",
-    "source_url": "https://maps.google.com/?cid=5638755540566885136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=5638755540566885136&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "source_url": "https://maps.google.com/?cid=10662298444487936803&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=10662298444487936803&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-koolar-and-co-irani-cafe",
@@ -19063,9 +18021,9 @@
     "osm_name": "Koolar & Co, Hormusji Adenwala Road, Matunga East, F/N Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400019, India",
     "gmaps_place_id": "ChIJE6l6eSjP5zsR9TEHXips91g",
     "gmaps_address": "541, Dr Babasaheb Ambedkar Rd, Matunga East, Mumbai, Maharashtra 400019, India",
-    "source_url": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=6410711523807146485&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-la-farine-patisserie-and-cafe-tynbvg",
@@ -19503,8 +18461,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJxY2uoefR5zsRXJcn_xo_D0c",
     "gmaps_address": "80, Veer Nariman Rd, Churchgate, Mumbai, Maharashtra 400020, India",
-    "source_url": "https://maps.google.com/?cid=5120380686526027612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5120380686526027612&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=5120380686526027612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=5120380686526027612&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-moi-doughssier-nw3u_4",
@@ -19584,8 +18542,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJd-G2HwDJ5zsRTrJrA_ESL6U",
     "gmaps_address": "600 hill crest Building Ground floor Ambedkar Rd, Pali Mala Rd, near Arvind store, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=11902753166517318222&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=11902753166517318222&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=11902753166517318222&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=11902753166517318222&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "thane-moko-kitchen-lounge-g_jtkm",
@@ -19788,47 +18746,6 @@
     "google_maps_url": "https://maps.google.com/?cid=1853301709340534403&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "mumbai-pali-village-cafe-bandra",
-    "slug": "pali-village-cafe-bandra",
-    "name": "Pali Village Cafe",
-    "short_name": "Pali Village Cafe",
-    "category": "cafes",
-    "subcategory": "Candlelit Rustic Brick-Wall Date Sanctuary",
-    "spot_tier": "iconic",
-    "city": "Mumbai",
-    "neighborhood": "Pali Naka, Bandra West",
-    "latitude": 19.062195,
-    "longitude": 72.82939,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Upscale quiet lane off Pali Naka; ideal for evening dates.",
-    "hiddenness_score": 0.7,
-    "vibe_score": 0.96,
-    "safety_score": 0.98,
-    "accessibility_score": 0.92,
-    "crowd_level": 2,
-    "best_time_to_visit": "Candlelit dinner hours (7:30 PM – 10:30 PM) on the intimate upper level",
-    "description": "Weathered brick walls, vintage chandeliers, and soft jazz make this two-storey Bandra cafe one of Mumbai's most romantic, unhurried evening spots.",
-    "vibe_tags": [
-      "date-spot",
-      "romantic",
-      "candlelit",
-      "bandra",
-      "european-vibe",
-      "chilling"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_gmaps_vibes",
-    "budget_tier": "splurge",
-    "approx_cost": "₹1,800–2,800 for two",
-    "price_level": 3,
-    "gmaps_verified": true,
-    "gmaps_place_id": "ChIJF_C3nxTJ5zsRYRUatirIqqw",
-    "gmaps_address": "10, Pali Mala Rd, Adarsh Nagar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=12441977006333760865&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=12441977006333760865&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
-  },
-  {
     "id": "mumbai-paradox-museum-mumbai-fwgnzw",
     "slug": "paradox-museum-mumbai-colaba",
     "name": "Paradox Museum Mumbai",
@@ -20025,8 +18942,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJo49oV-rJ5zsRvNAzcQLkwO8",
     "gmaps_address": "Apartment, Alongside, Prithvi Theatre, 20, Juhu Rd, Janki Kutir, Juhu, Mumbai, Maharashtra 400049, India",
-    "source_url": "https://maps.google.com/?cid=17276058869733511356&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=17276058869733511356&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=17276058869733511356&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=17276058869733511356&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-raju-ki-chai-jiruxo",
@@ -20144,9 +19061,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJMbYG5B_O5zsR3txPscXBur4",
     "gmaps_address": "98, Marine View, 1st Marine St, Metro, Cross Road, Dhobi Talao, Sonapur, Marine Lines, Mumbai, Maharashtra 400002, India",
-    "source_url": "https://maps.google.com/?cid=13743510267702009054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=13743510267702009054&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=13743510267702009054&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=13743510267702009054&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "thane-shree-gokhale-upahaar-gruh-2bgau8",
@@ -20187,46 +19104,6 @@
     "gmaps_reviews": 2963,
     "source_url": "https://maps.google.com/?cid=5693049548438729679&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=5693049548438729679&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-shree-thaker-tea-fanaswadi",
-    "slug": "shree-thaker-fanaswadi-tea-fafda-nook",
-    "name": "Shree Thaker Fanaswadi Tea & Fafda Nook",
-    "short_name": "Shree Thaker Tea",
-    "category": "cafes",
-    "subcategory": "Century-Old Gujarati Textile Bazaar Lane Tea Counter & Buttermilk",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Kalbadevi / Fanaswadi",
-    "latitude": 18.951136,
-    "longitude": 72.828319,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Narrow heritage lane. Safe, vibrant, and bustling with merchants.",
-    "hiddenness_score": 0.91,
-    "vibe_score": 0.97,
-    "safety_score": 0.98,
-    "accessibility_score": 0.92,
-    "crowd_level": 3,
-    "best_time_to_visit": "Morning (8:30 AM - 11:00 AM) for warm ginger chai and freshly pressed fafda",
-    "description": "Deep within the narrow cloth bazaar alleyways of Fanaswadi, this century-old tea nook serves textile traders strong ginger chai, freshly fried crispy fafda with raw papaya chutney, and cooling earthen pots of salted chaas for spare change.",
-    "vibe_tags": [
-      "fanaswadi-bazaar",
-      "century-old-lane",
-      "ginger-chai",
-      "crisp-fafda",
-      "textile-merchants"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_super_local",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJ0zOKYyLO5zsRexRrg-qbCiA",
-    "gmaps_address": "Building No 31, Purshottam Niwas, Dadiseth Agiyari Ln, Charni Road East, Kalbadevi, Marine Lines, Mumbai, Maharashtra 400002, India",
-    "source_url": "https://maps.google.com/?cid=2308829190510285947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=2308829190510285947&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-silk-road-coffee-company-experience-center-rl1fqw",
@@ -20465,8 +19342,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJQ_5UeoXJ5zsR__eCJdbHoiQ",
     "gmaps_address": "Ground Floor, Mary Lodge, 21A, Chapel Rd, next to Saba Heritage building, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=2639892054158800895&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=2639892054158800895&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=2639892054158800895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=2639892054158800895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-tales-over-beans-cafe-sqi9ie",
@@ -21946,8 +20823,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJZ9LU6QnJ5zsRAD2y3VRQAxw",
     "gmaps_address": "3R3G+JMX, 9, Waroda Rd, Beside Agna Square, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=2018545383419034880&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=2018545383419034880&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=2018545383419034880&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=2018545383419034880&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-waikiki-mumbai-lexjvk",
@@ -22068,46 +20945,6 @@
     "gmaps_reviews": 5446,
     "source_url": "https://maps.google.com/?cid=15084695624047997171&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=15084695624047997171&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-zen-cafe-lower-parel",
-    "slug": "zen-cafe-bamboo-courtyard",
-    "name": "Zen Café",
-    "short_name": "Zen Café",
-    "category": "cafes",
-    "subcategory": "Minimalist Japanese-Inspired Courtyard",
-    "spot_tier": "underrated",
-    "city": "Mumbai",
-    "neighborhood": "Raghuvanshi Mills, Lower Parel",
-    "latitude": 19.001255,
-    "longitude": 72.829368,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Tucked inside design studio in Raghuvanshi Mills. Deep quiet atmosphere.",
-    "hiddenness_score": 0.71,
-    "vibe_score": 0.97,
-    "safety_score": 0.98,
-    "accessibility_score": 0.94,
-    "crowd_level": 2,
-    "best_time_to_visit": "Afternoon reading or contemplative conversations",
-    "description": "A tranquil minimalist sanctuary hidden inside a former textile mill compound, featuring exposed concrete, bamboo planters, soothing water elements, and pour-over coffees.",
-    "vibe_tags": [
-      "japanese-minimalism",
-      "bamboo-courtyard",
-      "deep-quiet",
-      "specialty-brew",
-      "lower-parel"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "moderate",
-    "approx_cost": "₹450–800 for two",
-    "price_level": 2,
-    "gmaps_verified": true,
-    "gmaps_place_id": "ChIJ353HnMnP5zsRS9zx27n6yEg",
-    "gmaps_address": "Todi Mill Compound, Senapati Bapat Marg, opposite Ideal Industrial Estate, Railway Colony, Lower Parel, Mumbai, Maharashtra 400013, India",
-    "source_url": "https://maps.google.com/?cid=5244717442238897227&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5244717442238897227&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
   },
   {
     "id": "navi-mumbai-zeno-icecream-pizzeria-caffe-4y_658",
@@ -22507,9 +21344,9 @@
     "osm_name": "Chemould Prescott Road, G Talwarkar Marg, Bora Bazaar, Fort, A Ward, Mumbai Zone 1, Mumbai City District, Maharashtra, 400038, India",
     "gmaps_place_id": "ChIJY5n2QdzR5zsRddq0yXXL7xI",
     "gmaps_address": "3rd floor, Queens Mansion, Ghanshyam Talwatkar Marg, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=1364532918872234613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=1364532918872234613&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=1364532918872234613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=1364532918872234613&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya-ram50q",
@@ -22908,8 +21745,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJCTBgusPR5zsR9jlWzqv4C3Y",
     "gmaps_address": "161B, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=8506165738004167158&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=8506165738004167158&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=8506165738004167158&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=8506165738004167158&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-jehangir-nicholson-art-foundation",
@@ -23032,47 +21869,6 @@
     "google_maps_url": "https://maps.google.com/?cid=18162609283245256895&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-method-art-kala-ghoda",
-    "slug": "method-art-space-kala-ghoda",
-    "name": "Method Kala Ghoda",
-    "short_name": "Method Gallery",
-    "category": "culture",
-    "subcategory": "Contemporary Indie Art & Subculture Gallery",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Kala Ghoda, Fort",
-    "latitude": 18.929538,
-    "longitude": 72.832151,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Free entry contemporary art space; calm, inspiring atmosphere.",
-    "hiddenness_score": 0.84,
-    "vibe_score": 0.93,
-    "safety_score": 0.98,
-    "accessibility_score": 0.94,
-    "crowd_level": 1,
-    "best_time_to_visit": "Afternoon gallery walk paired with Kala Ghoda Cafe nearby",
-    "description": "An introspective, minimalist contemporary art space showcasing experimental Indian artists, prints, and design—a refreshing cultural stop for solo explorers or creative dates.",
-    "vibe_tags": [
-      "solo-friendly",
-      "date-spot",
-      "art-gallery",
-      "kala-ghoda",
-      "free",
-      "peaceful"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1545989253-02cc26577f88?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_gmaps_vibes",
-    "budget_tier": "free",
-    "approx_cost": "Free Entry",
-    "price_level": 0,
-    "gmaps_verified": true,
-    "gmaps_place_id": "ChIJK8AIQPfR5zsRddVOTuiVnYk",
-    "gmaps_address": "86, Nagindas Master Rd, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=9916246779518440821&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=9916246779518440821&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
-  },
-  {
     "id": "mumbai-museum-of-solutions-muso-a-must-visit-children-s-museum-yp32_c",
     "slug": "museum-of-solutions-muso-a-must-visit-children-s-museum-lower-parel",
     "name": "Museum of Solutions (MuSo) - A Must-Visit Children’s Museum",
@@ -23149,8 +21945,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJBZWe1sPR5zsRzh5wXAiDNwM",
     "gmaps_address": "Jahangir Public Hall, Sir Cowasji, Mahatma Gandhi Road, Mantralaya, Fort, Mumbai, Maharashtra 400032, India",
-    "source_url": "https://maps.google.com/?cid=231797977766698702&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=231797977766698702&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=231797977766698702&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=231797977766698702&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-nature-morte-luuv2g",
@@ -23628,9 +22424,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJcdqyw5XR5zsRRqSNZL_rSxM",
     "gmaps_address": "Ground Floor, B.M.P. Building, WR7G+QGF, Narayan A Sawant Rd, Azad Nagar, Colaba, Mumbai, Maharashtra 400005, India",
-    "source_url": "https://maps.google.com/?cid=1390464117232215110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=1390464117232215110&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=1390464117232215110&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=1390464117232215110&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-rajgruha-vishwaratna-dr-babasaheb-ambedkar-museum-t64qf0",
@@ -23671,46 +22467,6 @@
     "gmaps_reviews": 2321,
     "source_url": "https://maps.google.com/?cid=18249070430014259971&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "google_maps_url": "https://maps.google.com/?cid=18249070430014259971&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
-  },
-  {
-    "id": "mumbai-ranwar-st-jude-bakery",
-    "slug": "ranwar-st-jude-bakery-cultural-square",
-    "name": "Ranwar Village Square & St. Jude Bakery",
-    "short_name": "St. Jude Bakery Square",
-    "category": "culture",
-    "subcategory": "17th-Century East Indian Hamlet & Art Space",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Bandra West / Ranwar Village",
-    "latitude": 19.054267,
-    "longitude": 72.826437,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Peaceful heritage village square. Car-free narrow lanes.",
-    "hiddenness_score": 0.86,
-    "vibe_score": 0.96,
-    "safety_score": 0.99,
-    "accessibility_score": 0.95,
-    "crowd_level": 1,
-    "best_time_to_visit": "Late afternoon (4:00 PM - 6:30 PM) for quiet street art and village silence",
-    "description": "Centered around a historic 18th-century wooden cross and the converted St. Jude Bakery, this quaint square features pastel wooden verandahs, community stone benches, and rotating art installations.",
-    "vibe_tags": [
-      "ranwar-village",
-      "st-jude-bakery",
-      "wooden-cross",
-      "community-square",
-      "bandra-hamlet"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹50–150 entry",
-    "price_level": 1,
-    "gmaps_place_id": "ChIJsQxcZqjJ5zsRdjwBfWZk72E",
-    "gmaps_address": "Firdous Building, Shop No, Z, Waroda Rd, Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=7056969532459531382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=7056969532459531382&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "mumbai-saffronart-yccgyu",
@@ -24106,9 +22862,9 @@
     "osm_name": "Tao Art Gallery, Dr Annie Besant Road, Mariammar Nagar, Mahalakshmi, G/S Ward, Mumbai Zone 2, Mumbai City District, Maharashtra, 400018, India",
     "gmaps_place_id": "ChIJdfBkjofO5zsR-NpA2Lvtmkg",
     "gmaps_address": "165, The View, Dr Annie Besant Rd, Lotus Colony, Worli, Mumbai, Maharashtra 400018, India",
-    "source_url": "https://maps.google.com/?cid=5231755308187048696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=5231755308187048696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=5231755308187048696&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=5231755308187048696&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-tarq-gallery-fort",
@@ -24147,8 +22903,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJD9zqNcHR5zsRvS9r7KwV0hg",
     "gmaps_address": "Ground Floor, KK (Navsari) Chambers, 39, AK Nayak Marg, Azad Maidan, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=1788515834464513981&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=1788515834464513981&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=1788515834464513981&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=1788515834464513981&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-the-museum-of-living-history-1bu8hc",
@@ -25148,9 +23904,9 @@
     "price_level": 1,
     "gmaps_place_id": "ChIJrZ8o4Y_O5zsRDilp54GzwWw",
     "gmaps_address": "204, Dr Annie Besant Rd, Worli Naka, BDD Chawls Worli, Worli, Mumbai, Maharashtra 400018, India",
-    "source_url": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=7836742197115955470&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-coppetto-gelato-eyoeke",
@@ -25991,8 +24747,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJKQZB3mzO5zsRPQXFAff0kh8",
     "gmaps_address": "Jer Mahal Building, 657, Jagannath Shankar Seth Rd, opp. Metro Inox Theatre, Marine Lines East, Dhobi Talao, Estate, Marine Lines, Mumbai, Maharashtra 400002, India",
-    "source_url": "https://maps.google.com/?cid=2275150103499310397&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=2275150103499310397&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=2275150103499310397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=2275150103499310397&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-love-latte-lokhandwala-tqv4sy",
@@ -29755,48 +28511,6 @@
     "google_maps_url": "https://maps.google.com/?cid=8365153741111481525&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
-    "id": "mumbai-yazdani-bakery",
-    "slug": "yazdani-bakery-woodfired-fort",
-    "name": "Yazdani Bakery",
-    "short_name": "Yazdani Bakery",
-    "category": "desserts",
-    "subcategory": "1953 Wood-Fired Oven Heritage Bakery",
-    "spot_tier": "hidden_gem",
-    "city": "Mumbai",
-    "neighborhood": "Fort",
-    "latitude": 18.933201,
-    "longitude": 72.833629,
-    "access_type": "commercial",
-    "safety_level": "high",
-    "safety_notes": "Historic wood-oven bakery lane. Cash & UPI. Fresh crusty brun maska daily.",
-    "hiddenness_score": 0.91,
-    "vibe_score": 0.92,
-    "safety_score": 0.96,
-    "accessibility_score": 0.91,
-    "crowd_level": 2,
-    "best_time_to_visit": "Early morning (7:30 AM - 9:30 AM) when oven loaves emerge hot",
-    "description": "Operating since 1953 in the banking heart of Fort, this Iranian wood-fired bakery serves steaming chai with crisp, crunchy brun maska and apple pie amidst vintage wall posters.",
-    "vibe_tags": [
-      "brun-maska",
-      "cosy",
-      "desserts",
-      "fort-lanes",
-      "heritage",
-      "vintage",
-      "woodfired-bakery"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_cafes",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹150–350 for two",
-    "price_level": 1,
-    "gmaps_verified": true,
-    "gmaps_place_id": "ChIJT5ECn9zR5zsRsz6VlRO2V7s",
-    "gmaps_address": "11A, Cawasji Patel St, Kala Ghoda, Fort, Mumbai, Maharashtra 400001, India",
-    "source_url": "https://maps.google.com/?cid=13499458603296571059&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=13499458603296571059&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
-  },
-  {
     "id": "hub-atria-mall-worli",
     "slug": "atria-mall-worli",
     "name": "Atria The Millennium Mall",
@@ -31145,72 +29859,6 @@
     "google_maps_url": "https://maps.google.com/?cid=14783383619164211988&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "hub-link-square-mall-bandra",
-    "slug": "link-square-mall-bandra-linking-road",
-    "name": "Link Square Mall (Bandra West)",
-    "short_name": "Link Square Bandra",
-    "category": "fast_food_chains",
-    "subcategory": "Linking Road Youth Shopping & Fast-Food Arcade",
-    "spot_tier": "underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹99–₹299 combos / Free entry",
-    "price_level": 1,
-    "city": "Mumbai",
-    "neighborhood": "Bandra West / Linking Road",
-    "latitude": 19.065176,
-    "longitude": 72.833809,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Central Linking Road junction with constant police & private security.",
-    "hiddenness_score": 0.25,
-    "vibe_score": 0.9,
-    "safety_score": 0.97,
-    "accessibility_score": 0.97,
-    "crowd_level": 4,
-    "best_time_to_visit": "Afternoon 2:00 PM – 6:30 PM",
-    "description": "Bandra's air-conditioned youth shopping arcade on Linking Road. Popular resting spot after street thrift shopping, packed with quick bite counters.",
-    "vibe_tags": [
-      "malls",
-      "fast-food",
-      "mcd",
-      "mcdonalds",
-      "subway",
-      "dominos",
-      "bandra",
-      "linking-road",
-      "food-court"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_youth_hubs",
-    "hub_type": "mall",
-    "verification_status": "verified",
-    "outlets": [
-      {
-        "brand": "mcdonalds",
-        "name": "McDonald's",
-        "floor": "Level 1",
-        "timing": "10:30 AM – 11:30 PM"
-      },
-      {
-        "brand": "subway",
-        "name": "Subway",
-        "floor": "Ground Floor",
-        "timing": "10:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "dominos",
-        "name": "Domino's Pizza",
-        "floor": "Level 1",
-        "timing": "11:00 AM – 11:00 PM"
-      }
-    ],
-    "gmaps_place_id": "ChIJJ809YBHJ5zsRwoudlteUW0M",
-    "gmaps_address": "33rd Linking Road, opposite KFC, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=4853636677087628226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=4853636677087628226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "hub-little-world-mall-kharghar",
     "slug": "little-world-mall-kharghar",
     "name": "Little World Mall (Kharghar)",
@@ -32317,9 +30965,9 @@
     "osm_verified": true,
     "gmaps_place_id": "ChIJS46gkcvH5zsRw4QTGGGMQBA",
     "gmaps_address": "Lal Bahadur Shastri Marg, Amrut Nagar, Ghatkopar West, Mumbai, Maharashtra 400086, India",
-    "source_url": "https://maps.google.com/?cid=1171090251759977667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "source_url": "https://maps.google.com/?cid=1171090251759977667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
     "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=1171090251759977667&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+    "google_maps_url": "https://maps.google.com/?cid=1171090251759977667&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "hub-r-mall-mulund",
@@ -32395,145 +31043,6 @@
     "source_url": "https://maps.google.com/?cid=12512585430621959018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "gmaps_verified": true,
     "google_maps_url": "https://maps.google.com/?cid=12512585430621959018&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "hub-r-mall-thane-ghodbunder",
-    "slug": "r-mall-thane-ghodbunder",
-    "name": "R-Mall (Thane West / Ghodbunder Road)",
-    "short_name": "R-Mall Thane",
-    "category": "fast_food_chains",
-    "subcategory": "Ghodbunder Road Shopping Mall & Food Court",
-    "spot_tier": "underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹99–₹299 combos / Free entry",
-    "price_level": 1,
-    "city": "Thane",
-    "neighborhood": "Thane West / Manpada",
-    "latitude": 19.230106,
-    "longitude": 72.977388,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Prominent Ghodbunder Road junction with ample parking.",
-    "hiddenness_score": 0.28,
-    "vibe_score": 0.87,
-    "safety_score": 0.96,
-    "accessibility_score": 0.95,
-    "crowd_level": 3,
-    "best_time_to_visit": "Afternoon 2:30 PM – 7:00 PM",
-    "description": "Key shopping and entertainment mall on Ghodbunder Road. Features INOX multiplex, family entertainment center, and a bustling multi-brand food court.",
-    "vibe_tags": [
-      "malls",
-      "fast-food",
-      "mcd",
-      "mcdonalds",
-      "kfc",
-      "subway",
-      "thane",
-      "ghodbunder",
-      "food-court"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_youth_hubs",
-    "hub_type": "mall",
-    "verification_status": "verified",
-    "outlets": [
-      {
-        "brand": "mcdonalds",
-        "name": "McDonald's",
-        "floor": "Level 2 Food Court",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "kfc",
-        "name": "KFC",
-        "floor": "Level 2 Food Court",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "subway",
-        "name": "Subway",
-        "floor": "Level 2 Food Court",
-        "timing": "10:30 AM – 10:30 PM"
-      }
-    ],
-    "gmaps_place_id": "ChIJq3om4Vi55zsRFtu2owYLPaY",
-    "gmaps_address": "Ghodbunder Service Rd, opp. Lokim Company, Dokali Pada, Dhokali, Thane West, Thane, Maharashtra 400607, India",
-    "source_url": "https://maps.google.com/?cid=11978742707019766550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=11978742707019766550&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "hub-raghuleela-mall-vashi",
-    "slug": "raghuleela-mall-vashi-station",
-    "name": "Raghuleela Mall (Vashi Station)",
-    "short_name": "Raghuleela Vashi",
-    "category": "fast_food_chains",
-    "subcategory": "Vashi Transit Hub Mega Mall & Food Court",
-    "spot_tier": "iconic",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹99–₹299 combos / Free entry",
-    "price_level": 1,
-    "city": "Navi Mumbai",
-    "neighborhood": "Vashi / Sector 30A",
-    "latitude": 19.063888,
-    "longitude": 72.996962,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Direct skywalk connection to Vashi railway station.",
-    "hiddenness_score": 0.2,
-    "vibe_score": 0.89,
-    "safety_score": 0.96,
-    "accessibility_score": 0.99,
-    "crowd_level": 4,
-    "best_time_to_visit": "Afternoon 1:00 PM – 6:30 PM",
-    "description": "Massive four-level entertainment and shopping hub right outside Vashi railway station. Packed with collegiate crowds, gaming centers, INOX cinema, and multi-cuisine food court.",
-    "vibe_tags": [
-      "malls",
-      "fast-food",
-      "mcd",
-      "mcdonalds",
-      "kfc",
-      "burger-king",
-      "subway",
-      "vashi",
-      "navi-mumbai",
-      "food-court"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_youth_hubs",
-    "hub_type": "mall",
-    "verification_status": "verified",
-    "outlets": [
-      {
-        "brand": "mcdonalds",
-        "name": "McDonald's",
-        "floor": "Level 3 Food Court",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "kfc",
-        "name": "KFC",
-        "floor": "Level 3 Food Court",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "burger_king",
-        "name": "Burger King",
-        "floor": "Level 3 Food Court",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "subway",
-        "name": "Subway",
-        "floor": "Level 3 Food Court",
-        "timing": "10:30 AM – 10:30 PM"
-      }
-    ],
-    "gmaps_place_id": "ChIJXZoRbLbG5zsRZNfwe1fv_YM",
-    "gmaps_address": "35, 38 Plot, 34, Pranavanandji Marg, Sector 30A, Vashi, Navi Mumbai, Maharashtra 400703, India",
-    "source_url": "https://maps.google.com/?cid=9511021147096930148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=9511021147096930148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "hub-raghuleela-mega-mall-kandivali",
@@ -32667,67 +31176,6 @@
     "google_maps_url": "https://maps.google.com/?cid=4141385317374340598&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
-    "id": "hub-sobo-central-tardeo",
-    "slug": "sobo-central-tardeo",
-    "name": "Sobo Central (Tardeo)",
-    "short_name": "Sobo Central",
-    "category": "fast_food_chains",
-    "subcategory": "Heritage South Mumbai Retail & Food Hub",
-    "spot_tier": "underrated",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹99–₹299 combos / Free entry",
-    "price_level": 1,
-    "city": "Mumbai",
-    "neighborhood": "Tardeo / Haji Ali",
-    "latitude": 18.97684,
-    "longitude": 72.812101,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Main road frontage near Haji Ali dargah circle.",
-    "hiddenness_score": 0.35,
-    "vibe_score": 0.85,
-    "safety_score": 0.96,
-    "accessibility_score": 0.95,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evening 4:00 PM – 8:00 PM",
-    "description": "One of Mumbai's historic first shopping centers located at Tardeo circle. Popular retail hub with budget fast-food options and clothing stores.",
-    "vibe_tags": [
-      "malls",
-      "fast-food",
-      "mcd",
-      "mcdonalds",
-      "subway",
-      "tardeo",
-      "haji-ali",
-      "food-court"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1567449303078-57ad995bd301?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_youth_hubs",
-    "hub_type": "mall",
-    "verification_status": "verified",
-    "outlets": [
-      {
-        "brand": "mcdonalds",
-        "name": "McDonald's",
-        "floor": "Ground Floor",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "subway",
-        "name": "Subway",
-        "floor": "Level 1",
-        "timing": "10:30 AM – 10:30 PM"
-      }
-    ],
-    "osm_verified": true,
-    "osm_name": "Brand Factory, SoBo Central, Pandit Madan Mohan Malviya Marg, Haji Ali, Tulsi Wadi, D Ward, Mumbai Zone 1, Mumbai, Mumbai City District, Maharashtra, 400034, India",
-    "gmaps_place_id": "ChIJ8ZxlaXrO5zsR8LdArS_1c40",
-    "gmaps_address": "Ground Floor, Dev Chaaya CHS Ltd Opposite Sobo Central, Haji Ali, Arya Nagar, Captain Colony, Tardeo, South Mumbai, Mumbai, Maharashtra 400034, India",
-    "source_url": "https://maps.google.com/?cid=10192759966788532208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=10192759966788532208&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
     "id": "hub-thakur-mall-dahisar",
     "slug": "thakur-mall-dahisar-east",
     "name": "Thakur Mall (Dahisar East / WEH)",
@@ -32792,86 +31240,6 @@
     "source_url": "https://maps.google.com/?cid=6129771262302735413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "gmaps_verified": true,
     "google_maps_url": "https://maps.google.com/?cid=6129771262302735413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  },
-  {
-    "id": "hub-the-walk-hiranandani-thane",
-    "slug": "the-walk-hiranandani-estate-thane",
-    "name": "The Walk (Hiranandani Estate, Thane)",
-    "short_name": "The Walk Thane",
-    "category": "fast_food_chains",
-    "subcategory": "European Open-Air High Street & Food Promenade",
-    "spot_tier": "iconic",
-    "budget_tier": "pocket_friendly",
-    "approx_cost": "₹120–₹350 combos / Free entry",
-    "price_level": 1,
-    "city": "Thane",
-    "neighborhood": "Thane West / Hiranandani Estate",
-    "latitude": 19.25599,
-    "longitude": 72.983736,
-    "access_type": "public",
-    "safety_level": "high",
-    "safety_notes": "Pedestrian-only neo-classical cobblestone boulevard with 24x7 estate security.",
-    "hiddenness_score": 0.22,
-    "vibe_score": 0.95,
-    "safety_score": 0.99,
-    "accessibility_score": 0.94,
-    "crowd_level": 3,
-    "best_time_to_visit": "Evening 5:30 PM – 10:00 PM (Breezy boulevard stroll)",
-    "description": "Thane's most picturesque open-air high street shopping promenade. Features cobblestone walkways, water fountains, and outdoor patios for all major fast-food brands.",
-    "vibe_tags": [
-      "malls",
-      "fast-food",
-      "mcd",
-      "mcdonalds",
-      "burger-king",
-      "kfc",
-      "subway",
-      "dominos",
-      "thane",
-      "open-air",
-      "food-court"
-    ],
-    "photo_url": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1000&auto=format&fit=crop&q=80",
-    "source": "curated_youth_hubs",
-    "hub_type": "mall",
-    "verification_status": "verified",
-    "outlets": [
-      {
-        "brand": "mcdonalds",
-        "name": "McDonald's",
-        "floor": "Ground Boulevard",
-        "timing": "10:00 AM – 12:00 AM"
-      },
-      {
-        "brand": "burger_king",
-        "name": "Burger King",
-        "floor": "Ground Boulevard",
-        "timing": "10:30 AM – 11:30 PM"
-      },
-      {
-        "brand": "kfc",
-        "name": "KFC",
-        "floor": "Ground Boulevard",
-        "timing": "11:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "subway",
-        "name": "Subway",
-        "floor": "Ground Boulevard",
-        "timing": "10:00 AM – 11:00 PM"
-      },
-      {
-        "brand": "dominos",
-        "name": "Domino's Pizza",
-        "floor": "Ground Boulevard",
-        "timing": "11:00 AM – 11:00 PM"
-      }
-    ],
-    "gmaps_place_id": "ChIJ9-4o0_K75zsRT1FyF_DjqSk",
-    "gmaps_address": "Hiranandani Estate Rd, Hiranandani Estate, Thane West, Mumbai, Thane, Maharashtra 400607, India",
-    "source_url": "https://maps.google.com/?cid=3002181246944170319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "gmaps_verified": true,
-    "google_maps_url": "https://maps.google.com/?cid=3002181246944170319&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
   },
   {
     "id": "hub-viva-college-food-arcade-virar",
@@ -37229,8 +35597,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJgZJ_o5HD5zsRzppEs_Azq1I",
     "gmaps_address": "Sector 23, Kharghar, Panvel, Maharashtra 410210, India",
-    "source_url": "https://maps.google.com/?cid=5956912041020398286&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5956912041020398286&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=5956912041020398286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=5956912041020398286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-kharghar-forest-082nys",
@@ -38747,8 +37115,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJ44tO5-_H5zsRXmO2BHACyoE",
     "gmaps_address": "G.M. Nirvana Park, M.C, Central Ave, Hiranandani Gardens, Panchkutir Ganesh Nagar, Powai, Mumbai, Maharashtra 400076, India",
-    "source_url": "https://maps.google.com/?cid=9352290256326910814&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=9352290256326910814&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=9352290256326910814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=9352290256326910814&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "navi-mumbai-nisarg-udyan-ct3ap0",
@@ -41305,8 +39673,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJr3COQlvO5zsRBS4MFGze73k",
     "gmaps_address": "91 A, Rani Baug, Veer Mata Jijbai Bhonsle Udyan, 91 A, Dr Babasaheb Ambedkar Rd, Byculla East, Byculla, Mumbai, Maharashtra 400027, India",
-    "source_url": "https://maps.google.com/?cid=8786485953797303813&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=8786485953797303813&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=8786485953797303813&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=8786485953797303813&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-hasnabad-dargah-mazgaon",
@@ -41423,8 +39791,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJVVURaQzO5zsR_Tn4kfd1scA",
     "gmaps_address": "Mani Bhavan, 19, Laburnum Rd, Babulnath, Gamdevi, Mumbai, Maharashtra 400007, India",
-    "source_url": "https://maps.google.com/?cid=13885008832326285821&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=13885008832326285821&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=13885008832326285821&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=13885008832326285821&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-matharpacady-village",
@@ -46221,8 +44589,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJMQw-GtvI5zsRwERQp-CzzbQ",
     "gmaps_address": "Sion Bandra Link Road, opp. Bus Depot, Mahim Nature Park, Dharavi, Mumbai, Maharashtra 400017, India",
-    "source_url": "https://maps.google.com/?cid=13028267074513814720&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=13028267074513814720&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=13028267074513814720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=13028267074513814720&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-shilonda-trail-sgnp",
@@ -46581,8 +44949,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJZ9-tFHrD5zsRwRGlIr5l1Zc",
     "gmaps_address": "Kharghar Hills, Sector 3A, CBD Belapur, Panvel, Maharashtra 400614, India",
-    "source_url": "https://maps.google.com/?cid=10940762737065923009&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=10940762737065923009&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=10940762737065923009&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=10940762737065923009&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-pandavkada-waterfall-trail",
@@ -47134,8 +45502,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJZRcr15PR5zsRSvh3q6p2P8Y",
     "gmaps_address": "T.L, Sadhu Vaswani Marg, Police Station, Ganesh Murti Nagar, Cuffe Parade, Mumbai, Maharashtra 400005, India",
-    "source_url": "https://maps.google.com/?cid=14285267018435786826&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=14285267018435786826&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=14285267018435786826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=14285267018435786826&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-dadar-parsi-colony-walk",
@@ -47254,8 +45622,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJVTekgmnJ5zsRzFvr0Vq5H_w",
     "gmaps_address": "Sangeet Samrat Naushad Ali Rd, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=18167443221555928012&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=18167443221555928012&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=18167443221555928012&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=18167443221555928012&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-marine-drive-southern-walk",
@@ -47492,8 +45860,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJnVPmO5TJ5zsR4WJp_7W_awo",
     "gmaps_address": "Ranwar, Bandra West, Mumbai, Maharashtra 400050, India",
-    "source_url": "https://maps.google.com/?cid=750904551282402017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=750904551282402017&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=750904551282402017&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=750904551282402017&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-banganga-tank",
@@ -47728,8 +46096,8 @@
     "gmaps_verified": true,
     "gmaps_place_id": "ChIJK9I5-PvH5zsRZSoBRFQ6ck8",
     "gmaps_address": "4WG3+WW5, Lake, IIT Area, Powai, Mumbai, Maharashtra 400076, India",
-    "source_url": "https://maps.google.com/?cid=5724702209933912677&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
-    "google_maps_url": "https://maps.google.com/?cid=5724702209933912677&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA"
+    "source_url": "https://maps.google.com/?cid=5724702209933912677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+    "google_maps_url": "https://maps.google.com/?cid=5724702209933912677&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA"
   },
   {
     "id": "mumbai-priyadarshini-park-rocky-shore",
