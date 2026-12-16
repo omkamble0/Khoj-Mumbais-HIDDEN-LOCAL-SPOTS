@@ -336,12 +336,14 @@ export default function PlaceCardDrawer({
           <div className="w-12 h-1.5 bg-sumi/40 rounded-full hover:bg-sumi/60 transition-colors" />
         </div>
 
-        {/* 1. Cinematic Hero Photo (Compact h-44 on mobile so title & transit sit above the fold) */}
-        <div
-          onTouchStart={handleTouchStart}
-          onTouchEnd={handleExpandedTouchEnd}
-          className="relative h-44 sm:h-60 md:h-72 w-full bg-sumi-900 flex-shrink-0 border-b-2 border-sumi overflow-hidden"
-        >
+        {/* Unified Scrollable Content (Hero Photo + Editorial Body scroll together) */}
+        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
+          {/* 1. Cinematic Hero Photo (Compact h-44 on mobile so title & transit sit above the fold) */}
+          <div
+            onTouchStart={handleTouchStart}
+            onTouchEnd={handleExpandedTouchEnd}
+            className="relative h-44 sm:h-60 md:h-72 w-full bg-sumi-900 border-b-2 border-sumi overflow-hidden"
+          >
           <img
             src={getOptimizedImageUrl(place.photo_url, 900)}
             alt={place.name}
@@ -417,7 +419,7 @@ export default function PlaceCardDrawer({
           <div className="absolute bottom-2.5 sm:bottom-3.5 inset-x-2.5 sm:inset-x-3.5 flex items-center justify-between gap-2 z-20 pointer-events-none">
             {place.distance_meters !== undefined ? (
               <span className="px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold bg-black/75 text-white backdrop-blur-md border border-white/20 shadow-sm pointer-events-auto">
-                📍 {formatDistance(place.distance_meters)} away
+                📍 {formatDistance(place.distance_meters)}
               </span>
             ) : <span />}
 
@@ -429,8 +431,8 @@ export default function PlaceCardDrawer({
           </div>
         </div>
 
-        {/* 2. Scrollable Editorial Body (Spacious & uncluttered) */}
-        <div className="p-5 sm:p-6 md:p-7 overflow-y-auto space-y-4 sm:space-y-5">
+        {/* 2. Editorial Body (Spacious & uncluttered) */}
+        <div className="p-5 sm:p-6 md:p-7 space-y-4 sm:space-y-5">
           {/* Title & Location Header: Clean, modern, highly readable typography */}
           <div className="space-y-1.5 pb-1">
             <h2 className="font-sans font-bold text-2xl sm:text-3xl lg:text-4xl text-sumi leading-snug tracking-tight break-words">
@@ -943,6 +945,7 @@ export default function PlaceCardDrawer({
               ))}
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
