@@ -88,8 +88,67 @@ async function fetchWikipediaImage(placeName: string): Promise<string | null> {
   }
 }
 
+const LANDMARK_CATEGORIES = new Set([
+  'gardens', 'waterfront', 'forts', 'heritage', 'viewpoints',
+  'walks', 'nature_trails', 'treks', 'spiritual', 'bazaars',
+]);
+
+async function fetchWikimediaCommonsImage(
+  placeName: string,
+  category: string,
+  lat: number,
+  lng: number
+): Promise<string | null> {
+  try {
+    const cleanName = placeName.replace(/[()]/g, ' ').replace(/\s+/g, ' ').trim();
+    const stop = new Set(['mumbai', 'bandra', 'colaba', 'cafe', 'bar', 'restaurant', 'park', 'garden', 'museum', 'the', 'and', 'fort', 'beach']);
+    const nameTokens = new Set((cleanName.toLowerCase().match(/[a-z0-9]{3,}/g) || []).filter((w) => !stop.has(w)));
+
+    // 1. Exact title search on Wikimedia Commons (works for named places across all categories)
+    if (nameTokens.size > 0) {
+      const searchUrl = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrsearch=${encodeURIComponent(cleanName + ' Mumbai')}&gsrlimit=3&prop=imageinfo&iiprop=url|mime&iiurlwidth=900&format=json`;
+      const sRes = await fetch(searchUrl, { headers: { 'User-Agent': 'KhojMumbai/1.0' }, signal: AbortSignal.timeout(3000) });
+      if (sRes.ok) {
+        const sData = await sRes.json();
+        const pages = Object.values(sData?.query?.pages || {}) as Array<{ title?: string; imageinfo?: Array<{ thumburl?: string; mime?: string }> }>;
+        for (const p of pages) {
+          const mime = p.imageinfo?.[0]?.mime || '';
+          const thumb = p.imageinfo?.[0]?.thumburl;
+          const titleLow = (p.title || '').toLowerCase();
+          if (!thumb || !mime.startsWith('image/') || mime.includes('svg')) continue;
+          const overlap = Array.from(nameTokens).filter((t) => titleLow.includes(t)).length;
+          if (overlap >= 1) return thumb;
+        }
+      }
+    }
+
+    // 2. Geotagged Wikimedia Commons fallback (only for outdoor/landmark categories within 200m)
+    if (LANDMARK_CATEGORIES.has(category)) {
+      const geoUrl = `https://commons.wikimedia.org/w/api.php?action=query&generator=geosearch&ggsprimary=all&ggsnamespace=6&ggsradius=200&ggscoord=${lat}|${lng}&ggslimit=4&prop=imageinfo&iiprop=url|mime&iiurlwidth=900&format=json`;
+      const gRes = await fetch(geoUrl, { headers: { 'User-Agent': 'KhojMumbai/1.0' }, signal: AbortSignal.timeout(3000) });
+      if (gRes.ok) {
+        const gData = await gRes.json();
+        const pages = Object.values(gData?.query?.pages || {}) as Array<{ title?: string; imageinfo?: Array<{ thumburl?: string; mime?: string }> }>;
+        for (const p of pages) {
+          const mime = p.imageinfo?.[0]?.mime || '';
+          const thumb = p.imageinfo?.[0]?.thumburl;
+          const titleLow = (p.title || '').toLowerCase();
+          if (!thumb || !mime.startsWith('image/') || mime.includes('svg') || titleLow.includes('map') || titleLow.includes('logo')) continue;
+          return thumb;
+        }
+      }
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
 async function resolveRealPlacePhoto(
   placeName: string,
+  category: string,
+  lat: number,
+  lng: number,
   gmapsPlaceId: string | undefined,
   width: number
 ): Promise<string | null> {
@@ -147,7 +206,9 @@ async function resolveRealPlacePhoto(
     }
   }
 
-  return fetchWikipediaImage(placeName);
+  const wikiImg = await fetchWikipediaImage(placeName);
+  if (wikiImg) return wikiImg;
+  return fetchWikimediaCommonsImage(placeName, category, lat, lng);
 }
 
 export async function GET(
@@ -179,7 +240,7 @@ export async function GET(
   let resolvedUrl = cached && cached.expiresAt > Date.now() ? cached.url : null;
 
   if (!resolvedUrl) {
-    resolvedUrl = await resolveRealPlacePhoto(place.name, place.gmaps_place_id, width);
+    resolvedUrl = await resolveRealPlacePhoto(place.name, place.category, place.latitude, place.longitude, place.gmaps_place_id, width);
     if (resolvedUrl) {
       photoCache.set(cacheKey, { url: resolvedUrl, expiresAt: Date.now() + CACHE_TTL_MS });
     }
