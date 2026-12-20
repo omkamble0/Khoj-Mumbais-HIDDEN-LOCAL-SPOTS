@@ -15,9 +15,6 @@ interface SavedPlacesDrawerProps {
   onClearAll: () => void;
 }
 
-const FALLBACK_IMAGE =
-  'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000&auto=format&fit=crop&q=80';
-
 export default function SavedPlacesDrawer({
   isOpen,
   onClose,

@@ -52,9 +52,6 @@ function getBudgetStamp(tier?: string, cost?: string) {
   return { label: '₹ DESI', bg: 'bg-wabi text-sumi border-sumi/40' };
 }
 
-const FALLBACK_IMAGE =
-  'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1000&auto=format&fit=crop&q=80';
-
 export default function ZineLookbook({
   places,
   onSelectPlace,
