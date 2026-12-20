@@ -204,9 +204,7 @@ export default function DiscoveryMap({
     const visibleMarkers: L.Marker[] = [];
 
     pool.forEach((marker, placeId) => {
-      // 🎯 ISOLATED DESTINATION MODE:
-      // When a sanctuary destination is selected, HIDE ALL OTHER SPOTS from the map!
-      // Only keep the selected destination marker visible until deselected.
+      // When a place is selected, hide other markers so the destination stands out.
       if (currentSelectedId) {
         if (placeId === currentSelectedId) {
           if (!layer.hasLayer(marker)) layer.addLayer(marker);
@@ -477,7 +475,7 @@ export default function DiscoveryMap({
     }
   }, [userLocation]);
 
-  // 🚆 Render Mumbai Suburban Railway & Metro Network Overlay
+  // Render Mumbai Suburban Railway & Metro network overlay
   useEffect(() => {
     const map = mapInstanceRef.current;
     const transitLayer = transitLayerRef.current;
@@ -659,7 +657,7 @@ export default function DiscoveryMap({
     }
   }, [internalTransitOverlay, transitFilterMode, selectedTransitStation, selectedPlace]);
 
-  // 🧭 Multi-Leg Commuter Route Tracing (when activeCommutePlan is set) OR direct sanctuary-to-station link
+  // Multi-leg commuter route tracing or direct place-to-station link
   useEffect(() => {
     const map = mapInstanceRef.current;
     const routeLayer = routeConnectorLayerRef.current;

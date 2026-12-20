@@ -1,16 +1,6 @@
 #!/usr/bin/env python3
 """
-KHOJ MUMBAI: Google Places API-First Scalable Ingestion Engine
-==============================================================
-Discovers and ingests 100% real, OPERATIONAL places in batches of 20 per API call
-using Google Places API (New) `places:searchNearby`.
-
-Every ingested place comes directly from Google Maps with:
-  - Verified `gmaps_place_id`
-  - Exact Google `latitude` / `longitude`
-  - Official working `googleMapsUri` (`source_url` + `google_maps_url`)
-  - Real `rating`, `userRatingCount`, and `formattedAddress`
-  - Automatic vibe/hiddenness/budget scoring and strict anti-junk filtering
+Ingests operational places in batches of 20 per call using Google Places API (New) searchNearby.
 """
 
 import argparse

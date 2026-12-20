@@ -1,18 +1,12 @@
 #!/usr/bin/env python3
 """
-KHOJ MUMBAI: Place-to-Link Match Verification Engine
-=====================================================
-Verifies that every place in data/places/<category>/*.json:
-  1. Has a unique, valid gmaps_place_id and OPERATIONAL status.
-  2. Actually matches the Google Maps listing its link opens
-     (meaningful non-stopword name token overlap or >= 0.65 similarity).
-  3. Has coordinates within 100m of Google's exact location.
-  4. Has google_maps_url == source_url == Google's official googleMapsUri (cid=).
+Verifies that each place JSON under data/places/<category>/ matches its Google Maps listing
+(unique gmaps_place_id, operational status, name match, <=100m coords, and exact URI).
 
 Usage:
   python scripts/verify_place_link_integrity.py            # Audit using Google cache
   python scripts/verify_place_link_integrity.py --fix      # Sync URIs & remove true mismatches
-  python scripts/verify_place_link_integrity.py --live     # Re-verify uncached/stale via Place Details API
+  python scripts/verify_place_link_integrity.py --live     # Fetch uncached Place Details via API
 """
 
 import argparse

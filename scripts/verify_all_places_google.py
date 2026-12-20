@@ -1,17 +1,6 @@
 #!/usr/bin/env python3
 """
-KHOJ MUMBAI: Full Google Places API Verification & Coordinate Sync
-==================================================================
-Verifies all modular place JSON files under data/places/<category>/*.json
-directly against Google Places API (New):
-  1. Uses Places Get (/v1/places/{id}) when gmaps_place_id already exists.
-  2. Uses Places SearchText (/v1/places:searchText) with tight locationBias
-     around existing coordinates for unverified places.
-  3. Zero-hallucination guard: only snaps coordinates when within MMR bounds
-     and reasonable proximity (<= 10km with name match, or <= 2.5km); flags
-     outliers and permanently closed places without inventing data.
-  4. Saves official googleMapsUri into `source_url`, plus `gmaps_place_id`,
-     `gmaps_address`, and `gmaps_verified: true`.
+Verifies place JSON files under data/places/<category>/*.json against Google Places API (New).
 """
 
 import concurrent.futures

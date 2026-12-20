@@ -31,7 +31,7 @@ def main():
         print(f"[ERROR] Directory not found: {PLACES_DIR}")
         sys.exit(1)
 
-    print(f"🔄 Scanning modular category folders in: {PLACES_DIR}")
+    print(f"Scanning category folders in: {PLACES_DIR}")
 
     all_places = []
     seen_ids = set()
@@ -82,26 +82,24 @@ def main():
             except Exception as e:
                 errors.append(f"JSON parse error in {file_path}: {e}")
 
-    # Print summary
-    print("\n📂 Category Breakdown:")
+    print("\nCategory Breakdown:")
     for cat, count in sorted(category_counts.items()):
-        print(f"   • {cat:<16} : {count:>3} places")
+        print(f"  {cat:<16} : {count:>3} places")
 
-    print(f"\n✨ Total Validated Places: {len(all_places)}")
+    print(f"\nTotal Validated Places: {len(all_places)}")
 
     if errors:
-        print("\n⚠️  Warnings/Errors Detected:")
+        print("\nWarnings/Errors:")
         for err in errors[:10]:
-            print(f"   ! {err}")
+            print(f"  ! {err}")
         if len(errors) > 10:
-            print(f"   ... and {len(errors) - 10} more errors")
+            print(f"  ... and {len(errors) - 10} more errors")
 
-    # Write unified places_mumbai.json
-    print(f"\n💾 Writing master unified file: {OUTPUT_FILE}")
+    print(f"\nWriting master file: {OUTPUT_FILE}")
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         json.dump(all_places, f, indent=2, ensure_ascii=False)
 
-    print("✅ Synchronization Complete! All places are up to date.")
+    print("Sync complete.")
 
 if __name__ == '__main__':
     main()

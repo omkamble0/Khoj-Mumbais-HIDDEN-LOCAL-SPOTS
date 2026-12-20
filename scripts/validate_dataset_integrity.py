@@ -71,10 +71,10 @@ if len(chains_found) > 0:
 
 print("-" * 60)
 if errors:
-    print(f"❌ FAILED with {len(errors)} errors:")
+    print(f"FAILED with {len(errors)} errors:")
     for err in errors:
-        print(f"  • {err}")
+        print(f"  - {err}")
     sys.exit(1)
 else:
-    print("✓ ALL DATASET INTEGRITY & PROVENANCE CHECKS PASSED PERFECTLY!")
-    print("=" * 60)
+    print("OK: dataset integrity and provenance checks passed.")
+    print("-" * 60)
